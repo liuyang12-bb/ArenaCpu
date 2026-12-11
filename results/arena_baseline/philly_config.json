@@ -1,0 +1,12 @@
+{
+  "expected_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "trace_type": "philly",
+  "trace_file": "traces/simulate_trace_philly.csv",
+  "cluster_file": "resources/sim_cluster_spec.json",
+  "database_file": "database/prof_database.pkl",
+  "max_sched_round": 100,
+  "policies": {
+    "crius": ["--sched_with_opt", "--enable_alpa"],
+    "fcfs": ["--enable_alpa"]
+  }
+}

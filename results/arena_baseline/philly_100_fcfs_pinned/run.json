@@ -1,0 +1,44 @@
+{
+  "command": [
+    "${PROJECT_ROOT}\\.venv-arena\\Scripts\\python.exe",
+    "-B",
+    "-u",
+    "simulator.py",
+    "--policy=fcfs",
+    "--trace_type=philly",
+    "--max_sched_round=100",
+    "--enable_alpa",
+    "--result_dir=${PROJECT_ROOT}\\results\\arena_baseline\\philly_100_fcfs_pinned\\metrics"
+  ],
+  "working_directory": "${PROJECT_ROOT}\\repos\\arena",
+  "policy": "fcfs",
+  "rounds_requested": 100,
+  "commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "inputs": {
+    "trace_file": {
+      "path": "traces/simulate_trace_philly.csv",
+      "sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55"
+    },
+    "cluster_file": {
+      "path": "resources/sim_cluster_spec.json",
+      "sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac"
+    },
+    "database_file": {
+      "path": "database/prof_database.pkl",
+      "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88"
+    }
+  },
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MPLBACKEND": "Agg",
+    "MPLCONFIGDIR": "${PROJECT_ROOT}\\.matplotlib",
+    "PYTHONHASHSEED": "0",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": ""
+  },
+  "python_version": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "start_utc": "2026-12-11T04:15:19.166559+00:00",
+  "exit_code": 3221225477,
+  "wall_seconds": 5.223,
+  "end_utc": "2026-12-11T04:15:24.394892+00:00"
+}

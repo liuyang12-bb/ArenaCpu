@@ -1,0 +1,3 @@
+[submodule "repos/arena"]
+	path = repos/arena
+	url = https://github.com/sjtu-epcc/arena.git

@@ -1,0 +1,53 @@
+{
+  "command": [
+    "${PROJECT_ROOT}\\.venv-arena\\Scripts\\python.exe",
+    "-B",
+    "-u",
+    "-X",
+    "faulthandler",
+    "-c",
+    "import cvxpy, runpy, sys; sys.argv = sys.argv[1:]; runpy.run_path(sys.argv[0], run_name='__main__'); print('GPU runtime modules loaded:', sorted(set(m.split('.')[0] for m in sys.modules) & {'alpa', 'cupy', 'jax', 'jaxlib', 'ray', 'torch'}))",
+    "simulator.py",
+    "--policy=crius",
+    "--trace_type=philly",
+    "--max_sched_round=100",
+    "--sched_with_opt",
+    "--enable_alpa",
+    "--result_dir=${PROJECT_ROOT}\\results\\arena_baseline\\philly_100_crius_cpu\\metrics"
+  ],
+  "working_directory": "${PROJECT_ROOT}\\repos\\arena",
+  "policy": "crius",
+  "rounds_requested": 100,
+  "commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "inputs": {
+    "trace_file": {
+      "path": "traces/simulate_trace_philly.csv",
+      "sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55"
+    },
+    "cluster_file": {
+      "path": "resources/sim_cluster_spec.json",
+      "sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac"
+    },
+    "database_file": {
+      "path": "database/prof_database.pkl",
+      "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88"
+    },
+    "dp_memory_file": {
+      "path": "database/dp_mem.json",
+      "sha256": "11ff7e73c79b9fe2f7957387305a4f88c42f3ba8f8f5ec30148a6d1dd4031ff6"
+    }
+  },
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MPLBACKEND": "Agg",
+    "MPLCONFIGDIR": "${PROJECT_ROOT}\\.matplotlib",
+    "PYTHONHASHSEED": "0",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": ""
+  },
+  "python_version": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "start_utc": "2026-12-11T04:16:23.957038+00:00",
+  "exit_code": 0,
+  "wall_seconds": 61.793,
+  "end_utc": "2026-12-11T04:17:25.752074+00:00"
+}

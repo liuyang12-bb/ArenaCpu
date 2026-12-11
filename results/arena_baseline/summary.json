@@ -1,0 +1,71 @@
+{
+  "runs": {
+    "philly_100_crius_cpu": {
+      "policy": "crius",
+      "rounds": 100,
+      "wall_seconds": 61.793,
+      "mean_cluster_throughput_samples_per_s": 4047.775439999999,
+      "peak_cluster_throughput_samples_per_s": 6250.07,
+      "completed_jobs": 10,
+      "mean_completed_job_jct_s": 12930.0,
+      "queue_time_records": 35,
+      "mean_queue_time_s": 0.0
+    },
+    "philly_100_crius_repeat": {
+      "policy": "crius",
+      "rounds": 100,
+      "wall_seconds": 59.109,
+      "mean_cluster_throughput_samples_per_s": 4047.775439999999,
+      "peak_cluster_throughput_samples_per_s": 6250.07,
+      "completed_jobs": 10,
+      "mean_completed_job_jct_s": 12930.0,
+      "queue_time_records": 35,
+      "mean_queue_time_s": 0.0
+    },
+    "philly_100_fcfs_cpu": {
+      "policy": "fcfs",
+      "rounds": 100,
+      "wall_seconds": 10.574,
+      "mean_cluster_throughput_samples_per_s": 1003.5775399999998,
+      "peak_cluster_throughput_samples_per_s": 1164.828,
+      "completed_jobs": 1,
+      "mean_completed_job_jct_s": 9300.0,
+      "queue_time_records": 35,
+      "mean_queue_time_s": 0.0
+    },
+    "philly_100_fcfs_repeat": {
+      "policy": "fcfs",
+      "rounds": 100,
+      "wall_seconds": 10.95,
+      "mean_cluster_throughput_samples_per_s": 1003.5775399999998,
+      "peak_cluster_throughput_samples_per_s": 1164.828,
+      "completed_jobs": 1,
+      "mean_completed_job_jct_s": 9300.0,
+      "queue_time_records": 35,
+      "mean_queue_time_s": 0.0
+    },
+    "philly_2000_fcfs_cpu": {
+      "policy": "fcfs",
+      "rounds": 2000,
+      "wall_seconds": 85.714,
+      "mean_cluster_throughput_samples_per_s": 4367.476374,
+      "peak_cluster_throughput_samples_per_s": 6952.533,
+      "completed_jobs": 590,
+      "mean_completed_job_jct_s": 83192.03389830509,
+      "queue_time_records": 986,
+      "mean_queue_time_s": 46451.01419878296
+    }
+  },
+  "exact_repeat_comparisons": {
+    "philly_100_crius_repeat": {
+      "thr": true,
+      "jct": true,
+      "queuing_time": true
+    },
+    "philly_100_fcfs_repeat": {
+      "thr": true,
+      "jct": true,
+      "queuing_time": true
+    }
+  }
+}

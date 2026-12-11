@@ -1,0 +1,1581 @@
+[TMP] Store simulation results in ${PROJECT_ROOT}\results\arena_baseline\philly_100_fcfs_repeat\metrics.
+
+
+############################################################
+#          Event-stream scheduling round:  0               #
+############################################################
+[I] Runtime job status: 0 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 320, 'a40': 320, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 2 new jobs to be fitted...
+[I] Job 'job_0001' (alias) has been running with best locality...
+ - The nodes list is: ['node_101', 'node_102']
+[I] Job 'job_0002' (alias) has been running with best locality...
+ - The nodes list is: ['node_81']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  1               #
+############################################################
+[I] Runtime job status: 2 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 319, 'a40': 316, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  2               #
+############################################################
+[I] Runtime job status: 2 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 319, 'a40': 316, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0003' (alias) has been running with best locality...
+ - The nodes list is: ['node_82']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  3               #
+############################################################
+[I] Runtime job status: 3 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 316, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  4               #
+############################################################
+[I] Runtime job status: 3 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 316, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0004' (alias) has been running with best locality...
+ - The nodes list is: ['node_103', 'node_104', 'node_105', 'node_106']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  5               #
+############################################################
+[I] Runtime job status: 4 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 308, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  6               #
+############################################################
+[I] Runtime job status: 4 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 308, 'a10': 320}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 2 new jobs to be fitted...
+[I] Job 'job_0005' (alias) has been running with best locality...
+ - The nodes list is: ['node_261', 'node_262']
+[I] Job 'job_0006' (alias) has been running with best locality...
+ - The nodes list is: ['node_107', 'node_108']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  7               #
+############################################################
+[I] Runtime job status: 6 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 304, 'a10': 316}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  8               #
+############################################################
+[I] Runtime job status: 6 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 304, 'a10': 316}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  9               #
+############################################################
+[I] Runtime job status: 6 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 304, 'a10': 316}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 3 new jobs to be fitted...
+[I] Job 'job_0007' (alias) has been running with best locality...
+ - The nodes list is: ['node_263', 'node_264', 'node_265', 'node_266', 'node_267', 'node_268', 'node_269', 'node_270']
+[I] Job 'job_0008' (alias) has been running with best locality...
+ - The nodes list is: ['node_271', 'node_272']
+[I] Job 'job_0009' (alias) has been running with best locality...
+ - The nodes list is: ['node_109', 'node_110']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  10              #
+############################################################
+[I] Runtime job status: 9 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 300, 'a10': 296}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  11              #
+############################################################
+[I] Runtime job status: 9 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 320, 'v100': 311, 'a40': 300, 'a10': 296}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 9 new jobs to be fitted...
+[I] Job 'job_0010' (alias) has been running with best locality...
+ - The nodes list is: ['node_273', 'node_274']
+[I] Job 'job_0011' (alias) has been running with best locality...
+ - The nodes list is: ['node_275']
+[I] Job 'job_0012' (alias) has been running with best locality...
+ - The nodes list is: ['node_01']
+[I] Job 'job_0013' (alias) has been running with best locality...
+ - The nodes list is: ['node_111', 'node_112']
+[I] Job 'job_0014' (alias) has been running with best locality...
+ - The nodes list is: ['node_83']
+[I] Job 'job_0015' (alias) has been running with best locality...
+ - The nodes list is: ['node_113', 'node_114']
+[I] Job 'job_0016' (alias) has been running with best locality...
+ - The nodes list is: ['node_115', 'node_116']
+[I] Job 'job_0017' (alias) has been running with best locality...
+ - The nodes list is: ['node_84']
+[I] Job 'job_0018' (alias) has been running with best locality...
+ - The nodes list is: ['node_85']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  12              #
+############################################################
+[I] Runtime job status: 18 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 318, 'v100': 301, 'a40': 288, 'a10': 291}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 9 new jobs to be fitted...
+[I] Job 'job_0019' (alias) has been running with best locality...
+ - The nodes list is: ['node_86']
+[I] Job 'job_0020' (alias) has been running with best locality...
+ - The nodes list is: ['node_276', 'node_277', 'node_278', 'node_279']
+[I] Job 'job_0021' (alias) has been running with best locality...
+ - The nodes list is: ['node_02', 'node_03']
+[I] Job 'job_0022' (alias) has been running with best locality...
+ - The nodes list is: ['node_117', 'node_118']
+[I] Job 'job_0023' (alias) has been running with best locality...
+ - The nodes list is: ['node_119', 'node_120', 'node_121', 'node_122']
+[I] Job 'job_0024' (alias) has been running with best locality...
+ - The nodes list is: ['node_123', 'node_124', 'node_125', 'node_126', 'node_127', 'node_128', 'node_129', 'node_130']
+[I] Job 'job_0025' (alias) has been running with best locality...
+ - The nodes list is: ['node_280', 'node_281', 'node_282', 'node_283']
+[I] Job 'job_0026' (alias) has been running with best locality...
+ - The nodes list is: ['node_04']
+[I] Job 'job_0027' (alias) has been running with best locality...
+ - The nodes list is: ['node_131', 'node_132', 'node_133', 'node_134']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  13              #
+############################################################
+[I] Runtime job status: 27 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 252, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  14              #
+############################################################
+[I] Runtime job status: 27 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 252, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0028' (alias) has been running with best locality...
+ - The nodes list is: ['node_135', 'node_136']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  15              #
+############################################################
+[I] Runtime job status: 28 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 248, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  16              #
+############################################################
+[I] Runtime job status: 28 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 248, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  17              #
+############################################################
+[I] Runtime job status: 28 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 248, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  18              #
+############################################################
+[I] Runtime job status: 28 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 248, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0029' (alias) has been running with best locality...
+ - The nodes list is: ['node_137']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  19              #
+############################################################
+[I] Runtime job status: 29 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  20              #
+############################################################
+[I] Runtime job status: 29 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  21              #
+############################################################
+[I] Runtime job status: 29 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0030' (alias) has been running with best locality...
+ - The nodes list is: ['node_87']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  22              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  23              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  24              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  25              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  26              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  27              #
+############################################################
+[I] Runtime job status: 30 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 247, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 3 new jobs to be fitted...
+[I] Job 'job_0031' (alias) has been running with best locality...
+ - The nodes list is: ['node_138']
+[I] Job 'job_0032' (alias) has been running with best locality...
+ - The nodes list is: ['node_139', 'node_140', 'node_141', 'node_142']
+[I] Job 'job_0033' (alias) has been running with best locality...
+ - The nodes list is: ['node_143', 'node_144', 'node_145', 'node_146']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  28              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 275}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0034' (alias) has been running with best locality...
+ - The nodes list is: ['node_284', 'node_285']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  29              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  30              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  31              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  32              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  33              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  34              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  35              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  36              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  37              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  38              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  39              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  40              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  41              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  42              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  43              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  44              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  45              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  46              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  47              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  48              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  49              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  50              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  51              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  52              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 295, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: ['job_0030']
+
+#################################################
+#      FCFS-Style Running Jobs Optimization     #
+#################################################
+
+[I] Totally 1 jobs are ended...
+
+[I] Clearing occupied resources of ended jobs...
+[I] Begin Pending Jobs Restart Trial...
+[I][REST] No pending job exists.
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  53              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  54              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  55              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  56              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  57              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  58              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  59              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  60              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  61              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  62              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  63              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  64              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  65              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  66              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  67              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  68              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  69              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  70              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  71              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  72              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  73              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  74              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  75              #
+############################################################
+[I] Runtime job status: 33 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 299, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+#################################################
+#         FCFS-Style New Job(s) Arrival         #
+#################################################
+
+[I] Totally 1 new jobs to be fitted...
+[I] Job 'job_0035' (alias) has been running with best locality...
+ - The nodes list is: ['node_87']
+[I] There are 0 jobs in pending status...
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  76              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  77              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  78              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  79              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  80              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  81              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  82              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  83              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  84              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  85              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  86              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  87              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  88              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  89              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  90              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  91              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  92              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  93              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  94              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  95              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  96              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  97              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  98              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+############################################################
+#          Event-stream scheduling round:  99              #
+############################################################
+[I] Runtime job status: 34 in running | 0 in pending | 0 in profiling (or wait for it)
+[I] Idle GPU num in cluster: {'a100': 308, 'v100': 291, 'a40': 230, 'a10': 271}
+
+[I] Updating the remained iteration num of running jobs and check job ending...
+[I] The following jobs are completed and ended: []
+
+[I] Current global average scheduling overhead (s): -1.0
+[I] Current global average job rescheduling num: 1.0
+
+
+
+[I] (for rebuttal) Average job-level throughput per GPU: 9.226939999999997
+
+
+[I] (for motivation) OOM event statistics:
+ - OOM event count: 0
+ - Total event count: 5970
+GPU runtime modules loaded: []
