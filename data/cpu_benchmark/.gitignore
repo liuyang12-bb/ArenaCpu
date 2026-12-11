@@ -5,3 +5,4 @@
 /gpt/tokens.i32
 /gpt/offsets.json
 /gpt/.tiktoken/
+/replay/
