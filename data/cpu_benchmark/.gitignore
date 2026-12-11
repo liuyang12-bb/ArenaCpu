@@ -1,0 +1,7 @@
+/raw/*
+!/raw/.gitkeep
+/wide_resnet/imagenette2-160/
+/gpt/text.utf8
+/gpt/tokens.i32
+/gpt/offsets.json
+/gpt/.tiktoken/
