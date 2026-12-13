@@ -1,0 +1,704 @@
+{
+  "dataset_sha256": "6cbfac238434d89fe99e651496f0812ebc7a10fa62bd42d6874042bf01de4efd",
+  "dataset_manifest_sha256": "c0b634494db5fcb009cc9e2e4d38fdb3636fcd7ec1e76cf872b4eebdd79bb808",
+  "host": {
+    "cpu_model": "AMD Ryzen 7 6800H with Radeon Graphics",
+    "physical_cores": 8,
+    "logical_threads": 16,
+    "allowed_cpu_ids": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15
+    ],
+    "physical_cpu_groups": [
+      [
+        0,
+        1
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        6,
+        7
+      ],
+      [
+        8,
+        9
+      ],
+      [
+        10,
+        11
+      ],
+      [
+        12,
+        13
+      ],
+      [
+        14,
+        15
+      ]
+    ],
+    "host_memory_total_bytes": 14702026752,
+    "available_bytes_before_plan": 1007054848,
+    "os": "Windows-11-10.0.26300-SP0",
+    "power_mode": "电源方案 GUID: 381b4222-f694-41f0-9685-ff5bb260df2e  (平衡)",
+    "software_versions": {
+      "python": "3.13.9",
+      "numpy": "2.2.6",
+      "Pillow": "12.1.0",
+      "psutil": "7.2.2",
+      "tiktoken": "0.12.0",
+      "pyarrow": "21.0.0",
+      "matplotlib": "3.10.8",
+      "torch": null,
+      "torchvision": null
+    },
+    "python_implementation": "cpython"
+  },
+  "seed": 20261211,
+  "order_seed": 270261211,
+  "warmup_seconds": 30,
+  "measurement_seconds": 60,
+  "cache_protocol": "warm-cache; pre-read all train files once, 30 s per-trial preheat, same stable file order",
+  "layout": "NHWC float32 RGB",
+  "resize_short_edge": 256,
+  "crop": 224,
+  "chunk_images": 32,
+  "cpu_source_sha256_at_plan": "a3bc9d79e153433aa9d10519d0c0e8178d654aa9e75c7456d638bb5fe7862010",
+  "runs": [
+    {
+      "config_id": "c8-w8-b512-pf2",
+      "run_id": "c8-w8-b512-pf2-r1",
+      "replicate": 1,
+      "order": 0,
+      "cores": 8,
+      "workers": 8,
+      "batch": 512,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf2",
+      "run_id": "c8-w8-b256-pf2-r1",
+      "replicate": 1,
+      "order": 1,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c1-w1-b256-pf2",
+      "run_id": "c1-w1-b256-pf2-r1",
+      "replicate": 1,
+      "order": 2,
+      "cores": 1,
+      "workers": 1,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0
+      ]
+    },
+    {
+      "config_id": "c2-w2-b256-pf2",
+      "run_id": "c2-w2-b256-pf2-r1",
+      "replicate": 1,
+      "order": 3,
+      "cores": 2,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2
+      ]
+    },
+    {
+      "config_id": "c8-w4-b256-pf2",
+      "run_id": "c8-w4-b256-pf2-r1",
+      "replicate": 1,
+      "order": 4,
+      "cores": 8,
+      "workers": 4,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c4-w2-b256-pf2",
+      "run_id": "c4-w2-b256-pf2-r1",
+      "replicate": 1,
+      "order": 5,
+      "cores": 4,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf4",
+      "run_id": "c8-w8-b256-pf4-r1",
+      "replicate": 1,
+      "order": 6,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 4,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c1-w1-b256-pf2",
+      "run_id": "c1-w1-b256-pf2-r2",
+      "replicate": 2,
+      "order": 7,
+      "cores": 1,
+      "workers": 1,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0
+      ]
+    },
+    {
+      "config_id": "c8-w8-b512-pf2",
+      "run_id": "c8-w8-b512-pf2-r2",
+      "replicate": 2,
+      "order": 8,
+      "cores": 8,
+      "workers": 8,
+      "batch": 512,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c4-w2-b256-pf2",
+      "run_id": "c4-w2-b256-pf2-r2",
+      "replicate": 2,
+      "order": 9,
+      "cores": 4,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "config_id": "c8-w4-b256-pf2",
+      "run_id": "c8-w4-b256-pf2-r2",
+      "replicate": 2,
+      "order": 10,
+      "cores": 8,
+      "workers": 4,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf2",
+      "run_id": "c8-w8-b256-pf2-r2",
+      "replicate": 2,
+      "order": 11,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c2-w2-b256-pf2",
+      "run_id": "c2-w2-b256-pf2-r2",
+      "replicate": 2,
+      "order": 12,
+      "cores": 2,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf4",
+      "run_id": "c8-w8-b256-pf4-r2",
+      "replicate": 2,
+      "order": 13,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 4,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c4-w2-b256-pf2",
+      "run_id": "c4-w2-b256-pf2-r3",
+      "replicate": 3,
+      "order": 14,
+      "cores": 4,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "config_id": "c8-w4-b256-pf2",
+      "run_id": "c8-w4-b256-pf2-r3",
+      "replicate": 3,
+      "order": 15,
+      "cores": 8,
+      "workers": 4,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b512-pf2",
+      "run_id": "c8-w8-b512-pf2-r3",
+      "replicate": 3,
+      "order": 16,
+      "cores": 8,
+      "workers": 8,
+      "batch": 512,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c1-w1-b256-pf2",
+      "run_id": "c1-w1-b256-pf2-r3",
+      "replicate": 3,
+      "order": 17,
+      "cores": 1,
+      "workers": 1,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf2",
+      "run_id": "c8-w8-b256-pf2-r3",
+      "replicate": 3,
+      "order": 18,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c2-w2-b256-pf2",
+      "run_id": "c2-w2-b256-pf2-r3",
+      "replicate": 3,
+      "order": 19,
+      "cores": 2,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf4",
+      "run_id": "c8-w8-b256-pf4-r3",
+      "replicate": 3,
+      "order": 20,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 4,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b512-pf2",
+      "run_id": "c8-w8-b512-pf2-r4",
+      "replicate": 4,
+      "order": 21,
+      "cores": 8,
+      "workers": 8,
+      "batch": 512,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf4",
+      "run_id": "c8-w8-b256-pf4-r4",
+      "replicate": 4,
+      "order": 22,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 4,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf2",
+      "run_id": "c8-w8-b256-pf2-r4",
+      "replicate": 4,
+      "order": 23,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c4-w2-b256-pf2",
+      "run_id": "c4-w2-b256-pf2-r4",
+      "replicate": 4,
+      "order": 24,
+      "cores": 4,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "config_id": "c1-w1-b256-pf2",
+      "run_id": "c1-w1-b256-pf2-r4",
+      "replicate": 4,
+      "order": 25,
+      "cores": 1,
+      "workers": 1,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0
+      ]
+    },
+    {
+      "config_id": "c2-w2-b256-pf2",
+      "run_id": "c2-w2-b256-pf2-r4",
+      "replicate": 4,
+      "order": 26,
+      "cores": 2,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2
+      ]
+    },
+    {
+      "config_id": "c8-w4-b256-pf2",
+      "run_id": "c8-w4-b256-pf2-r4",
+      "replicate": 4,
+      "order": 27,
+      "cores": 8,
+      "workers": 4,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w8-b512-pf2",
+      "run_id": "c8-w8-b512-pf2-r5",
+      "replicate": 5,
+      "order": 28,
+      "cores": 8,
+      "workers": 8,
+      "batch": 512,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c8-w4-b256-pf2",
+      "run_id": "c8-w4-b256-pf2-r5",
+      "replicate": 5,
+      "order": 29,
+      "cores": 8,
+      "workers": 4,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c2-w2-b256-pf2",
+      "run_id": "c2-w2-b256-pf2-r5",
+      "replicate": 5,
+      "order": 30,
+      "cores": 2,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2
+      ]
+    },
+    {
+      "config_id": "c1-w1-b256-pf2",
+      "run_id": "c1-w1-b256-pf2-r5",
+      "replicate": 5,
+      "order": 31,
+      "cores": 1,
+      "workers": 1,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf2",
+      "run_id": "c8-w8-b256-pf2-r5",
+      "replicate": 5,
+      "order": 32,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    },
+    {
+      "config_id": "c4-w2-b256-pf2",
+      "run_id": "c4-w2-b256-pf2-r5",
+      "replicate": 5,
+      "order": 33,
+      "cores": 4,
+      "workers": 2,
+      "batch": 256,
+      "prefetch": 2,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6
+      ]
+    },
+    {
+      "config_id": "c8-w8-b256-pf4",
+      "run_id": "c8-w8-b256-pf4-r5",
+      "replicate": 5,
+      "order": 34,
+      "cores": 8,
+      "workers": 8,
+      "batch": 256,
+      "prefetch": 4,
+      "cpu_affinity": [
+        0,
+        2,
+        4,
+        6,
+        8,
+        10,
+        12,
+        14
+      ]
+    }
+  ]
+}

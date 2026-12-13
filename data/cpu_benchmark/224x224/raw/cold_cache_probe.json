@@ -1,0 +1,24 @@
+{
+  "evidence": "measured",
+  "method": "Windows standby list purge request",
+  "administrator_token": false,
+  "ntstatus": "0xc0000061",
+  "before": {
+    "timestamp_utc": "2026-12-11T10:17:44.811975+00:00",
+    "system_cache_bytes": 1486450688,
+    "physical_available_bytes": 1145683968,
+    "physical_total_bytes": 14702026752,
+    "system_commit_bytes": 25075081216
+  },
+  "after": {
+    "timestamp_utc": "2026-12-11T10:17:44.812757+00:00",
+    "system_cache_bytes": 1486442496,
+    "physical_available_bytes": 1145675776,
+    "physical_total_bytes": 14702026752,
+    "system_commit_bytes": 25075081216
+  },
+  "rammap_vendor": "https://learn.microsoft.com/en-us/sysinternals/downloads/rammap",
+  "file_page_eviction_verified": false,
+  "cold_trials_run": 0,
+  "interpretation": "Cold cache is unverified. Aggregate counters cannot establish per-file eviction."
+}

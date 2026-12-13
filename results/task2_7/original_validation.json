@@ -1,0 +1,33 @@
+{
+  "policy": "crius",
+  "rounds": 2000,
+  "wall_seconds": 11645.627,
+  "mean_cluster_throughput_samples_per_s": 6770.595072,
+  "peak_cluster_throughput_samples_per_s": 10994.331,
+  "completed_jobs": 828,
+  "mean_completed_job_jct_s": 41647.82608695652,
+  "queue_time_records": 986,
+  "mean_queue_time_s": 29.20892494929006,
+  "native_dictionary_files": {
+    "resched_num": {
+      "bytes": 46887,
+      "sha256": "9ef45e62e244b5d926d6c0ab1f9496a1238148275e3095105c74e40295a20e72",
+      "verification": "native NumPy object header and nonempty payload; no unpickling"
+    },
+    "sched_overhead": {
+      "bytes": 61119,
+      "sha256": "8aaf10344a1058c48842b2bf82408e50faea54dd6de587841a5b18980a50656b",
+      "verification": "native NumPy object header and nonempty payload; no unpickling"
+    }
+  },
+  "evidence": "derived",
+  "prefix": {
+    "throughput_first_100": true,
+    "completed_jct_first_100": true,
+    "completed_queue_first_100": true,
+    "completed_events_first_100": true
+  },
+  "queue_prefix_scope": "completed jobs only",
+  "native_mean_final_job_scheduling_overhead_s": 7.433654110408524,
+  "max_completed_job_jct_s": 392700.0
+}

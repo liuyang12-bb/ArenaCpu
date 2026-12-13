@@ -1,0 +1,8 @@
+{
+  "evidence": "derived",
+  "status": "unverified",
+  "trials": 0,
+  "throughput": null,
+  "cpu_cost": null,
+  "probe_ntstatus": "0xc0000061"
+}

@@ -1,0 +1,14 @@
+{
+  "stage": "live checkpoint, not the final acceptance",
+  "evidence": "derived",
+  "last_logged_round_id": 429,
+  "stored_throughput_rounds": 429,
+  "native_process_exit_code": null,
+  "prefix": {
+    "throughput_first_100": true,
+    "completed_jct_first_100": true,
+    "completed_queue_first_100": true,
+    "completed_events_first_100": true
+  },
+  "queue_prefix_scope": "completed jobs only"
+}

@@ -1,0 +1,118 @@
+{
+  "evidence": "derived",
+  "rounds": 2000,
+  "matched": true,
+  "mismatch_counts": {
+    "reference_vs_full_round_id": 0,
+    "reference_vs_full_simulated_time": 0,
+    "reference_vs_full_gpu_placement_sha256": 0,
+    "reference_vs_full_running_aliases": 0,
+    "reference_vs_full_completed": 0,
+    "reference_vs_full_stored_throughput": 0,
+    "reference_vs_full_jct": 0,
+    "reference_vs_full_makespan": 0,
+    "reference_vs_full_sched_overhead_event_count": 0,
+    "ordinary_reference_thr": 0,
+    "ordinary_reference_jct": 0,
+    "ordinary_reference_queuing_time": 0,
+    "ordinary_full_thr": 0,
+    "ordinary_full_jct": 0,
+    "ordinary_full_queuing_time": 0,
+    "native_logs_completed_jobs_native_line": 0,
+    "native_logs_running_at_start": 0,
+    "native_logs_idle_gpu_at_start": 0,
+    "native_logs_gpu_change_decisions": 0
+  },
+  "first_mismatching_round_id": {
+    "reference_vs_full_round_id": null,
+    "reference_vs_full_simulated_time": null,
+    "reference_vs_full_gpu_placement_sha256": null,
+    "reference_vs_full_running_aliases": null,
+    "reference_vs_full_completed": null,
+    "reference_vs_full_stored_throughput": null,
+    "reference_vs_full_jct": null,
+    "reference_vs_full_makespan": null,
+    "reference_vs_full_sched_overhead_event_count": null,
+    "ordinary_reference_thr": null,
+    "ordinary_full_thr": null,
+    "native_logs_completed_jobs_native_line": null,
+    "native_logs_running_at_start": null,
+    "native_logs_idle_gpu_at_start": null,
+    "native_logs_gpu_change_decisions": null
+  },
+  "original": {
+    "policy": "crius",
+    "rounds": 2000,
+    "wall_seconds": 11645.627,
+    "mean_cluster_throughput_samples_per_s": 6770.595072,
+    "peak_cluster_throughput_samples_per_s": 10994.331,
+    "completed_jobs": 828,
+    "mean_completed_job_jct_s": 41647.82608695652,
+    "queue_time_records": 986,
+    "mean_queue_time_s": 29.20892494929006,
+    "native_dictionary_files": {
+      "resched_num": {
+        "bytes": 46887,
+        "sha256": "9ef45e62e244b5d926d6c0ab1f9496a1238148275e3095105c74e40295a20e72",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      },
+      "sched_overhead": {
+        "bytes": 61119,
+        "sha256": "8aaf10344a1058c48842b2bf82408e50faea54dd6de587841a5b18980a50656b",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      }
+    }
+  },
+  "reference": {
+    "policy": "crius",
+    "rounds": 2000,
+    "wall_seconds": 13291.673,
+    "mean_cluster_throughput_samples_per_s": 6770.595072,
+    "peak_cluster_throughput_samples_per_s": 10994.331,
+    "completed_jobs": 828,
+    "mean_completed_job_jct_s": 41647.82608695652,
+    "queue_time_records": 986,
+    "mean_queue_time_s": 29.20892494929006,
+    "native_dictionary_files": {
+      "resched_num": {
+        "bytes": 46887,
+        "sha256": "9ef45e62e244b5d926d6c0ab1f9496a1238148275e3095105c74e40295a20e72",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      },
+      "sched_overhead": {
+        "bytes": 61119,
+        "sha256": "7b593054035c8e17e2cb1c38982d5974b3539f1c2de0871808afcac8508bc613",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      }
+    }
+  },
+  "observed": {
+    "policy": "crius",
+    "rounds": 2000,
+    "wall_seconds": 13319.483,
+    "mean_cluster_throughput_samples_per_s": 6770.595072,
+    "peak_cluster_throughput_samples_per_s": 10994.331,
+    "completed_jobs": 828,
+    "mean_completed_job_jct_s": 41647.82608695652,
+    "queue_time_records": 986,
+    "mean_queue_time_s": 29.20892494929006,
+    "native_dictionary_files": {
+      "resched_num": {
+        "bytes": 46887,
+        "sha256": "9ef45e62e244b5d926d6c0ab1f9496a1238148275e3095105c74e40295a20e72",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      },
+      "sched_overhead": {
+        "bytes": 61119,
+        "sha256": "b4187067f1446218c33bd37cba3157be7c7c3253825e52781446fc47d9226c6e",
+        "verification": "native NumPy object header and nonempty payload; no unpickling"
+      }
+    }
+  },
+  "makespan_scope": "maximum completed end timestamp minus first trace timestamp; right censored",
+  "completed_trace_makespan_s": 599700,
+  "max_completed_job_jct_s": 392700,
+  "original_final_mean_scheduling_overhead_s": 7.433654110408524,
+  "observed_final_mean_scheduling_overhead_s": 8.62085607237029,
+  "mean_post_scheduler_observation_s": 0.010090271199922427
+}

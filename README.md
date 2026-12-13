@@ -39,3 +39,15 @@ python -B -m unittest discover -s tools -v
 `optimal` 选择主文件中的类别，其具体 AP 计划未知。数字三元组选择独立 Arena 估计文件。查询采用全量模型配置键和精确硬件键，缺失配置没有默认回退。模拟复现入口见[复现报告](docs/arena_reproduction.md#运行方法)。
 
 **结论 B。** 原版 Arena 和 FCFS 可用官方 Philly trace 进行 CPU-only 模拟。依赖隔离、Windows 导入顺序以及计划级和 GPT 数据缺口均已记录。未实现 CPU 数据管线 benchmark、混合性能模型、CPU/RAM 约束或新调度策略。
+
+## Task 2.7 决策关口
+
+本阶段固定同一官方提交，补跑 Philly / Crius 2,000 轮，并实测原尺寸 JPEG 的 224×224 输入管线。节点 CPU 需求由只读 GPU 放置和显式的数据部署假设推导。原始 Arena 调度器和数据库保持原样。
+
+- [原版 2,000 轮基线](docs/task2_7_crius_2000_report.md)
+- [224×224 JPEG 实测](docs/task2_7_224x224_benchmark.md)
+- [只读观察一致性](docs/task2_7_instrumentation_validation.md)
+- [逐节点 CPU 需求](docs/task2_7_node_cpu_demand.md)
+- [CPU/GPU 配比扫描](docs/task2_7_cpu_ratio_sweep.md)
+- [NO-GO 决策报告](docs/task2_7_go_no_go_decision.md)
+- [复跑命令](docs/task2_7_reproduction_commands.md)

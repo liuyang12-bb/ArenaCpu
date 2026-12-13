@@ -1,0 +1,67 @@
+{
+  "command": [
+    "${ARENA_WORKSPACE}\\.venv-arena\\Scripts\\python.exe",
+    "-B",
+    "-u",
+    "-X",
+    "faulthandler",
+    "-c",
+    "import cvxpy, runpy, sys; sys.argv = sys.argv[1:]; runpy.run_path(sys.argv.pop(0), run_name='__main__'); print('GPU runtime modules loaded:', sorted(set(m.split('.')[0] for m in sys.modules) & {'alpa', 'cupy', 'jax', 'jaxlib', 'ray', 'torch'}))",
+    "${PROJECT_ROOT}\\tools\\task2_7_observer.py",
+    "simulator.py",
+    "--policy=crius",
+    "--trace_type=philly",
+    "--max_sched_round=2000",
+    "--sched_with_opt",
+    "--enable_alpa",
+    "--result_dir=${PROJECT_ROOT}\\results\\task2_7\\crius_2000_ref\\metrics"
+  ],
+  "working_directory": "${ARENA_CHECKOUT}",
+  "policy": "crius",
+  "rounds_requested": 2000,
+  "commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "inputs": {
+    "trace_file": {
+      "path": "traces/simulate_trace_philly.csv",
+      "sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55"
+    },
+    "cluster_file": {
+      "path": "resources/sim_cluster_spec.json",
+      "sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac"
+    },
+    "database_file": {
+      "path": "database/prof_database.pkl",
+      "sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88"
+    },
+    "dp_memory_file": {
+      "path": "database/dp_mem.json",
+      "sha256": "11ff7e73c79b9fe2f7957387305a4f88c42f3ba8f8f5ec30148a6d1dd4031ff6"
+    },
+    "hardware_specs_file": {
+      "path": "resources/hardware_specs.py",
+      "sha256": "763372371fb00ee553832f066478b3a6f778a4fdc447ade8936f9874c53994a7"
+    }
+  },
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MPLBACKEND": "Agg",
+    "MPLCONFIGDIR": "${PROJECT_ROOT}\\.matplotlib",
+    "PYTHONHASHSEED": "0",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONPATH": "",
+    "ARENA_TASK27_OBSERVER": "reference",
+    "ARENA_TASK27_OUTPUT": "${PROJECT_ROOT}\\results\\task2_7\\crius_2000_ref"
+  },
+  "python_executable": "${ARENA_WORKSPACE}\\.venv-arena\\Scripts\\python.exe",
+  "launcher_pid": 22488,
+  "python_version": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "start_utc": "2026-12-11T13:29:48.497371+00:00",
+  "observer": {
+    "mode": "reference",
+    "script_sha256": "c01ac8b94aff4b44643dc7a62fdcc1afff78c346485977db0dfb9e299c46e514"
+  },
+  "simulator_pid": 24204,
+  "exit_code": 0,
+  "wall_seconds": 13291.673,
+  "end_utc": "2026-12-11T17:11:20.175090+00:00"
+}
