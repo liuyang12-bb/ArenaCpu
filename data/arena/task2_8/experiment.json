@@ -1,0 +1,26 @@
+{
+  "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "synergy_commit": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c",
+  "seed": 20261213,
+  "rounds": 240,
+  "round_seconds": 300,
+  "arena_trace_iterations_per_simulated_iteration": 5,
+  "small_job_reference_durations_seconds": [1800, 7200, 21600],
+  "scenarios": {
+    "original": {},
+    "mix20": {"small_job_arrival_share": 0.2},
+    "mix40": {"small_job_arrival_share": 0.4},
+    "burst": {"burst_arrival_events": 6, "small_jobs_per_event": 24},
+    "dense_burst": {"burst_arrival_events": 6, "small_jobs_per_event": 45}
+  },
+  "host_cpu_cores_per_gpu": [3, 6, 9, 12, 24],
+  "host_memory_gb_per_gpu": [62.5, 93.75, 125],
+  "primary_host_cpu_cores_per_gpu": 6,
+  "primary_host_memory_gb_per_gpu": 62.5,
+  "go_gate": {
+    "minimum_cpu_shortage_active_node_round_fraction": 0.05,
+    "minimum_affected_allocated_gpu_round_fraction": 0.10,
+    "minimum_gpu_weighted_reference_progress_loss": 0.05,
+    "minimum_gpu_weighted_progress_recoverable": 0.05
+  }
+}

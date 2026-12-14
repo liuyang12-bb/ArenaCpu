@@ -21,7 +21,7 @@ def canonical_hash(values):
     return sha256(stable_json(sorted(values)).encode()).hexdigest()
 
 
-def install(sim, out, mode, observation_file, hashes):
+def install(sim, out, mode, observation_file, hashes, *, profile_sources=None):
     from macro.macro_def import EMPTY_JOB_ID, IDLE_STATUS, INFEASIBLE_THR, SCHEDULING_INTERVAL
     from scheduler import Scheduler
 
@@ -31,6 +31,7 @@ def install(sim, out, mode, observation_file, hashes):
     latest = {}
     capturing = False
     initialized = False
+    profile_sources = profile_sources or {}
 
     @wraps(original_end)
     def after_end(self):
@@ -60,7 +61,8 @@ def install(sim, out, mode, observation_file, hashes):
                 pending_db.append({"is_feasible": bool(result[0]), "scheduler_samples_per_second": float(result[1]),
                                    "has_prof_data": result[2] is not None, "model_key": model_key,
                                    "exact_layout_key": gpu_key, "exact_optimal_iteration_seconds": float(seconds) if exact else None,
-                                   "evidence": "official_exact" if exact else "official_querier_fallback_or_infeasible"})
+                                   "evidence": (profile_sources.get(model_key, "official_exact") if exact
+                                                else "official_querier_fallback_or_infeasible")})
             return result
 
         @wraps(original_delta)
@@ -147,7 +149,8 @@ def install(sim, out, mode, observation_file, hashes):
             observation_file.write(stable_json({"round_id": round_id, "simulated_time": int(scheduler.global_timer),
                                    "interval_start": int(scheduler.global_timer-SCHEDULING_INTERVAL),
                                    "jobs": jobs_rows, "allocations": sorted(placements),
-                                   "source": "original Arena resource placement and observed optimal throughput query"})+"\n")
+                                   "source": ("Arena placement and observed queries with external profile inputs" if profile_sources
+                                              else "original Arena resource placement and observed optimal throughput query")})+"\n")
         timings = [float(v) for values in scheduler.job_sched_overhead_table.values() for v in values]
         proof = {"round_id": round_id, "simulated_time": int(scheduler.global_timer),
                  "gpu_placement_sha256": canonical_hash(bound),

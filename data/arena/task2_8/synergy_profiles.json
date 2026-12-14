@@ -1,0 +1,270 @@
+{
+  "evidence": "external_simulator_profile_from_synergy",
+  "source_repo": "https://github.com/msr-fiddle/synergy",
+  "source_commit": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c",
+  "source_license": "MIT",
+  "axis_source": "simulator/jobs/job.py",
+  "axis_source_sha256": "57ddba306983355cb2a62a7d0f18744a54ed8e60a62befb276a888fb1ff1189f",
+  "cpu_cores": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    12,
+    24
+  ],
+  "host_memory_gb": [
+    20.83,
+    62.5,
+    125,
+    187.5,
+    250
+  ],
+  "used_host_memory_gb_at_least": 62.5,
+  "interpretation": "The highest table rate is a resource-rich training reference, not a measured GPU-only ceiling.",
+  "profiles": {
+    "resnet18": {
+      "architecture": "resnet18",
+      "arena_model_name": "resnet18__imagenet",
+      "artifact_model": "res18_1",
+      "source_path": "simulator/models/res18_1.py",
+      "source_sha256": "4f6421a904476472db0a2d62f9130b16ca776f3a8d677283c40c3de457c7ac42",
+      "gpu_type": "v100",
+      "gpus": 1,
+      "layout": "1_v100_1_n_1_d",
+      "batch_images": 512,
+      "iteration_seconds_at_3_cores_62_5_gb": 0.64,
+      "normalized_throughput": [
+        [
+          0.1,
+          0.37,
+          0.37,
+          0.37,
+          0.37
+        ],
+        [
+          0.1,
+          0.72,
+          0.72,
+          0.72,
+          0.72
+        ],
+        [
+          0.1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0.1,
+          1.3,
+          1.3,
+          1.3,
+          1.3
+        ],
+        [
+          0.1,
+          1.53,
+          1.53,
+          1.53,
+          1.53
+        ],
+        [
+          0.1,
+          1.75,
+          1.75,
+          1.75,
+          1.75
+        ],
+        [
+          0.1,
+          2.4,
+          2.4,
+          2.4,
+          2.4
+        ],
+        [
+          0.1,
+          2.4,
+          2.4,
+          2.4,
+          2.4
+        ],
+        [
+          0.1,
+          2.4,
+          2.4,
+          2.4,
+          2.4
+        ]
+      ],
+      "peak_speedup": 2.4,
+      "reference_iteration_seconds": 0.26666666666666666,
+      "reference_images_per_second": 1920.0
+    },
+    "resnet50": {
+      "architecture": "resnet50",
+      "arena_model_name": "resnet50__imagenet",
+      "artifact_model": "res50_1",
+      "source_path": "simulator/models/res50_1.py",
+      "source_sha256": "699ade948408057199b50e6f34b98d71a37bc16638e12fe2ea144df11d53fd4d",
+      "gpu_type": "v100",
+      "gpus": 1,
+      "layout": "1_v100_1_n_1_d",
+      "batch_images": 512,
+      "iteration_seconds_at_3_cores_62_5_gb": 0.78,
+      "normalized_throughput": [
+        [
+          0.1,
+          0.4,
+          0.4,
+          0.4,
+          0.4
+        ],
+        [
+          0.1,
+          0.74,
+          0.74,
+          0.74,
+          0.74
+        ],
+        [
+          0.1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ],
+        [
+          0.1,
+          1.15,
+          1.15,
+          1.15,
+          1.15
+        ]
+      ],
+      "peak_speedup": 1.15,
+      "reference_iteration_seconds": 0.6782608695652175,
+      "reference_images_per_second": 754.8717948717948
+    },
+    "shufflenet": {
+      "architecture": "shufflenet_v2_x0_5",
+      "arena_model_name": "shufflenet__imagenet",
+      "artifact_model": "shufflenet_1",
+      "source_path": "simulator/models/shufflenet_1.py",
+      "source_sha256": "851ddd387c59f51bf50fcb1f701a7d7d07e1c5ccff5b9b37a9e8ae1426332948",
+      "gpu_type": "v100",
+      "gpus": 1,
+      "layout": "1_v100_1_n_1_d",
+      "batch_images": 512,
+      "iteration_seconds_at_3_cores_62_5_gb": 0.615,
+      "normalized_throughput": [
+        [
+          0.1,
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        [
+          0.1,
+          0.66,
+          0.66,
+          0.66,
+          0.66
+        ],
+        [
+          0.1,
+          1,
+          1,
+          1,
+          1
+        ],
+        [
+          0.1,
+          1.25,
+          1.25,
+          1.25,
+          1.25
+        ],
+        [
+          0.1,
+          1.53,
+          1.53,
+          1.53,
+          1.53
+        ],
+        [
+          0.1,
+          1.75,
+          1.75,
+          1.75,
+          1.75
+        ],
+        [
+          0.1,
+          2,
+          2,
+          2,
+          2
+        ],
+        [
+          0.1,
+          2,
+          2.89,
+          2.89,
+          2.89
+        ],
+        [
+          0.1,
+          2,
+          2.89,
+          2.89,
+          2.89
+        ]
+      ],
+      "peak_speedup": 2.89,
+      "reference_iteration_seconds": 0.21280276816608995,
+      "reference_images_per_second": 2405.9837398373984
+    }
+  }
+}

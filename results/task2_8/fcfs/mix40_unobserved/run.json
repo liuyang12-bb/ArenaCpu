@@ -1,0 +1,55 @@
+{
+  "scenario": "mix40",
+  "rounds": 240,
+  "policy": "fcfs",
+  "simulator_options": {
+    "enable_alpa": true,
+    "sched_with_opt": true
+  },
+  "observer": false,
+  "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "trace_sha256": "f09033b47caeef80dff69e6e6771a54bc153ac1cf4d23e4b3d6bc0a2f47cd63b",
+  "external_profiles_sha256": "03d8634edce889d4e4cb996ff4be9a857cecc74f26e8a086eb9c5b611d360e9b",
+  "external_models": [
+    "resnet18",
+    "resnet50",
+    "shufflenet"
+  ],
+  "official_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+  "cluster_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+  "runner_sha256": "346824e0c25eb3c7092e90e56f16349035ec46696a1d61429136c57b0ef10065",
+  "observer_sha256": "22c2ca57db57d5ffef5826912ec91ee96b07194213f77b503bb3ff6a26382976",
+  "command": [
+    "${ARENA_WORKSPACE}\\.venv-arena\\Scripts\\python.exe",
+    "-B",
+    "-u",
+    "${PROJECT_ROOT}\\tools\\task2_8_run_arena.py",
+    "mix40",
+    "--worker",
+    "--arena",
+    "${ARENA_CHECKOUT}",
+    "--inputs",
+    "${PROJECT_ROOT}\\data\\arena\\task2_8",
+    "--out",
+    "${PROJECT_ROOT}\\results\\task2_8\\fcfs\\mix40_unobserved",
+    "--rounds",
+    "240",
+    "--policy",
+    "fcfs",
+    "--without-observer"
+  ],
+  "working_directory": "${ARENA_CHECKOUT}",
+  "environment": {
+    "CUDA_VISIBLE_DEVICES": "-1",
+    "MPLBACKEND": "Agg",
+    "MPLCONFIGDIR": "${PROJECT_ROOT}\\.matplotlib",
+    "PYTHONNOUSERSITE": "1",
+    "PYTHONHASHSEED": "0",
+    "PYTHONPATH": ""
+  },
+  "python_version": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "started_utc": "2026-12-14T04:34:17.172224+00:00",
+  "exit_code": 0,
+  "wall_seconds": 14.466,
+  "ended_utc": "2026-12-14T04:34:31.640141+00:00"
+}

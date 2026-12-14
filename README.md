@@ -38,7 +38,7 @@ python -B -m unittest discover -s tools -v
 
 `optimal` 选择主文件中的类别，其具体 AP 计划未知。数字三元组选择独立 Arena 估计文件。查询采用全量模型配置键和精确硬件键，缺失配置没有默认回退。模拟复现入口见[复现报告](docs/arena_reproduction.md#运行方法)。
 
-**结论 B。** 原版 Arena 和 FCFS 可用官方 Philly trace 进行 CPU-only 模拟。依赖隔离、Windows 导入顺序以及计划级和 GPT 数据缺口均已记录。未实现 CPU 数据管线 benchmark、混合性能模型、CPU/RAM 约束或新调度策略。
+**Task 1 结论。** 原版 Crius 和 FCFS 可用官方 Philly trace 进行 CPU-only 模拟。依赖隔离、Windows 导入顺序以及计划级和 GPT 数据缺口见复现报告。
 
 ## Task 2.7 决策关口
 
@@ -51,3 +51,12 @@ python -B -m unittest discover -s tools -v
 - [CPU/GPU 配比扫描](docs/task2_7_cpu_ratio_sweep.md)
 - [NO-GO 决策报告](docs/task2_7_go_no_go_decision.md)
 - [复跑命令](docs/task2_7_reproduction_commands.md)
+
+## Task 2.8 混合负载可行性
+
+引入单卡 V100 的 ResNet18、ResNet50 和 ShuffleNet V2，运行 Philly 派生混合负载。使用原版 FCFS 和 Crius 输出的放置，离线计算 CPU、主机内存瓶颈和固定放置下的可恢复训练进度。单独运行 CPU-only JPEG 共置实验。
+
+- [实验结果与决策](docs/task2_8_report.md)
+- [方法、外部数据口径与复跑](docs/task2_8_experiment.md)
+- [Trace、配置与公开 profile](data/arena/task2_8)
+- [运行日志、原始 CPU 测量与结果图](results/task2_8)

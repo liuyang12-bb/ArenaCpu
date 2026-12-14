@@ -1,0 +1,107 @@
+{
+  "source_trace": "traces/simulate_trace_philly.csv",
+  "source_trace_sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+  "official_trace_jobs": 1938,
+  "window_rounds": 240,
+  "origin_trace_timestamp_s": 1945645,
+  "last_included_arrival_s": 2017645,
+  "scenarios": {
+    "original": {
+      "scenario_config": {},
+      "trace_sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+      "official_jobs_in_window": 86,
+      "added_in_window": 0,
+      "added_by_model": {},
+      "reference_duration_counts": {},
+      "offered_small_job_share": 0.0,
+      "first_added_arrival_offset_s": null,
+      "last_added_arrival_offset_s": null
+    },
+    "mix20": {
+      "scenario_config": {
+        "small_job_arrival_share": 0.2
+      },
+      "trace_sha256": "176d4ec909ad8ed16a7ac23ca9b8d5774387ce59142d10f37340d75b1b7596b9",
+      "official_jobs_in_window": 86,
+      "added_in_window": 21,
+      "added_by_model": {
+        "resnet18": 7,
+        "shufflenet": 7,
+        "resnet50": 7
+      },
+      "reference_duration_counts": {
+        "21600": 7,
+        "7200": 7,
+        "1800": 7
+      },
+      "offered_small_job_share": 0.19626168224299065,
+      "first_added_arrival_offset_s": 3501,
+      "last_added_arrival_offset_s": 50307
+    },
+    "mix40": {
+      "scenario_config": {
+        "small_job_arrival_share": 0.4
+      },
+      "trace_sha256": "f09033b47caeef80dff69e6e6771a54bc153ac1cf4d23e4b3d6bc0a2f47cd63b",
+      "official_jobs_in_window": 86,
+      "added_in_window": 57,
+      "added_by_model": {
+        "resnet50": 19,
+        "shufflenet": 19,
+        "resnet18": 19
+      },
+      "reference_duration_counts": {
+        "1800": 19,
+        "7200": 19,
+        "21600": 19
+      },
+      "offered_small_job_share": 0.3986013986013986,
+      "first_added_arrival_offset_s": 685,
+      "last_added_arrival_offset_s": 71976
+    },
+    "burst": {
+      "scenario_config": {
+        "burst_arrival_events": 6,
+        "small_jobs_per_event": 24
+      },
+      "trace_sha256": "46044e2a84771bcb5ec97c40e326dccf0eaed502823a9dedc31a997119b9d99a",
+      "official_jobs_in_window": 86,
+      "added_in_window": 144,
+      "added_by_model": {
+        "resnet18": 48,
+        "resnet50": 48,
+        "shufflenet": 48
+      },
+      "reference_duration_counts": {
+        "1800": 48,
+        "21600": 48,
+        "7200": 48
+      },
+      "offered_small_job_share": 0.6260869565217392,
+      "first_added_arrival_offset_s": 0,
+      "last_added_arrival_offset_s": 1893
+    },
+    "dense_burst": {
+      "scenario_config": {
+        "burst_arrival_events": 6,
+        "small_jobs_per_event": 45
+      },
+      "trace_sha256": "1b8a4462efe1b94884b6e3053c26056828b0dd86f727f2af28682329f3a782be",
+      "official_jobs_in_window": 86,
+      "added_in_window": 270,
+      "added_by_model": {
+        "resnet18": 90,
+        "shufflenet": 90,
+        "resnet50": 90
+      },
+      "reference_duration_counts": {
+        "7200": 90,
+        "1800": 90,
+        "21600": 90
+      },
+      "offered_small_job_share": 0.7584269662921348,
+      "first_added_arrival_offset_s": 0,
+      "last_added_arrival_offset_s": 1893
+    }
+  }
+}
