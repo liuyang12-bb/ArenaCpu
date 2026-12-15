@@ -1,0 +1,144 @@
+{
+  "description": "Task 4.4B static upper bounds on per-card data supply before GPU clipping",
+  "assumptions": [
+    "Count each (node capacity, occupied cards, template) once, including one solo state per capacity and template. No trace-frequency weighting.",
+    "At occupancy u, the per-card equal share is capacity/u times the resource budget per card.",
+    "For w focal cards, per-card upper bound = peer_min + (node_budget - u * peer_min) / w. The largest value occurs at w=1.",
+    "Reserve only the grid minimum for each other occupied card. Ignore peer speed floors, GPU ceilings, distributed layouts, queueing and migration.",
+    "Enumerate non-decreasing quotas from the equal share and compare response fractions. Percentages are relative to the shared fraction except joint_over_cpu_pct.",
+    "Supply ceilings are not observed speedups, scheduler decisions, trace frequencies, or JCT reductions."
+  ],
+  "cpu_per_card": 6,
+  "cache_gb_per_card": 62.5,
+  "peer_min_cpu_per_card": 1,
+  "peer_min_cache_gb_per_card": 62.5,
+  "node_counts": {
+    "a10": {
+      "cards": 2,
+      "nodes": 16
+    },
+    "a100": {
+      "cards": 4,
+      "nodes": 8
+    },
+    "a40": {
+      "cards": 2,
+      "nodes": 16
+    },
+    "v100": {
+      "cards": 16,
+      "nodes": 2
+    }
+  },
+  "cpu_rows_sensitive_to_cache": {
+    "cpu_cache_sensitive": [
+      12,
+      24
+    ],
+    "cpu_sensitive": [],
+    "low_sensitivity": []
+  },
+  "all_states": {
+    "states": 66,
+    "cache_only_gain_pct": {
+      "positive_states": 0,
+      "max_pct": 0.0
+    },
+    "cpu_only_gain_pct": {
+      "positive_states": 18,
+      "max_pct": 37.142857142857125
+    },
+    "joint_gain_pct": {
+      "positive_states": 20,
+      "max_pct": 65.14285714285715
+    },
+    "joint_over_cpu_pct": {
+      "positive_states": 8,
+      "max_pct": 44.50000000000001
+    }
+  },
+  "potential_colocation": {
+    "states": 57,
+    "cache_only_gain_pct": {
+      "positive_states": 0,
+      "max_pct": 0.0
+    },
+    "cpu_only_gain_pct": {
+      "positive_states": 18,
+      "max_pct": 37.142857142857125
+    },
+    "joint_gain_pct": {
+      "positive_states": 20,
+      "max_pct": 65.14285714285715
+    },
+    "joint_over_cpu_pct": {
+      "positive_states": 8,
+      "max_pct": 44.50000000000001
+    }
+  },
+  "potential_colocation_by_template": {
+    "cpu_cache_sensitive": {
+      "states": 19,
+      "cache_only_gain_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      },
+      "cpu_only_gain_pct": {
+        "positive_states": 9,
+        "max_pct": 14.28571428571428
+      },
+      "joint_gain_pct": {
+        "positive_states": 11,
+        "max_pct": 65.14285714285715
+      },
+      "joint_over_cpu_pct": {
+        "positive_states": 8,
+        "max_pct": 44.50000000000001
+      }
+    },
+    "cpu_sensitive": {
+      "states": 19,
+      "cache_only_gain_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      },
+      "cpu_only_gain_pct": {
+        "positive_states": 9,
+        "max_pct": 37.142857142857125
+      },
+      "joint_gain_pct": {
+        "positive_states": 9,
+        "max_pct": 37.142857142857125
+      },
+      "joint_over_cpu_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      }
+    },
+    "low_sensitivity": {
+      "states": 19,
+      "cache_only_gain_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      },
+      "cpu_only_gain_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      },
+      "joint_gain_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      },
+      "joint_over_cpu_pct": {
+        "positive_states": 0,
+        "max_pct": 0.0
+      }
+    }
+  },
+  "unrestricted_top_cache_improvements": 0,
+  "freeze_sha256": "16b392b0e289d538286154e7a805febc800dfc73e0db9b05137c55c5ad398ec7",
+  "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "script_sha256": "48af2cbcc7e4f4bcb38016a033c0ea93f88a7722bc62469866cbfbb4e3f8fa81",
+  "csv_sha256": "5b18e57c41a482d89877e2a402c0fae383768f3d3ba2afaecd952a3151079131"
+}

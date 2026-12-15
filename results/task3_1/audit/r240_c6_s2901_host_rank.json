@@ -1,0 +1,41 @@
+{
+  "run": "r240_c6_s2901_host_rank",
+  "rounds": 15951,
+  "jobs": 86,
+  "active_job_rounds": 71953,
+  "queued_job_rounds": 0,
+  "changes": 103,
+  "cards_by_lookup": {
+    "exact": 490756,
+    "native_fallback": 197892
+  },
+  "gpu_rounds": {
+    "early": 99656,
+    "drain": 588992
+  },
+  "full_rounds": {
+    "early": 0,
+    "drain": 0
+  },
+  "peak_queue": {
+    "early": 0,
+    "drain": 0
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "drain": 0
+  },
+  "swap_exceptions": 0,
+  "stderr_bytes": 0,
+  "decisions": {
+    "earlier": {
+      "upgrade_with_options": 174,
+      "upgrade_candidates": 501,
+      "upgrade_stopped": 0,
+      "upgrade_changed_target": 54,
+      "arrival_multiple": 5,
+      "arrival_changed": 4
+    }
+  },
+  "sources_match": true
+}

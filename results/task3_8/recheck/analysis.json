@@ -1,0 +1,971 @@
+{
+  "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+  "checks": [
+    {
+      "run": "m90_l3_c6_s3701_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3701,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "746f17359c90aa1bcd714d66ce1da3ab20cb7d4e3ae94233be4291e9d470020f",
+        "run.json": "7764b33063b3c4a89e64b376f15a4ffdb120a68ea8c31584a95d0676eaff3b08",
+        "metrics.json": "e8cbe4a29b4d7a012b3fa002d128c95556f291eb2fd90e8fd354dbd101f5525f",
+        "rounds.jsonl.gz": "77f1526c6e0b664db0388d661d8a56c0e38f8e4d8cc317d5b7e2952fdb5d687e"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3701_share",
+      "jobs": 160,
+      "rounds": 114,
+      "active_job_rounds": 5620,
+      "queued_job_rounds": 16,
+      "changes": 926,
+      "charge_s": 21080,
+      "gpu_rounds": 11739,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 2820,
+        "exact": 8919
+      },
+      "work_iterations": 320590,
+      "solves": 61
+    },
+    {
+      "run": "m90_l3_c6_s3702_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3702,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "63897a71c43f2dbafda9c345a7024614f70434e086bd4e83f26738f4fe1d96f2",
+        "run.json": "94a682716001e053e598fba7ece815a2e150f94787b5af1d24eb0a68ef733d59",
+        "metrics.json": "8d441aa67f0231afe588a616c31cabc40f1935c86135e8ba917df8f838d5e43e",
+        "rounds.jsonl.gz": "811d8af13540808669cafe57fae4d65a50dd2b65f0d93bed6489acea4f937634"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3702_share",
+      "jobs": 160,
+      "rounds": 117,
+      "active_job_rounds": 9549,
+      "queued_job_rounds": 310,
+      "changes": 1245,
+      "charge_s": 23100,
+      "gpu_rounds": 13542,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 2280,
+        "exact": 11262
+      },
+      "work_iterations": 370873,
+      "solves": 76
+    },
+    {
+      "run": "m90_l3_c6_s3703_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3703,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "3e25ab99b7826a3bde13b32c2885163a5b3da00488c409bbccbf82bd65297682",
+        "run.json": "03e24e1c165236d56d6f59366171101f3302b977da7e26456a3ae98e27a9f532",
+        "metrics.json": "735f2e76b49af59ce2153b7fbb27f669829ef29789ef78bb6ec03600031e4a40",
+        "rounds.jsonl.gz": "119ae326598a2e2aba7a8c2237f087eab62f6b94d076940b72e62e33c73e145c"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3703_share",
+      "jobs": 160,
+      "rounds": 63,
+      "active_job_rounds": 5518,
+      "queued_job_rounds": 115,
+      "changes": 1063,
+      "charge_s": 18510,
+      "gpu_rounds": 7581,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 932,
+        "exact": 6649
+      },
+      "work_iterations": 207350,
+      "solves": 47
+    },
+    {
+      "run": "m90_l3_c6_s3704_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3704,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "f4feca147c3e2811f32b2002ac56d11074f73a72a97aeec2e210e760a8c815d6",
+        "run.json": "d49d26489c73913732745ab10f7ec97ae8ea8173fabbf09ea58448a3f4503d09",
+        "metrics.json": "e3dac813aa4c0ed19d5a024d7e73b3e22f9a629a5a2f6096f0d96476cbaf4317",
+        "rounds.jsonl.gz": "2ad67a098d20178f23bab0ab6eddd69eea33ca79d2500e92ed5971103e224631"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3704_share",
+      "jobs": 160,
+      "rounds": 34,
+      "active_job_rounds": 1201,
+      "queued_job_rounds": 6,
+      "changes": 557,
+      "charge_s": 12130,
+      "gpu_rounds": 3709,
+      "gpu_rounds_by_lookup": {
+        "exact": 1945,
+        "native_fallback": 1764
+      },
+      "work_iterations": 85682,
+      "solves": 27
+    },
+    {
+      "run": "m90_l3_c6_s3705_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3705,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "7dbe383e785d9edbc1b8598decd307cfafb585c15b6e7ee38e45398dd4ecbaf1",
+        "run.json": "0ca7722ef9e31a94cdca4dec4d64beb2b0e7d993d5008710ed7495b4699811a4",
+        "metrics.json": "d638cbb0fae8dd9bc31348af4dc521509c581163d505a41aec6b97dfb29c35f0",
+        "rounds.jsonl.gz": "d126008a2fd68331d3f400dd59b96af0ae370a9a9f598424bf5e8fc2c943be30"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3705_share",
+      "jobs": 160,
+      "rounds": 124,
+      "active_job_rounds": 2401,
+      "queued_job_rounds": 35,
+      "changes": 879,
+      "charge_s": 17130,
+      "gpu_rounds": 7622,
+      "gpu_rounds_by_lookup": {
+        "exact": 3358,
+        "native_fallback": 4264
+      },
+      "work_iterations": 147383,
+      "solves": 39
+    },
+    {
+      "run": "m90_l3_c6_s3706_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3706,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "6850379d5548224324a938382b9e888d3f8e543c2f7e88b9979858d9df678a8c",
+        "run.json": "42d770838147caf89891b4a1d83d65ac0fd0f875d233218dec9d4e33456de591",
+        "metrics.json": "f284ba06a65226b82d27bd536a25363cee7d473790b03ec68732b9c803548d97",
+        "rounds.jsonl.gz": "9ad7cd13ce54e6424c2d4a64126b436467b2d10be1dadb449bed922c07c9c96a"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3706_share",
+      "jobs": 160,
+      "rounds": 173,
+      "active_job_rounds": 4741,
+      "queued_job_rounds": 82,
+      "changes": 1179,
+      "charge_s": 25350,
+      "gpu_rounds": 15207,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 6620,
+        "exact": 8587
+      },
+      "work_iterations": 369400,
+      "solves": 78
+    },
+    {
+      "run": "m90_l3_c6_s3707_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3707,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "7502440fff057a0773df663d60cd4af192913c21374c887bcaa6532b05ce960d",
+        "run.json": "ff22bb40dda2d9e4fd62859d9319bb919cc4dc65de72b98250fedc0b72d10ebf",
+        "metrics.json": "208f9af5bbe1f9875d7c135312745217a01a768e5896d120869fa7a6d263d4d8",
+        "rounds.jsonl.gz": "3d6420d8fd714f6520f277223bc9ba17db48b7a3c024ca7eee04049459015882"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3707_share",
+      "jobs": 160,
+      "rounds": 83,
+      "active_job_rounds": 2536,
+      "queued_job_rounds": 23,
+      "changes": 959,
+      "charge_s": 19160,
+      "gpu_rounds": 7899,
+      "gpu_rounds_by_lookup": {
+        "exact": 4251,
+        "native_fallback": 3648
+      },
+      "work_iterations": 197147,
+      "solves": 45
+    },
+    {
+      "run": "m90_l3_c6_s3708_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3708,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "4a3d9c91d1b260b24b8a8e69233c3d3c265226dd6d7a810b20bee2eb672046a5",
+        "run.json": "c38b48e3abf74467a33a229e3e9d7f2736676de462daa0ca7d77836be1ee3adb",
+        "metrics.json": "98b6a768f33b40cef0af9a76f8daee6242f68aa31efe1b6f6e0ff2dbc6446ef8",
+        "rounds.jsonl.gz": "50ddedbdca8c87a4ff58c00dd57fcc30e7b990fb9fc4a465cd29d6b6565102b0"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c6_free_s3708_share",
+      "jobs": 160,
+      "rounds": 71,
+      "active_job_rounds": 4934,
+      "queued_job_rounds": 32,
+      "changes": 923,
+      "charge_s": 18630,
+      "gpu_rounds": 8313,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 1980,
+        "exact": 6333
+      },
+      "work_iterations": 213237,
+      "solves": 50
+    },
+    {
+      "run": "m30_l3_c6_s3701_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3701,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "59fca1a3acbba7ad0c72979b5cefd811c8698b7da27608d93a54c1341a6c5bd4",
+        "run.json": "b0e49eef5dfd39567ff36317c20462345ec592533a9256541de59b0ee8097d63",
+        "metrics.json": "dcd1407f4c4f72b2d8749f6f801a8e0772cbae283dfbfbd40ea4e887f02c8976",
+        "rounds.jsonl.gz": "a8162260eeacecf684fe56322b6d5ecb7e3df69ba03991c3d1d70afa69d0258d"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3701_share",
+      "jobs": 160,
+      "rounds": 131,
+      "active_job_rounds": 5890,
+      "queued_job_rounds": 22,
+      "changes": 968,
+      "charge_s": 21780,
+      "gpu_rounds": 13020,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 3716,
+        "exact": 9304
+      },
+      "work_iterations": 320590,
+      "solves": 66
+    },
+    {
+      "run": "m30_l3_c6_s3702_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3702,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "082bd722e7d87fa9bcd897f6f8b393cb967d0ac1a81cd41a49b7ed8c6086fba8",
+        "run.json": "9d68c9341f4aba70d6d0c941fc11cde48b66566c6d5a4824656c52aa447ec4c5",
+        "metrics.json": "9ef897c553a1533ad962c8ca79784817fee6731ee88788ca6cfa91e89d970a18",
+        "rounds.jsonl.gz": "598b0441930b9c6d9c3ff0c6b0e57324095e271f20e710143f860a6f4b386863"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3702_share",
+      "jobs": 160,
+      "rounds": 137,
+      "active_job_rounds": 10326,
+      "queued_job_rounds": 321,
+      "changes": 1414,
+      "charge_s": 25680,
+      "gpu_rounds": 15550,
+      "gpu_rounds_by_lookup": {
+        "exact": 12282,
+        "native_fallback": 3268
+      },
+      "work_iterations": 370873,
+      "solves": 86
+    },
+    {
+      "run": "m30_l3_c6_s3703_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3703,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "b4ec6ec448bc9c92fb8e6ccf7fcb1616648753e20f2d21f52abafcb0fe1a4b17",
+        "run.json": "c95575bd445eb66187febeda3cbddcd01cf63d796808a1cfc03a5f32d4a2e1c4",
+        "metrics.json": "e757c0bc1c33c213daee5f7fbf9346a43bd3da5ea8fd762362ff3df4ce77eda1",
+        "rounds.jsonl.gz": "be4000ef0c1a3e5dc9761738c7be3d49d0731543bcdcdb9448eb5615e34972db"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3703_share",
+      "jobs": 160,
+      "rounds": 71,
+      "active_job_rounds": 5855,
+      "queued_job_rounds": 116,
+      "changes": 1201,
+      "charge_s": 22040,
+      "gpu_rounds": 8764,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 1540,
+        "exact": 7224
+      },
+      "work_iterations": 207350,
+      "solves": 59
+    },
+    {
+      "run": "m30_l3_c6_s3704_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3704,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "d02871061afd5d1cdfe88a754c40efee4d0e29ce2b041e8787a23c15a9dd81ef",
+        "run.json": "096c7296561613b22537cf9b1f22ec7a42e9f4188a03b7d752b6031bfa1e1fce",
+        "metrics.json": "9fc285526f3470d81e66e2faf2c4ad3db4dca78a1a3032189c06d0e8a57a74a4",
+        "rounds.jsonl.gz": "af02e764d6846cdb7913e94b48287a19a1783c67bc21c1698b9e0455bcd5ef4a"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3704_share",
+      "jobs": 160,
+      "rounds": 35,
+      "active_job_rounds": 1162,
+      "queued_job_rounds": 3,
+      "changes": 593,
+      "charge_s": 13040,
+      "gpu_rounds": 3950,
+      "gpu_rounds_by_lookup": {
+        "exact": 1910,
+        "native_fallback": 2040
+      },
+      "work_iterations": 85682,
+      "solves": 30
+    },
+    {
+      "run": "m30_l3_c6_s3705_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3705,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "ab8056fc7c3637c27cf6010c242f8fc2a7f2dd1e0771855c2cc02b34e6df31fd",
+        "run.json": "eb4a66a6e1c1b39408107bc914b2e8bee16b67600d6ece21df99510c7c74691f",
+        "metrics.json": "bd0f5f853962f952da12406348b66a688171836a2c0aea5a4a30ab778174084a",
+        "rounds.jsonl.gz": "c7ae7179ab6eeedad7241d08781c6ace14bd04bae5d15ac1958345d0b4c0377e"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3705_share",
+      "jobs": 160,
+      "rounds": 124,
+      "active_job_rounds": 2537,
+      "queued_job_rounds": 22,
+      "changes": 962,
+      "charge_s": 19230,
+      "gpu_rounds": 7396,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 3756,
+        "exact": 3640
+      },
+      "work_iterations": 147383,
+      "solves": 43
+    },
+    {
+      "run": "m30_l3_c6_s3706_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3706,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "13fb947a10ef9e8f33c8f278b473894a0d518811db22f4f1ae121597fe4fd7c1",
+        "run.json": "c25cb68c6487ccc9ba5f64772f3ae6b9d9c44d2176084ce771b57bf423594964",
+        "metrics.json": "b16dbf47324c6221be8670d985636cca6774da839b242013aad47d4b829537b4",
+        "rounds.jsonl.gz": "592670f7b4b1cf26473003edfd4c5b51df90f7fefaf9493bef8c6074b6252461"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3706_share",
+      "jobs": 160,
+      "rounds": 178,
+      "active_job_rounds": 4990,
+      "queued_job_rounds": 78,
+      "changes": 1197,
+      "charge_s": 27170,
+      "gpu_rounds": 16896,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 8340,
+        "exact": 8556
+      },
+      "work_iterations": 369400,
+      "solves": 82
+    },
+    {
+      "run": "m30_l3_c6_s3707_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3707,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "8eefa63522b0351ec17e3b4f9dd03afd452bde738cd78228534e067485c8c072",
+        "run.json": "564f123adb07bd6f5154cfdbc843d0e7227ce636797f323eaee8bf3ca80189ab",
+        "metrics.json": "9f00289e15f252e9134ba04221ae9be9f48d88d65e1ec16b7b94cd511f9a6d80",
+        "rounds.jsonl.gz": "a538cfcb7ad07f7bc6d75ae3f4e784f1e1b25c53702edba585a3c8af261007f2"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3707_share",
+      "jobs": 160,
+      "rounds": 83,
+      "active_job_rounds": 2721,
+      "queued_job_rounds": 8,
+      "changes": 1035,
+      "charge_s": 21650,
+      "gpu_rounds": 8337,
+      "gpu_rounds_by_lookup": {
+        "exact": 4297,
+        "native_fallback": 4040
+      },
+      "work_iterations": 197147,
+      "solves": 53
+    },
+    {
+      "run": "m30_l3_c6_s3708_staged",
+      "mix": 30,
+      "load": 3,
+      "cpu": 6,
+      "seed": 3708,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "9f9241d4af403e939937be015d8df62bf56f40e77e6324ab694aac82b04276f5",
+        "run.json": "5789bba56a02f1177ec4243e1c567d9b2405370bf3d4d3e2fbcae3b5ade49957",
+        "metrics.json": "1382f36d2bd959f90a3e7cc58707ae7443cf3c93b3470f20cb2074775439c9fc",
+        "rounds.jsonl.gz": "c81c931abf917cb41c86f36ac9b748993a9b56947459d9f9d2a04d469810da34"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m30_l3_c6_free_s3708_share",
+      "jobs": 160,
+      "rounds": 82,
+      "active_job_rounds": 5218,
+      "queued_job_rounds": 14,
+      "changes": 958,
+      "charge_s": 19890,
+      "gpu_rounds": 9378,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 2656,
+        "exact": 6722
+      },
+      "work_iterations": 213237,
+      "solves": 55
+    },
+    {
+      "run": "m90_l3_c3_s3701_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3701,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "8f06a9a1616f2f391e80c0e4b8499b8263931b8e9cfc74413171839ba1d20a47",
+        "run.json": "7b295ce7c467906005b82bcb46c9594628f15220addf646567fbac834466df82",
+        "metrics.json": "777e5eab3d93c22c7d34bc9b4322676dc36eeb27f29fd476cfe174c9326edce4",
+        "rounds.jsonl.gz": "03c53ec6ee670a0f27de0745a887f10349c4c3dc95d729bfcf7ef0ee5c64d2f0"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3701_share",
+      "jobs": 160,
+      "rounds": 160,
+      "active_job_rounds": 6837,
+      "queued_job_rounds": 27,
+      "changes": 945,
+      "charge_s": 22270,
+      "gpu_rounds": 16635,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 5424,
+        "exact": 11211
+      },
+      "work_iterations": 320590,
+      "solves": 66
+    },
+    {
+      "run": "m90_l3_c3_s3702_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3702,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "97941408717b0ae2035aec9f4fb0540d6cdcfa24647aa87b433f85046544caa1",
+        "run.json": "20901e6a0eb58736922c2827e9ee34fbb5f68f27375b7fa5865dd15292e483e4",
+        "metrics.json": "52427d1a093d4aeeb10d92141293596d2e82aa75c7499b201d46d4732baf4030",
+        "rounds.jsonl.gz": "70fd7e5dc35a9e08293ef02237543976af0d0e945f9c09a8f72ed72152bbfe3b"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3702_share",
+      "jobs": 160,
+      "rounds": 164,
+      "active_job_rounds": 12634,
+      "queued_job_rounds": 413,
+      "changes": 1367,
+      "charge_s": 25810,
+      "gpu_rounds": 20217,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 4892,
+        "exact": 15325
+      },
+      "work_iterations": 370873,
+      "solves": 91
+    },
+    {
+      "run": "m90_l3_c3_s3703_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3703,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "0354215468175c8da1679770d94f47083749552d9be51affe52708188dfa0511",
+        "run.json": "c56c0cec54ba7aa64ba127e56dcfb389007a7af7f3fa9430a41f824fb1b78f5f",
+        "metrics.json": "8f113c37367014624371437abf261b42b359f327c7ff6ed92ab951f14a5c836c",
+        "rounds.jsonl.gz": "41733a93da166aa8fed20f3afbe554db2555a88abd917ff75b5cfde1d1766d5d"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3703_share",
+      "jobs": 160,
+      "rounds": 92,
+      "active_job_rounds": 6906,
+      "queued_job_rounds": 153,
+      "changes": 1168,
+      "charge_s": 21880,
+      "gpu_rounds": 11032,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 2248,
+        "exact": 8784
+      },
+      "work_iterations": 207350,
+      "solves": 61
+    },
+    {
+      "run": "m90_l3_c3_s3704_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3704,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "7b77ab8196a4ef08279a950aa477cc9d081e6838a6f972a5955ef123482a14b8",
+        "run.json": "c070cb570b385a27eac02292c9b6a24bcab9e6a82513e1999e50fac89971d5d7",
+        "metrics.json": "0a49862e5fcf7567a6cb56fb451ba8875d4e26477d1f4b0392b8bd8c6a81b071",
+        "rounds.jsonl.gz": "973d0fa5e92339190d0a9d234c3e6932ec52cbcd6031f35fe1b59f882d405eee"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3704_share",
+      "jobs": 160,
+      "rounds": 44,
+      "active_job_rounds": 1504,
+      "queued_job_rounds": 6,
+      "changes": 658,
+      "charge_s": 15540,
+      "gpu_rounds": 4639,
+      "gpu_rounds_by_lookup": {
+        "exact": 2279,
+        "native_fallback": 2360
+      },
+      "work_iterations": 85682,
+      "solves": 36
+    },
+    {
+      "run": "m90_l3_c3_s3705_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3705,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "3c749fe88c99eb761f3c750dc506f2e5555ace2951b3a60a0f4e11cd1ad862df",
+        "run.json": "5b1b2e36b0d45fdf0f59cad80e1c3a23ecbb1b8dfdcc6c93496bae6815e1733f",
+        "metrics.json": "bd5c823b0a98c3efabb02dcf7511b574326b3417a8123c990b32b7d4607666ed",
+        "rounds.jsonl.gz": "f7652058f65a5d8ac54668a156001be58b77f851060ec162f0d3f77fdad30d8b"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3705_share",
+      "jobs": 160,
+      "rounds": 132,
+      "active_job_rounds": 3297,
+      "queued_job_rounds": 16,
+      "changes": 1000,
+      "charge_s": 19090,
+      "gpu_rounds": 8737,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 4304,
+        "exact": 4433
+      },
+      "work_iterations": 147383,
+      "solves": 50
+    },
+    {
+      "run": "m90_l3_c3_s3706_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3706,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "9c8d787ce5ac009a3a4697047c6bbe05e69bcdeec5f45ea58d98a2141a61840a",
+        "run.json": "77994bf0c0c26fb76ecd7ba6635b683a56be52b7611dcd0e1b7b40ee42dd95a7",
+        "metrics.json": "f3b883afaa03a2c657b7c023fca476e961bc563cfb93f185c3e15e6670e02971",
+        "rounds.jsonl.gz": "264d2a934a5b77e116b2faf901db3c2d176f6c6120d38ccb58afed6e2747a8af"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3706_share",
+      "jobs": 160,
+      "rounds": 209,
+      "active_job_rounds": 6606,
+      "queued_job_rounds": 102,
+      "changes": 1432,
+      "charge_s": 31120,
+      "gpu_rounds": 19936,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 9768,
+        "exact": 10168
+      },
+      "work_iterations": 369400,
+      "solves": 81
+    },
+    {
+      "run": "m90_l3_c3_s3707_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3707,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "bf8e948529e00e961a6f29393f841d8096270729ebde18cdcae19de3a44f635c",
+        "run.json": "cc0566e819439be31a7aa5c173cc932a542e4a8bd91a0ee60b7ae5f8322bfa47",
+        "metrics.json": "b18bc681853190c17bb6c55aa0c6aa3a9260af0035094db6be98e15a7d601cd3",
+        "rounds.jsonl.gz": "5cfcd2c38cb38b9d76e7f0a95f7dfb654c54a5bd417da8a060f32cedb09afef1"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3707_share",
+      "jobs": 160,
+      "rounds": 118,
+      "active_job_rounds": 3453,
+      "queued_job_rounds": 5,
+      "changes": 1190,
+      "charge_s": 24750,
+      "gpu_rounds": 10349,
+      "gpu_rounds_by_lookup": {
+        "exact": 5189,
+        "native_fallback": 5160
+      },
+      "work_iterations": 197147,
+      "solves": 60
+    },
+    {
+      "run": "m90_l3_c3_s3708_staged",
+      "mix": 90,
+      "load": 3,
+      "cpu": 3,
+      "seed": 3708,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "16d45bba1caa6168f11f6d8063b48ab85345adf1caa516e802da2ca66d559e10",
+        "run.json": "be42e5b736671c9ff9b42986c0d35d11bab366a6e72db945f921c90311f29488",
+        "metrics.json": "d5bf29ab6b09480c0a7bae9a2dfb1fb74805cda3c44e76eb78a74f2a243c6ccf",
+        "rounds.jsonl.gz": "07a6c602b1634826fa65dd159397691403142545d64ecb9974caffa8f14b5d33"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l3_c3_free_s3708_share",
+      "jobs": 160,
+      "rounds": 101,
+      "active_job_rounds": 6407,
+      "queued_job_rounds": 22,
+      "changes": 993,
+      "charge_s": 21090,
+      "gpu_rounds": 11847,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 3128,
+        "exact": 8719
+      },
+      "work_iterations": 213237,
+      "solves": 59
+    },
+    {
+      "run": "m90_l6_c6_s3701_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3701,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "ed6ada4ba3f9ab1c795f12e2baa5289cce05db70dff02f48cf1881edd48a6f21",
+        "run.json": "da747a6cf006b26f4040dc6e19ad3b332cdc0c54acf21411f54344290738d478",
+        "metrics.json": "636466e940452a1be7b2ecf9953f4b25e188d6ac238797a88c4f9de242282b31",
+        "rounds.jsonl.gz": "4d8d43fbb5b1331ce8bcb36bcadd94da33edfdbeab4b9ae1bc0f4751994003b4"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3701_share",
+      "jobs": 160,
+      "rounds": 104,
+      "active_job_rounds": 5680,
+      "queued_job_rounds": 14,
+      "changes": 868,
+      "charge_s": 19080,
+      "gpu_rounds": 11604,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 2556,
+        "exact": 9048
+      },
+      "work_iterations": 320590,
+      "solves": 52
+    },
+    {
+      "run": "m90_l6_c6_s3702_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3702,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "a70a55a0d14cc8629382f23f5284654d4165957160440a6e78e97c14045f1de7",
+        "run.json": "31ad6899add0d87f49fe1e77e240648886e82fdab1cbcdafcab5cd273613c906",
+        "metrics.json": "1c91caa43fdccb1ea58b19105f95d7e57218d5ca9b962ec79a99dd67d6dbd1b8",
+        "rounds.jsonl.gz": "c2dd633af4fd4c2efb0279c7b73e8286acad1a13481f94a0679e218683c1ecd2"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3702_share",
+      "jobs": 160,
+      "rounds": 118,
+      "active_job_rounds": 9697,
+      "queued_job_rounds": 400,
+      "changes": 1318,
+      "charge_s": 24270,
+      "gpu_rounds": 13496,
+      "gpu_rounds_by_lookup": {
+        "exact": 11452,
+        "native_fallback": 2044
+      },
+      "work_iterations": 370873,
+      "solves": 71
+    },
+    {
+      "run": "m90_l6_c6_s3703_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3703,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "9ff89b3cff51e2186b5ff2755ee88e1e28f6046d6d15d906ad4e2b05679dbd07",
+        "run.json": "323981d4b323ed61a6e2676b022ac79940cfa856513de427cd3373ce79466602",
+        "metrics.json": "ed49ef2a81851d4061999835904c5d99758a9fd40bfaef815e794fdf6823cb57",
+        "rounds.jsonl.gz": "1d249d339106da226b2a28e91e42102c1085b30b588060dca4ec6bf95eb74edb"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3703_share",
+      "jobs": 160,
+      "rounds": 62,
+      "active_job_rounds": 5683,
+      "queued_job_rounds": 118,
+      "changes": 936,
+      "charge_s": 15750,
+      "gpu_rounds": 7518,
+      "gpu_rounds_by_lookup": {
+        "exact": 6694,
+        "native_fallback": 824
+      },
+      "work_iterations": 207350,
+      "solves": 39
+    },
+    {
+      "run": "m90_l6_c6_s3704_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3704,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "746839f34c1d9f273a3d35045fe4130db5bbc5852de46e12846c67f2e9834d1b",
+        "run.json": "605c279d15c3006096f64b39965a7dcbe44fb905db039abf4813428c4d7792f7",
+        "metrics.json": "c13acc84fdee2948cfd3733e66ff6b5e11f97c724824758274d50058e9e88458",
+        "rounds.jsonl.gz": "9ff49fed1610e7bb4e7b2fef8dec1fb361358fcdf58b2eb49fcd22b942958916"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3704_share",
+      "jobs": 160,
+      "rounds": 34,
+      "active_job_rounds": 1330,
+      "queued_job_rounds": 4,
+      "changes": 592,
+      "charge_s": 12050,
+      "gpu_rounds": 3579,
+      "gpu_rounds_by_lookup": {
+        "exact": 2067,
+        "native_fallback": 1512
+      },
+      "work_iterations": 85682,
+      "solves": 27
+    },
+    {
+      "run": "m90_l6_c6_s3705_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3705,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "e98e48d060ca26e788dec083675dac13f62cdc2a98feb7d913b2d2ee0337e9ce",
+        "run.json": "9bc97ffb728b5cd18d92e8bd4a35d05bc89f453a717761f057cc6673419bb6f1",
+        "metrics.json": "4568f6c5caa0ffa55283e3c1cadd44e6ff6e6dc62df32ac969ade3ee565a4062",
+        "rounds.jsonl.gz": "8dac4d1f4efc826c3529576cbbf5f934c4eb152c4ac3b516027330fcd9e31153"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3705_share",
+      "jobs": 160,
+      "rounds": 124,
+      "active_job_rounds": 2569,
+      "queued_job_rounds": 80,
+      "changes": 780,
+      "charge_s": 14650,
+      "gpu_rounds": 7550,
+      "gpu_rounds_by_lookup": {
+        "exact": 3390,
+        "native_fallback": 4160
+      },
+      "work_iterations": 147383,
+      "solves": 39
+    },
+    {
+      "run": "m90_l6_c6_s3706_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3706,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "0750033089c32d4377a44f2a3529040ab797529d9493086a484b478c8aedc219",
+        "run.json": "1efdaf953b92045b08166f04b0619d41b8d3ff2daecf753c50b014af46ae7265",
+        "metrics.json": "7cdc57f288ed68eb13ca2c04bb3040ede280d9c269f858f60440bdec2e1d9b2a",
+        "rounds.jsonl.gz": "c859f87f7276c8f9f0c5e13546dd5cd068c565df0904db28f3a8db9980be1bb6"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3706_share",
+      "jobs": 160,
+      "rounds": 174,
+      "active_job_rounds": 5774,
+      "queued_job_rounds": 60,
+      "changes": 1278,
+      "charge_s": 26020,
+      "gpu_rounds": 15336,
+      "gpu_rounds_by_lookup": {
+        "exact": 9036,
+        "native_fallback": 6300
+      },
+      "work_iterations": 369400,
+      "solves": 75
+    },
+    {
+      "run": "m90_l6_c6_s3707_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3707,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "d9b2d605163273037cb7f65991b5e431fe67a7bc029ba9f35ab186bb4fc9dfdd",
+        "run.json": "7e0b8a13233ad60195092661aef890e9ecf6016b4c3f2545919922c8a8336987",
+        "metrics.json": "7325bb8a8d83bc57af89dc99a9d7c0377e8f3b576172b809180009afa4c66a62",
+        "rounds.jsonl.gz": "3ab179d91cc50b0d2a3f05d5ed462b344fd70857ad38d4f90cb96e680541d962"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3707_share",
+      "jobs": 160,
+      "rounds": 82,
+      "active_job_rounds": 2845,
+      "queued_job_rounds": 10,
+      "changes": 999,
+      "charge_s": 19690,
+      "gpu_rounds": 7854,
+      "gpu_rounds_by_lookup": {
+        "exact": 4354,
+        "native_fallback": 3500
+      },
+      "work_iterations": 197147,
+      "solves": 43
+    },
+    {
+      "run": "m90_l6_c6_s3708_staged",
+      "mix": 90,
+      "load": 6,
+      "cpu": 6,
+      "seed": 3708,
+      "policy": "staged",
+      "files": {
+        "jobs.json": "b63aa215b5c38b027891ed9f96c5ae69e4af3d8182be52783749bebc21c42994",
+        "run.json": "904fd3b6926f147ed089c4682c13f2628f31e8c0d5f4dfcc8f550ba233c971ae",
+        "metrics.json": "0dbd6eca44945e3d6467635aeac79a339e7175a405baac799c06e9daa5ba2f7b",
+        "rounds.jsonl.gz": "f93f781d01ecb078b83db9597904e7452078331358d84659a72dec71f95bc2f2"
+      },
+      "freeze_sha256": "16f5ad860f19e044e75b64952e1fb430642095741684bea9a6bfc9b0cdaf90b5",
+      "auditor_sha256": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+      "baseline": "m90_l6_c6_free_s3708_share",
+      "jobs": 160,
+      "rounds": 67,
+      "active_job_rounds": 5453,
+      "queued_job_rounds": 30,
+      "changes": 947,
+      "charge_s": 17840,
+      "gpu_rounds": 8023,
+      "gpu_rounds_by_lookup": {
+        "native_fallback": 1444,
+        "exact": 6579
+      },
+      "work_iterations": 213237,
+      "solves": 49
+    }
+  ],
+  "output_sha256": {
+    "runs.csv": "7fd17df96ea70ce22185935c295ad95b3838c12807637c28bd6c377ed46cc11c",
+    "summary.csv": "0c45b3c335468861283bc2dd126f89ef8f9deaec054ff7fd92d7518d5545f9fa",
+    "pairs.csv": "00eae25e5294332a845b9e85f08dc215bc581cc89d3282f450364693252addd3"
+  },
+  "scope": "Post-hoc reproduction on original workloads. Not independent validation."
+}

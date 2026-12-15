@@ -1,0 +1,41 @@
+{
+  "stop_reason": "drained",
+  "rounds": 392,
+  "submitted": 320,
+  "completed": 320,
+  "mean_jct_s": 14488.125,
+  "p95_jct_s": 33600,
+  "mean_queue_s": 2145.0,
+  "schedule_mean_wall_s": 0.39463773520431145,
+  "schedule_total_wall_s": 154.69799220009008,
+  "gpu_rounds_by_template": {
+    "cpu_sensitive": 4479,
+    "low_sensitivity": 12313,
+    "cpu_cache_sensitive": 6096
+  },
+  "gpu_rounds_by_gpu": {
+    "a40": 6189,
+    "a100": 6902,
+    "v100": 4885,
+    "a10": 4912
+  },
+  "gpu_rounds_by_lookup": {
+    "native_fallback": 8276,
+    "exact": 14612
+  },
+  "slowed_gpu_rounds_by_template": {
+    "low_sensitivity": 7133,
+    "cpu_sensitive": 3148,
+    "cpu_cache_sensitive": 4510
+  },
+  "lost_progress_gpu_rounds_by_template": {
+    "low_sensitivity": 2025.2583699962624,
+    "cpu_sensitive": 686.1704277744457,
+    "cpu_cache_sensitive": 1478.5122714065596
+  },
+  "host_profile_lookups": {
+    "above_last_tabulated_row_or_column": 4,
+    "supported": 29140
+  },
+  "gpu_runtime_modules": []
+}

@@ -1,0 +1,12 @@
+{
+  "stage": "stream",
+  "post_hoc": true,
+  "output_sha256": {
+    "increments.csv": "fb33879310e7b8b7b44b94549ae640c1a0a6371ee2011d0566a1f081b0119bc8",
+    "sizes.csv": "0e0ec8261fffb485bfa8a6810f6e347204ff409ca33f246c3e2c564669ace97c",
+    "actions.csv": "5a3f57004c62a0408e5933650bd4f2b7e5eb7c49107e4b7a85ad9fa85db3b4eb"
+  },
+  "analysis_sha256": "f02bdf0563616939ce8e10edb72b5fa99184919bd6b69e4499978860c134d769",
+  "source_sha256": "f610fff8d502ca18c256aaa7336b1b185881f0509d532884eeba93dc28fa5251",
+  "description": "Quarter jobs by predicted initial single-card time within each window. Policy increments compare adjacent variants. Positive is better. Intervals are exploratory and use whole-window paired draws."
+}

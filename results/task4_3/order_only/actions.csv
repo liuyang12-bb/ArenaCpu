@@ -1,0 +1,9 @@
+run,seed,policy,jobs,rounds,priority_batches,priority_changed,slot_decisions,slot_gpu_rounds,slot_reconfigs,slot_charge_s
+m30_l3_c6_s4601_order_only,4601,order_only,320,210,64,17,151,21274,989,19870
+m30_l3_c6_s4602_order_only,4602,order_only,320,210,69,21,164,22726,796,17570
+m30_l3_c6_s4603_order_only,4603,order_only,320,205,69,28,164,24392,870,18420
+m30_l3_c6_s4604_order_only,4604,order_only,320,248,70,20,158,23604,886,18920
+m30_l3_c6_s4605_order_only,4605,order_only,320,405,61,22,155,24544,787,17420
+m30_l3_c6_s4606_order_only,4606,order_only,320,421,72,25,165,27487,878,18590
+m30_l3_c6_s4607_order_only,4607,order_only,320,197,77,23,169,23355,830,17700
+m30_l3_c6_s4608_order_only,4608,order_only,320,266,71,21,160,23831,854,18130

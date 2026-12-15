@@ -1,0 +1,53 @@
+{
+  "run": "balanced_s4601_joint_backfill",
+  "round": 40,
+  "first_attempts": [
+    [
+      "job_211",
+      true
+    ],
+    [
+      "job_214",
+      false
+    ],
+    [
+      "job_264",
+      true
+    ]
+  ],
+  "ready": 100,
+  "attempt_count": 31,
+  "stop": "blocked",
+  "jobs": [
+    {
+      "role": "first_failed",
+      "job": "job_214",
+      "initial": 2,
+      "effective": 1,
+      "arrival": 28,
+      "start": 41,
+      "model": "moe_690M_256",
+      "estimated_minutes": 53.334060606060596
+    },
+    {
+      "role": "same_level_start",
+      "job": "job_264",
+      "initial": 1,
+      "effective": 1,
+      "arrival": 34,
+      "start": 40,
+      "model": "bert_760M_128",
+      "estimated_minutes": 17.514
+    },
+    {
+      "role": "fastest_excluded",
+      "job": "job_235",
+      "initial": 2,
+      "effective": 2,
+      "arrival": 30,
+      "start": 43,
+      "model": "moe_690M_256",
+      "estimated_minutes": 13.76381818181818
+    }
+  ]
+}

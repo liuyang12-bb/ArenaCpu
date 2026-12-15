@@ -1,0 +1,63 @@
+{
+  "run": "r1440_c3_s2901_gpu_norm",
+  "rounds": 76696,
+  "jobs": 794,
+  "active_job_rounds": 933170,
+  "queued_job_rounds": 2430,
+  "changes": 2002,
+  "cards_by_lookup": {
+    "exact": 6076880,
+    "native_fallback": 935748
+  },
+  "gpu_rounds": {
+    "early": 104660,
+    "middle": 756266,
+    "busy": 614400,
+    "drain": 5537302
+  },
+  "full_rounds": {
+    "early": 0,
+    "middle": 137,
+    "busy": 480,
+    "drain": 608
+  },
+  "peak_queue": {
+    "early": 0,
+    "middle": 3,
+    "busy": 19,
+    "drain": 18
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "middle": 33,
+    "busy": 1731,
+    "drain": 666
+  },
+  "swap_exceptions": 1,
+  "stderr_bytes": 0,
+  "decisions": {
+    "earlier": {
+      "upgrade_with_options": 1052,
+      "upgrade_candidates": 24175,
+      "upgrade_stopped": 179,
+      "upgrade_changed_target": 422,
+      "arrival_multiple": 273,
+      "arrival_changed": 75
+    },
+    "busy": {
+      "upgrade_with_options": 105,
+      "upgrade_candidates": 5777,
+      "upgrade_stopped": 0,
+      "upgrade_changed_target": 70,
+      "arrival_multiple": 149,
+      "arrival_changed": 3
+    },
+    "drain": {
+      "upgrade_with_options": 588,
+      "upgrade_candidates": 25581,
+      "upgrade_stopped": 200,
+      "upgrade_changed_target": 311
+    }
+  },
+  "sources_match": true
+}

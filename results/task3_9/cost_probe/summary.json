@@ -1,0 +1,280 @@
+{
+  "post_hoc": true,
+  "eligible_for_primary": false,
+  "native_search_constraints": false,
+  "design": "Staged complete replan. Retain per-job per-node lowest overlapping slot IDs, fill by sorted alias. Bill once for any acquired slot. Frozen planner estimate.",
+  "paired_windows": 8,
+  "jobs_per_arm": 1280,
+  "script_sha256": "7d2fbda12ca693d550ce5bb6b3dc7164889e22d283a4c1d8e34d9a682adb2eb9",
+  "undefined_reductions": "A zero baseline has no percentage reduction. CSV cell left blank.",
+  "freeze_sha256": "47f3ed5a05e03a879f569935aca9ee01a15b9f2c6b0294ca732053cd33b59a72",
+  "summary": {
+    "seed": "pooled",
+    "share_mean_jct_s": 12677.109375,
+    "share_p95_jct_s": 25500,
+    "share_mean_queue_s": 88.125,
+    "share_charges": 5057,
+    "free_mean_jct_s": 9288.28125,
+    "free_p95_jct_s": 18300,
+    "free_mean_queue_s": 112.96875,
+    "free_charges": 9207,
+    "retained_mean_jct_s": 9290.390625,
+    "retained_p95_jct_s": 18300,
+    "retained_mean_queue_s": 108.75,
+    "retained_charges": 8917,
+    "retained_vs_free_mean_jct_s_reduction_pct": -0.02271006813019394,
+    "retained_vs_free_p95_jct_s_reduction_pct": 0.0,
+    "retained_vs_free_mean_queue_s_reduction_pct": 3.734439834024894,
+    "retained_vs_share_mean_jct_s_reduction_pct": 26.715228604707054,
+    "retained_vs_share_p95_jct_s_reduction_pct": 28.235294117647058,
+    "retained_vs_share_mean_queue_s_reduction_pct": -23.404255319148938,
+    "free_vs_share_mean_jct_s_reduction_pct": 26.73186784743663,
+    "free_vs_share_p95_jct_s_reduction_pct": 28.235294117647058,
+    "free_vs_share_mean_queue_s_reduction_pct": -28.191489361702125,
+    "share_charge_s": 97010,
+    "free_charge_s": 185050,
+    "retained_charge_s": 180720
+  },
+  "windows": {
+    "3901": {
+      "charges_s": {
+        "share": 10940,
+        "free": 22140,
+        "retained": 22370
+      },
+      "files": {
+        "free": {
+          "jobs.json": "af497233fdd7e029f7c403485dab201da2313ba319f492246835eaf80037186b",
+          "metrics.json": "7d69578c8f6de213f480bdee02e5a72c12e3d72c4e87584b0be1bedad0743c54",
+          "run.json": "a61f8e0de998264b0cb54fee294ccbfb390eb14581627cba63a0850a24370d40",
+          "rounds.jsonl.gz": "a477041b44c00db1af77a851632043201110586cc83a3ab645eaf3f0f1aa7175"
+        },
+        "share": {
+          "jobs.json": "17fcfc0a4b2881f9f2c5f6b15de48f12a0e3bd2351566d8d9f7e068f478ccdf9",
+          "metrics.json": "968a73873d76bfb209eb9d86f27f30471afbe8374f29ef14433d01b0591c783f",
+          "run.json": "c2e9e56030ce3e749b499e609526b31c7ab68ffa4c6dda823b9ddac9d6b756c8",
+          "rounds.jsonl.gz": "46eb187c1458166fb020fa9cfb5fd2112b1639985f4431fa3da8b6ac54dfa609",
+          "slots.jsonl.gz": "eaa0d2dca4d44bbb9612455509536122c0555ae5bb5ae851bf1ff8490bd80979"
+        },
+        "retained": {
+          "jobs.json": "91746c4da63ee6bb5dde3cdcbe922c288826d9eca3d6f27c8f728b7b56392aca",
+          "metrics.json": "3d97d098749b7086a2c897e9a16ea074fab113c400280044a3295d95d0d4f7fb",
+          "run.json": "93de15822bed7bc01e464123714989f0e0f1b275591532808c4a6369437c9dad",
+          "rounds.jsonl.gz": "f623e51f868e75f2431cd764798afc22ec9776b4bfa3c6ad321a408e6fd2ae65"
+        }
+      },
+      "waived_shrinks": 36,
+      "first_different_bill_round": 1
+    },
+    "3902": {
+      "charges_s": {
+        "share": 13360,
+        "free": 20240,
+        "retained": 20370
+      },
+      "files": {
+        "free": {
+          "jobs.json": "ee04f11a6e82c15b080cbb3bd9126500b4b6da29fdac26670ccc8bc6f02e1a43",
+          "metrics.json": "ccd7dbb6e82bc4a6db56a39f0d8b6cae357a2d41b79803cb738f2218dedb157f",
+          "run.json": "915bc51b051e81968be299b9c21237c52046f045a4851448b18edb722b6ba938",
+          "rounds.jsonl.gz": "81161bedf7d7fb8419a9d1297c9ef0b29882af84cea696d336a2bf181cebf3ff"
+        },
+        "share": {
+          "jobs.json": "9b0408a07b2da8aed8d4ffe69fff07e844995395bddc71433f6ca77d5a2b27dd",
+          "metrics.json": "b8f839508ff32abb716a1b3012caf354df224c7067ef54b9dfea952c38716c22",
+          "run.json": "2f693582ec4e5feb3ae03bb088047b6886bd8a865132bbe8cfb7c374edc9afc8",
+          "rounds.jsonl.gz": "a032f82dbf9aa851b44fd0d40cd599ecf0cc633bdd8b5cd2495226e2d0ce1821",
+          "slots.jsonl.gz": "3f0d0ac4b3618af6db4db85d4d697b8857f1e922e05aac0003ed5188a1ae2ff2"
+        },
+        "retained": {
+          "jobs.json": "524f62bec1d83873565db326b4811980a5e8d85db56254c90c650ac33a780384",
+          "metrics.json": "b7eadde6eefc6c1c0c4478e2b92f4be95c5729d6ffb9d35568f382565231490c",
+          "run.json": "821dfb18c443b7d22458d0e2acc106da254eb6919b8a97c69a9e88ed4427d8ab",
+          "rounds.jsonl.gz": "ac1a0e0b6da20b00b6b760e794ecd9382d2d3b32e0c5b754c2364d02bec294c9"
+        }
+      },
+      "waived_shrinks": 22,
+      "first_different_bill_round": 1
+    },
+    "3903": {
+      "charges_s": {
+        "share": 13030,
+        "free": 21330,
+        "retained": 20880
+      },
+      "files": {
+        "free": {
+          "jobs.json": "fb83a78050a665848ff99658eece4c4f0ddbfcf285d497862c0e313c58e463f0",
+          "metrics.json": "04118e12242204c4f8bc15ec38528dc7a191b2d53b9810a7e4608eb5723df8ee",
+          "run.json": "d44b1b69b531bd7a4d0873beff7ef00ce4cf1448d109bab520a5cdca2674906d",
+          "rounds.jsonl.gz": "3cb2f46b3d732df3608943072bb9597f731e545a3211e3b6f00dd26e82cf92d9"
+        },
+        "share": {
+          "jobs.json": "b35511ea289a6cc5d30f89eede173d975cac89feb04012bfd9e48cbe257bbe20",
+          "metrics.json": "3c94c11cab759649029187fcbbd11940dc7bc9e366b6955725cb52586ac87be3",
+          "run.json": "3027b2c947b6c1ec328f5d47fcd214668d5d56b67ca2ef997774015bea17f9e7",
+          "rounds.jsonl.gz": "a7808ef1ae6f66a6928a440c26ea42ac62528a5671f8c7f5fc2ed172eb073202",
+          "slots.jsonl.gz": "4f74134556c5d9980b0f0dcf5f6bbcf8bec23b2ecd555e43b01b7a834a9d1567"
+        },
+        "retained": {
+          "jobs.json": "5953ec411e581485f0d2adb192c1256a992f18862f0bfd01ea596913880c5a92",
+          "metrics.json": "983bd6e7b305d8415bc8b050596ad2fcdeb2b2249509376f88b764114baefdeb",
+          "run.json": "3e58ab583027b6a5f983c442e257e2a369f1cd065eb7d7439ebc9fe867f54bb5",
+          "rounds.jsonl.gz": "e6ea18d7a7fb03516bae5a96e974af981298e6d2e87fbc01cc200c922685468c"
+        }
+      },
+      "waived_shrinks": 15,
+      "first_different_bill_round": 1
+    },
+    "3904": {
+      "charges_s": {
+        "share": 12660,
+        "free": 27180,
+        "retained": 27270
+      },
+      "files": {
+        "free": {
+          "jobs.json": "4c61b79495efd6e30d4f32d1cd3b7220d51b99e7a6f4cbed0809ddefdbf9b239",
+          "metrics.json": "21e9efb106e13736c93d02f71da79c300a65b2b24d901e3a9e9c8d383a984f8b",
+          "run.json": "cba5dc7feec7e0a507e45ffe854e3cb085da2fe3fc9d01cc735b7f457fb42971",
+          "rounds.jsonl.gz": "cc11bf5fed7560219d8aa2e9b65b0ab2960f77e13570568f5493365c6b9443f2"
+        },
+        "share": {
+          "jobs.json": "a41fa48294b0dfc794dac449b021e3c67974deef102c33001510151833bb4bcb",
+          "metrics.json": "fe113f2b4e5c703152c6a32c65c0d706b2a11550b14686a510f78dddc2ef816c",
+          "run.json": "b323f84baca93f8666873989973ef22de20a10fa282c09108f14e8bb198c5fc9",
+          "rounds.jsonl.gz": "910a575475d05756ed6f1d276075670bef5f14bdd9f313705fafdd7fe89c1df1",
+          "slots.jsonl.gz": "a1867a36f5014bb8728ac4a95e1cc9ec6dd1bf894d2556edd299b80af3170337"
+        },
+        "retained": {
+          "jobs.json": "7d1ff2be8e9ccc5458d9da586de32847a7907227b9e1fa95d8d551e9eb5de0df",
+          "metrics.json": "4594dee688f0d21bb2fc781546b5b0df342311691b6afbf57cb8ab3b5caf52a9",
+          "run.json": "0712f241414179ad3a49c9401c6a011662f31457e688db3af2ad80963c6b18ea",
+          "rounds.jsonl.gz": "90047c35ee421711302ca075af2ca096c706e32cd9a7fa8531074528db830c51"
+        }
+      },
+      "waived_shrinks": 24,
+      "first_different_bill_round": 1
+    },
+    "3905": {
+      "charges_s": {
+        "share": 12380,
+        "free": 27280,
+        "retained": 25140
+      },
+      "files": {
+        "free": {
+          "jobs.json": "c466275daf930e98510beec3fb3ca806590c7faf2ff8e9e3e415e6a0e0f7c498",
+          "metrics.json": "9cca16d773976bb14ceb9eb93eec304382a6d120b6d08477b076d45e33a50cd1",
+          "run.json": "fc39f36f993f22aa0649aab565254e491b6d272199224bd05d5ac5cee28dd1d6",
+          "rounds.jsonl.gz": "a1e4b824fc54f442d3f779c3bfc9bc3bcf08a51db28be057adb7b9c6360e731a"
+        },
+        "share": {
+          "jobs.json": "37ffb4bb2f9ca3cc742c3c1da9f867893503ba912e81784958a50dc676582034",
+          "metrics.json": "d15f4ff38d6818c7a8ec9d1cecefe7243b1c0d2d6bd67aa19ceab3648bfed2e2",
+          "run.json": "5bef8152708f5368b7ae02d70508dafe612b512daf25f2824f902d5f7fd2bd91",
+          "rounds.jsonl.gz": "19bb80c0fe3706107eefcfa9c48226a5aace9b5b57f8aa671c726004720168c2",
+          "slots.jsonl.gz": "269f9700222bf04072eea5ad2d8ceb9cc1a8ddfee2e0549a31ef5782ed50c2b6"
+        },
+        "retained": {
+          "jobs.json": "cdb8123ecf32e791e2e9254a8b5c6004a9114445064a6d94d28ddee4b4b42ed0",
+          "metrics.json": "863261529144728760cb372c356892b954cf24350a7b93c16f72752656e28579",
+          "run.json": "c4a8bf6f45b07b5294e87097da259533370a1e0ef071bb0157da8ac3d5670219",
+          "rounds.jsonl.gz": "a70374b7890428020b20cda406b402626746997b9e24bd2d41c9bc029d361972"
+        }
+      },
+      "waived_shrinks": 29,
+      "first_different_bill_round": 2
+    },
+    "3906": {
+      "charges_s": {
+        "share": 11290,
+        "free": 22800,
+        "retained": 22150
+      },
+      "files": {
+        "free": {
+          "jobs.json": "cdce1fc7054049bd6447fe192578100dff794e990a6f17074caded750919fb7b",
+          "metrics.json": "3aff07db277b915ab6754ca234e452afbf2d18dac82a66a9586c521b56bb3f98",
+          "run.json": "aad707e1448e9c0065d4227c3978caaeed9593005daedb21482870d94cb16330",
+          "rounds.jsonl.gz": "90b8c4dece20639915ccd659b9ee91b93a62998b7d87197ff01993d32a787760"
+        },
+        "share": {
+          "jobs.json": "dac090aafad2dd8d1c8721497041912d0e08e37a496894be531e2824214154e7",
+          "metrics.json": "0c42b05bea615a1ae6fe7e25d90837f13ae4beb048098646489b1f2efeef4d9d",
+          "run.json": "925235a469a071f3d3fb017b872ba4cec64357952c645dced9da96390b949299",
+          "rounds.jsonl.gz": "ac86a27dbdab6d5fc9e7c6fecc0758b2cd18370320178605ae30689e42722a1f",
+          "slots.jsonl.gz": "117bb352343b5558cf029740369f0be14a8636c6f3d54bfcedd412545472eef3"
+        },
+        "retained": {
+          "jobs.json": "efa191ac90de61045a28f926ec3d658370dbc3c45b6b8b71b657489636d3986f",
+          "metrics.json": "8e696ddb0e21b6ecec3aaab37d47e744a508147c3d8a8228d96682d6f3392203",
+          "run.json": "ea814c261a5ad5e7ae2374840fafa997f478677e5d2cf47d9cb6a0950800b286",
+          "rounds.jsonl.gz": "c195a37814bb649e41dcc80397636eb63aad2b6bba938c00ad52743b57278247"
+        }
+      },
+      "waived_shrinks": 23,
+      "first_different_bill_round": 1
+    },
+    "3907": {
+      "charges_s": {
+        "share": 10890,
+        "free": 21450,
+        "retained": 19940
+      },
+      "files": {
+        "free": {
+          "jobs.json": "21b17346cd95386c01d060881c924554fea9d3deeb09a12b394c517cf91f1ac8",
+          "metrics.json": "330db83e2490e2c5904af44276d3c3ac171df5dbe2816898112c49c9dbe9ed68",
+          "run.json": "ebb9529ac8edcd2d7882851fcc92dfdd6b78e24658b6aa4c004b3c203686a7fc",
+          "rounds.jsonl.gz": "88d2c41d25f464c9c7860a489e81c62897fdca8ffe0af482474f74e6a7ff1d2b"
+        },
+        "share": {
+          "jobs.json": "24fc2b358578a0ea837b0fcab7ee486a851b4b97aa6a1ae784772d5d1ed9e83b",
+          "metrics.json": "541cbc9ca15834f540c7316f8fe3b63c1d9c6c3625b0f743c1e08f9de1ea3306",
+          "run.json": "d724bff950fc444f233e1cc6d00fc8f018bc4e1f3b0e6bab2566920d2a244c54",
+          "rounds.jsonl.gz": "a46335c44a61f7ddf280e99078f1f694c29c1280c35823706766bb5adbc15d98",
+          "slots.jsonl.gz": "d9c7370f961fd7ee7796833e946d9b98f4985beca3d0be9952a728149246b510"
+        },
+        "retained": {
+          "jobs.json": "d6ef9bced418500321fe7370d0331b038253aa0a224446af6d05a1bde1979e4a",
+          "metrics.json": "e02c3082211b58dc2a67c1e014749f1545dde257d5677b0fce584b1e5300fddb",
+          "run.json": "46f1107b2487cb8a365b229814228e059ed22fe2725a2392650b2e9debaa00f5",
+          "rounds.jsonl.gz": "8eaf2d58d8787ce7a97fdd01f2ed3b7c3e99fb59efc1464df9cad557ab53341c"
+        }
+      },
+      "waived_shrinks": 16,
+      "first_different_bill_round": 1
+    },
+    "3908": {
+      "charges_s": {
+        "share": 12460,
+        "free": 22630,
+        "retained": 22600
+      },
+      "files": {
+        "free": {
+          "jobs.json": "c3ac3c4ef5829cdfc567c9ac31f8e7759cac524bcb9bbc92593c3647dae2efa9",
+          "metrics.json": "49e99c287f7ac6c8189bd1d02a83c23da8c09b07b5536514d5f558f9f9fca6a6",
+          "run.json": "0f0accfc307ea2d9533018621347b3e582f5d4de7c201f0cc54056da78e5dbdf",
+          "rounds.jsonl.gz": "a9c79aff1b46c7f2f5089c50dcf5c9e8d85c39e1963230483155fb14648b2912"
+        },
+        "share": {
+          "jobs.json": "b442247f625803327c569b3b6e90d490a812df6ed6df840a087b21ccdf0e6c6d",
+          "metrics.json": "b3cdf907ed6fa05ae670994dea9b47e0eba93e4b9323b00be1bc43421f4317f5",
+          "run.json": "3a06977d8be2bed539611b82871eb22c524179019cfcf69d15308b6be5b97c57",
+          "rounds.jsonl.gz": "575e13107938752511200006e7035c34c6e734e9f38ed4ad4fc0a52a419309d5",
+          "slots.jsonl.gz": "6b74cae6750d35a2cbcff9dae7430ff9277ede8e34da6688b793f69a5d2fc452"
+        },
+        "retained": {
+          "jobs.json": "e659d39ae4ffebbc483067cebbb53fe2a00f1bb6e34fe18ee8986809a9a9ec5d",
+          "metrics.json": "936eaaa128bbbcd306ea9eabb2cb556d1d4ce6a181e6fd24dd8ae4ad05863065",
+          "run.json": "92fbd59a9c8507ba0f9c311f3d9780734dd3a68baf56eaf5e406fa1a9b04d862",
+          "rounds.jsonl.gz": "ff8e049110d3e0c7bae5fbd5f14cffddbb59dfa35f47f0767e4b1ed1b129cadc"
+        }
+      },
+      "waived_shrinks": 33,
+      "first_different_bill_round": 1
+    }
+  }
+}

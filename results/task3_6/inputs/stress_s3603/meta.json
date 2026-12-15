@@ -1,0 +1,42 @@
+{
+  "scenario": "stress",
+  "seed": 3603,
+  "jobs": 256,
+  "rounds": 39,
+  "target_load": 6,
+  "cost_gpu_ms": 22421422445,
+  "load": 5.988627789797008,
+  "reference_fallback": 16,
+  "trace_sha256": "8c7e7ca474d6722557ad35aa8a854d64002b41a06a4f14f5ea5120b06c8721e7",
+  "topology_sha256": "d5e7d3faf25ae5a9dfa05fdae5b7051aacdb7f7a6bf28ddae47f19ab733b2844",
+  "source_begin": 512,
+  "source_end_exclusive": 768,
+  "tick_first": 138844,
+  "tick_last": 243984,
+  "tick_ids_sha256": "d9ba32684d4b5884b680bef7a28d3be5f32adff5e21fb25eb814a6ca1136dc81",
+  "original_jobs_sha256": "58ff753847c8ca6fec4d74d17cc2cbf8e826966a3cd6eb751cb16bf022794d6c",
+  "cards": {
+    "2": 56,
+    "1": 21,
+    "4": 179
+  },
+  "models": {
+    "bert__760M": 26,
+    "moe__690M": 65,
+    "bert__1.3B": 17,
+    "moe__2.4B": 40,
+    "wide_resnet__2B": 7,
+    "moe__1.3B": 57,
+    "wide_resnet__500M": 16,
+    "moe__10B": 10,
+    "wide_resnet__1B": 5,
+    "bert__2.6B": 9,
+    "wide_resnet__4B": 4
+  },
+  "gpus": {
+    "a10": 72,
+    "a40": 93,
+    "v100": 39,
+    "a100": 52
+  }
+}

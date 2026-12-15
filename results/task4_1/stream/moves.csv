@@ -1,0 +1,7 @@
+mix,policy,phase,kind,moves,move_rounds,donor_cards_released,target_shortfall,no_idle_moves,rhd_debit,donor_kept,donor_kept_pct,receiver_kept,receiver_kept_pct,both_kept,both_kept_pct
+30,reclaim,submission,all,89,47,159,138,78,55,89,100.0,89,100.0,89,100.0
+30,reclaim,submission,grow,89,47,159,138,78,55,89,100.0,89,100.0,89,100.0
+30,reclaim,submission,htc,0,0,0,0,0,0,0,,0,,0,
+30,reclaim,drain,all,106,81,287,245,82,37,105,99.05660377358491,101,95.28301886792453,101,95.28301886792453
+30,reclaim,drain,grow,106,81,287,245,82,37,105,99.05660377358491,101,95.28301886792453,101,95.28301886792453
+30,reclaim,drain,htc,0,0,0,0,0,0,0,,0,,0,

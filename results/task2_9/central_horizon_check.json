@@ -1,0 +1,24 @@
+{
+  "c6_mix50_s2901_central_prop": {
+    "default_horizon_rounds": 30240,
+    "default_horizon_completed": 85,
+    "unfinished_at_default_horizon": [
+      "job_0027"
+    ],
+    "extended_rounds": 31890,
+    "extended_completed": 86,
+    "matching_prefix_rounds": 30240,
+    "prefix_uncompressed_sha256": "be21b0516c7bd0ac467def520517aab5e9a56e2e00227f3347fe9d1633281e79"
+  },
+  "c6_mix50_s2901_central_share": {
+    "default_horizon_rounds": 30240,
+    "default_horizon_completed": 85,
+    "unfinished_at_default_horizon": [
+      "job_0027"
+    ],
+    "extended_rounds": 31890,
+    "extended_completed": 86,
+    "matching_prefix_rounds": 30240,
+    "prefix_uncompressed_sha256": "ca0b5d1852b39a58fbbaf7a0b2818f01b3574b663997b755d6fe4fae0f39d279"
+  }
+}

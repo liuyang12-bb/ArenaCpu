@@ -1,0 +1,582 @@
+{
+  "gpu_capacity": 1280,
+  "interval_s": 300,
+  "submission_rounds": 1440,
+  "definitions": {
+    "windows": "Inclusive event indices. Named windows omit drain. All includes drain if present.",
+    "carried": "Previous post-scheduling state before arrivals and completions at the first decision.",
+    "queue": "Post-decision pending intervals, including suspensions and unfinished jobs, clipped to window.",
+    "saturation": "Post-decision GPU allocation, not utilization. Free cards need not admit pending jobs.",
+    "host": "Assigned budgets, not measured utilization. Loss = 100 * GPU-weighted mean(1 - effective/G).",
+    "colocation": "At least two different running jobs on the same physical node."
+  },
+  "unfinished_pending_seconds": 247200,
+  "mean_observed_queue_s_all_arrivals": 325.31486146095716,
+  "p95_observed_queue_s_all_arrivals": 1500,
+  "windows": {
+    "0-239": {
+      "rounds": 240,
+      "before_first_decision": {
+        "round": null,
+        "running": 0,
+        "pending": 0,
+        "allocated_gpus": 0
+      },
+      "after_first_decision": {
+        "round": 0,
+        "running": 2,
+        "pending": 0,
+        "allocated_gpus": 16
+      },
+      "after_last_decision": {
+        "round": 239,
+        "running": 67,
+        "pending": 0,
+        "allocated_gpus": 664
+      },
+      "arrivals": 86,
+      "completions": 19,
+      "observed_jobs": 86,
+      "unfinished_jobs": 67,
+      "gpu_rounds": 99753,
+      "gpu_hours": 8312.75,
+      "mean_gpu_allocation_pct": 32.4716796875,
+      "peak_gpu_allocation_pct": 56.25,
+      "rounds_at_least_90pct": 0,
+      "full_rounds": 0,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 64590,
+          "mean_gpu_allocation_pct": 84.1015625,
+          "full_rounds": 90,
+          "rounds_with_empty_node": 150
+        },
+        "v100": {
+          "gpu_rounds": 23958,
+          "mean_gpu_allocation_pct": 31.1953125,
+          "full_rounds": 0,
+          "rounds_with_empty_node": 231
+        },
+        "a40": {
+          "gpu_rounds": 11108,
+          "mean_gpu_allocation_pct": 14.463541666666666,
+          "full_rounds": 0,
+          "rounds_with_empty_node": 240
+        },
+        "a10": {
+          "gpu_rounds": 97,
+          "mean_gpu_allocation_pct": 0.12630208333333334,
+          "full_rounds": 0,
+          "rounds_with_empty_node": 240
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 0,
+        "peak_pending": 0,
+        "mean_pending": 0.0,
+        "mean_running": 45.05,
+        "distinct_pending_jobs": 0,
+        "pending_job_rounds": 0,
+        "pending_job_seconds": 0,
+        "max_observed_wait_s": 0,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 0
+      },
+      "nodes": {
+        "active_node_rounds": 23373,
+        "full_node_rounds": 23127,
+        "colocated_node_rounds": 153,
+        "colocated_pct_of_active_nodes": 0.6546014632268001,
+        "gpu_rounds_on_colocated_nodes_pct": 0.6135153829960002,
+        "gpu_rounds_on_partially_filled_nodes_pct": 1.8816476697442683
+      },
+      "host": {
+        "cpu_core_rounds": 305142.0,
+        "ram_gb_rounds": 6357125.0,
+        "cpu_budget_assigned_pct": 33.110026041666664,
+        "ram_budget_assigned_pct": 33.110026041666664,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 87703,
+        "slowed_gpu_pct": 87.92016280212124,
+        "gpu_weighted_loss_pp": 53.66228711813482,
+        "loss_if_templates_saturate_pp": 33.25281139704294,
+        "loss_exact_pp": 54.344840871569254,
+        "loss_fallback_pp": 53.06134696856935
+      },
+      "native_fallback_gpu_rounds": 53048,
+      "native_fallback_pct": 53.17935300191473
+    },
+    "1200-1439": {
+      "rounds": 240,
+      "before_first_decision": {
+        "round": 1199,
+        "running": 260,
+        "pending": 1,
+        "allocated_gpus": 1280
+      },
+      "after_first_decision": {
+        "round": 1200,
+        "running": 260,
+        "pending": 1,
+        "allocated_gpus": 1280
+      },
+      "after_last_decision": {
+        "round": 1439,
+        "running": 312,
+        "pending": 3,
+        "allocated_gpus": 1280
+      },
+      "arrivals": 101,
+      "completions": 47,
+      "observed_jobs": 362,
+      "unfinished_jobs": 315,
+      "gpu_rounds": 307200,
+      "gpu_hours": 25600.0,
+      "mean_gpu_allocation_pct": 100.0,
+      "peak_gpu_allocation_pct": 100.0,
+      "rounds_at_least_90pct": 240,
+      "full_rounds": 240,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "v100": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "a40": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "a10": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 165,
+        "peak_pending": 11,
+        "mean_pending": 2.75,
+        "mean_running": 281.62916666666666,
+        "distinct_pending_jobs": 41,
+        "pending_job_rounds": 660,
+        "pending_job_seconds": 198000,
+        "max_observed_wait_s": 24600,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 165
+      },
+      "nodes": {
+        "active_node_rounds": 100800,
+        "full_node_rounds": 100800,
+        "colocated_node_rounds": 11257,
+        "colocated_pct_of_active_nodes": 11.16765873015873,
+        "gpu_rounds_on_colocated_nodes_pct": 30.895833333333332,
+        "gpu_rounds_on_partially_filled_nodes_pct": 0.0
+      },
+      "host": {
+        "cpu_core_rounds": 921600.0,
+        "ram_gb_rounds": 19200000.0,
+        "cpu_budget_assigned_pct": 100.0,
+        "ram_budget_assigned_pct": 100.0,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 276660,
+        "slowed_gpu_pct": 90.05859375,
+        "gpu_weighted_loss_pp": 47.15974990129453,
+        "loss_if_templates_saturate_pp": 20.509585655112446,
+        "loss_exact_pp": 45.523119786235426,
+        "loss_fallback_pp": 64.06740908050215
+      },
+      "native_fallback_gpu_rounds": 27112,
+      "native_fallback_pct": 8.825520833333334
+    },
+    "240-959": {
+      "rounds": 720,
+      "before_first_decision": {
+        "round": 239,
+        "running": 67,
+        "pending": 0,
+        "allocated_gpus": 664
+      },
+      "after_first_decision": {
+        "round": 240,
+        "running": 67,
+        "pending": 0,
+        "allocated_gpus": 664
+      },
+      "after_last_decision": {
+        "round": 959,
+        "running": 146,
+        "pending": 0,
+        "allocated_gpus": 1272
+      },
+      "arrivals": 445,
+      "completions": 366,
+      "observed_jobs": 512,
+      "unfinished_jobs": 146,
+      "gpu_rounds": 748748,
+      "gpu_hours": 62395.666666666664,
+      "mean_gpu_allocation_pct": 81.24435763888889,
+      "peak_gpu_allocation_pct": 100.0,
+      "rounds_at_least_90pct": 334,
+      "full_rounds": 204,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 227736,
+          "mean_gpu_allocation_pct": 98.84375,
+          "full_rounds": 648,
+          "rounds_with_empty_node": 72
+        },
+        "v100": {
+          "gpu_rounds": 219536,
+          "mean_gpu_allocation_pct": 95.28472222222223,
+          "full_rounds": 588,
+          "rounds_with_empty_node": 125
+        },
+        "a40": {
+          "gpu_rounds": 185536,
+          "mean_gpu_allocation_pct": 80.52777777777777,
+          "full_rounds": 425,
+          "rounds_with_empty_node": 295
+        },
+        "a10": {
+          "gpu_rounds": 115940,
+          "mean_gpu_allocation_pct": 50.32118055555556,
+          "full_rounds": 204,
+          "rounds_with_empty_node": 516
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 22,
+        "peak_pending": 3,
+        "mean_pending": 0.05,
+        "mean_running": 113.74305555555556,
+        "distinct_pending_jobs": 12,
+        "pending_job_rounds": 36,
+        "pending_job_seconds": 10800,
+        "max_observed_wait_s": 1500,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 22
+      },
+      "nodes": {
+        "active_node_rounds": 221408,
+        "full_node_rounds": 221378,
+        "colocated_node_rounds": 5634,
+        "colocated_pct_of_active_nodes": 2.5446235005058533,
+        "gpu_rounds_on_colocated_nodes_pct": 6.120350237997297,
+        "gpu_rounds_on_partially_filled_nodes_pct": 0.032053507989336864
+      },
+      "host": {
+        "cpu_core_rounds": 2246964.0,
+        "ram_gb_rounds": 46811750.0,
+        "cpu_budget_assigned_pct": 81.27039930555556,
+        "ram_budget_assigned_pct": 81.27039930555556,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 590865,
+        "slowed_gpu_pct": 78.91373332549803,
+        "gpu_weighted_loss_pp": 44.16927271368622,
+        "loss_if_templates_saturate_pp": 19.858690501355767,
+        "loss_exact_pp": 41.51725359882089,
+        "loss_fallback_pp": 49.3361778712148
+      },
+      "native_fallback_gpu_rounds": 253960,
+      "native_fallback_pct": 33.917953704049964
+    },
+    "960-1199": {
+      "rounds": 240,
+      "before_first_decision": {
+        "round": 959,
+        "running": 146,
+        "pending": 0,
+        "allocated_gpus": 1272
+      },
+      "after_first_decision": {
+        "round": 960,
+        "running": 146,
+        "pending": 0,
+        "allocated_gpus": 1272
+      },
+      "after_last_decision": {
+        "round": 1199,
+        "running": 260,
+        "pending": 1,
+        "allocated_gpus": 1280
+      },
+      "arrivals": 162,
+      "completions": 47,
+      "observed_jobs": 308,
+      "unfinished_jobs": 261,
+      "gpu_rounds": 307088,
+      "gpu_hours": 25590.666666666668,
+      "mean_gpu_allocation_pct": 99.96354166666667,
+      "peak_gpu_allocation_pct": 100.0,
+      "rounds_at_least_90pct": 240,
+      "full_rounds": 226,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "v100": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "a40": {
+          "gpu_rounds": 76800,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 240,
+          "rounds_with_empty_node": 0
+        },
+        "a10": {
+          "gpu_rounds": 76688,
+          "mean_gpu_allocation_pct": 99.85416666666667,
+          "full_rounds": 226,
+          "rounds_with_empty_node": 14
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 98,
+        "peak_pending": 6,
+        "mean_pending": 0.6875,
+        "mean_running": 198.9625,
+        "distinct_pending_jobs": 19,
+        "pending_job_rounds": 165,
+        "pending_job_seconds": 49500,
+        "max_observed_wait_s": 9300,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 98
+      },
+      "nodes": {
+        "active_node_rounds": 100744,
+        "full_node_rounds": 100744,
+        "colocated_node_rounds": 5927,
+        "colocated_pct_of_active_nodes": 5.88322877789248,
+        "gpu_rounds_on_colocated_nodes_pct": 16.915021101443234,
+        "gpu_rounds_on_partially_filled_nodes_pct": 0.0
+      },
+      "host": {
+        "cpu_core_rounds": 921264.0,
+        "ram_gb_rounds": 19193000.0,
+        "cpu_budget_assigned_pct": 99.96354166666667,
+        "ram_budget_assigned_pct": 99.96354166666667,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 262076,
+        "slowed_gpu_pct": 85.34231230135987,
+        "gpu_weighted_loss_pp": 45.89389795228847,
+        "loss_if_templates_saturate_pp": 19.59847254893143,
+        "loss_exact_pp": 43.46447609618878,
+        "loss_fallback_pp": 53.27880859126808
+      },
+      "native_fallback_gpu_rounds": 76016,
+      "native_fallback_pct": 24.753816495597352
+    },
+    "960-1439": {
+      "rounds": 480,
+      "before_first_decision": {
+        "round": 959,
+        "running": 146,
+        "pending": 0,
+        "allocated_gpus": 1272
+      },
+      "after_first_decision": {
+        "round": 960,
+        "running": 146,
+        "pending": 0,
+        "allocated_gpus": 1272
+      },
+      "after_last_decision": {
+        "round": 1439,
+        "running": 312,
+        "pending": 3,
+        "allocated_gpus": 1280
+      },
+      "arrivals": 263,
+      "completions": 94,
+      "observed_jobs": 409,
+      "unfinished_jobs": 315,
+      "gpu_rounds": 614288,
+      "gpu_hours": 51190.666666666664,
+      "mean_gpu_allocation_pct": 99.98177083333333,
+      "peak_gpu_allocation_pct": 100.0,
+      "rounds_at_least_90pct": 480,
+      "full_rounds": 466,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 153600,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 480,
+          "rounds_with_empty_node": 0
+        },
+        "v100": {
+          "gpu_rounds": 153600,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 480,
+          "rounds_with_empty_node": 0
+        },
+        "a40": {
+          "gpu_rounds": 153600,
+          "mean_gpu_allocation_pct": 100.0,
+          "full_rounds": 480,
+          "rounds_with_empty_node": 0
+        },
+        "a10": {
+          "gpu_rounds": 153488,
+          "mean_gpu_allocation_pct": 99.92708333333333,
+          "full_rounds": 466,
+          "rounds_with_empty_node": 14
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 263,
+        "peak_pending": 11,
+        "mean_pending": 1.71875,
+        "mean_running": 240.29583333333332,
+        "distinct_pending_jobs": 59,
+        "pending_job_rounds": 825,
+        "pending_job_seconds": 247500,
+        "max_observed_wait_s": 24600,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 263
+      },
+      "nodes": {
+        "active_node_rounds": 201544,
+        "full_node_rounds": 201544,
+        "colocated_node_rounds": 17184,
+        "colocated_pct_of_active_nodes": 8.526177906561346,
+        "gpu_rounds_on_colocated_nodes_pct": 23.906701742505145,
+        "gpu_rounds_on_partially_filled_nodes_pct": 0.0
+      },
+      "host": {
+        "cpu_core_rounds": 1842864.0,
+        "ram_gb_rounds": 38393000.0,
+        "cpu_budget_assigned_pct": 99.98177083333333,
+        "ram_budget_assigned_pct": 99.98177083333333,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 538736,
+        "slowed_gpu_pct": 87.7008829734587,
+        "gpu_weighted_loss_pp": 46.52693932495837,
+        "loss_if_templates_saturate_pp": 20.0541121613263,
+        "loss_exact_pp": 44.59250136001569,
+        "loss_fallback_pp": 56.11509491956024
+      },
+      "native_fallback_gpu_rounds": 103128,
+      "native_fallback_pct": 16.788216601984736
+    },
+    "all": {
+      "rounds": 1440,
+      "before_first_decision": {
+        "round": null,
+        "running": 0,
+        "pending": 0,
+        "allocated_gpus": 0
+      },
+      "after_first_decision": {
+        "round": 0,
+        "running": 2,
+        "pending": 0,
+        "allocated_gpus": 16
+      },
+      "after_last_decision": {
+        "round": 1439,
+        "running": 312,
+        "pending": 3,
+        "allocated_gpus": 1280
+      },
+      "arrivals": 794,
+      "completions": 479,
+      "observed_jobs": 794,
+      "unfinished_jobs": 315,
+      "gpu_rounds": 1462789,
+      "gpu_hours": 121899.08333333333,
+      "mean_gpu_allocation_pct": 79.36138237847223,
+      "peak_gpu_allocation_pct": 100.0,
+      "rounds_at_least_90pct": 814,
+      "full_rounds": 670,
+      "by_gpu": {
+        "a100": {
+          "gpu_rounds": 445926,
+          "mean_gpu_allocation_pct": 96.77213541666667,
+          "full_rounds": 1218,
+          "rounds_with_empty_node": 222
+        },
+        "v100": {
+          "gpu_rounds": 397094,
+          "mean_gpu_allocation_pct": 86.17491319444444,
+          "full_rounds": 1068,
+          "rounds_with_empty_node": 356
+        },
+        "a40": {
+          "gpu_rounds": 350244,
+          "mean_gpu_allocation_pct": 76.0078125,
+          "full_rounds": 905,
+          "rounds_with_empty_node": 535
+        },
+        "a10": {
+          "gpu_rounds": 269525,
+          "mean_gpu_allocation_pct": 58.49066840277778,
+          "full_rounds": 670,
+          "rounds_with_empty_node": 770
+        }
+      },
+      "queue": {
+        "rounds_with_pending": 285,
+        "peak_pending": 11,
+        "mean_pending": 0.5979166666666667,
+        "mean_running": 144.47847222222222,
+        "distinct_pending_jobs": 71,
+        "pending_job_rounds": 861,
+        "pending_job_seconds": 258300,
+        "max_observed_wait_s": 24600,
+        "rounds_with_pending_and_free_gpu": 0,
+        "rounds_with_pending_and_data_slowdown": 285
+      },
+      "nodes": {
+        "active_node_rounds": 446325,
+        "full_node_rounds": 446049,
+        "colocated_node_rounds": 22971,
+        "colocated_pct_of_active_nodes": 5.146698033943875,
+        "gpu_rounds_on_colocated_nodes_pct": 13.214072569591377,
+        "gpu_rounds_on_partially_filled_nodes_pct": 0.14472353839138796
+      },
+      "host": {
+        "cpu_core_rounds": 4394970.0,
+        "ram_gb_rounds": 91561875.0,
+        "cpu_budget_assigned_pct": 79.48079427083333,
+        "ram_budget_assigned_pct": 79.48079427083333,
+        "cpu_active_node_budget_assigned_pct": 100.0,
+        "ram_active_node_budget_assigned_pct": 100.0,
+        "slowed_gpu_rounds": 1217304,
+        "slowed_gpu_pct": 83.21801708927262,
+        "gpu_weighted_loss_pp": 45.80672211561099,
+        "loss_if_templates_saturate_pp": 20.854151174335563,
+        "loss_exact_pp": 43.5797149314596,
+        "loss_fallback_pp": 51.522547581842964
+      },
+      "native_fallback_gpu_rounds": 410136,
+      "native_fallback_pct": 28.03794668950888
+    }
+  },
+  "run": "c3_s2903",
+  "inputs_sha256": {
+    "jobs.json": "d324097d86d5c5cbcde530c8d1c4ebe482ffd493a6546e68349c5666bdd8151f",
+    "run.json": "5df28280c6bb195255d857739d04b3338ef94e196d3d0ab326fabb4a75c6277c",
+    "rounds.jsonl.gz": "e4669296f0d68a67947c13be32e6cd01dfff2b1b74da94efd88aaa3f30af1b9a"
+  }
+}

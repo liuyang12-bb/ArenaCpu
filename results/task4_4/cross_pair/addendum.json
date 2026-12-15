@@ -1,0 +1,8 @@
+{
+  "freeze_sha256": "f60a7b8fb8ba31b7dce90c8779f4e587a190d49f3df905a7f9285d6ca16248c4",
+  "modules": {},
+  "policies": [
+    "no_cross_pair"
+  ],
+  "cells": 8
+}

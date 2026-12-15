@@ -1,0 +1,168 @@
+{
+  "trace": "philly",
+  "policies": [
+    "retry_only",
+    "host_rank"
+  ],
+  "seeds": [
+    3301,
+    3302,
+    3303,
+    3304,
+    3305
+  ],
+  "cpu": [
+    3,
+    6
+  ],
+  "interval_s": 300,
+  "accepted_events": 442,
+  "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+  "source_sha256": {
+    "philly_c6_s3301_retry_only": {
+      "run.json": "cb64e8f4a8f39989c91d1728850ab6f87cf7ad9300efa3e736ab4f7d69bab5c8",
+      "jobs.json": "30eb5e4a8bb27266e360c6dc51e401727223f2ee0f3f6a746efbba9a497e45d3",
+      "metrics.json": "5b2dbec779a9b182a798dbf61121a56dc6a020461eb1b881854aae29c6d3669c",
+      "rounds.jsonl.gz": "1cb8085b6a69ea50a582b149af84add2adb75b8b4c17f53de3a361998ac46b1f",
+      "admissions.jsonl": "e42baf7598e2d737e57dc946bd4e050b73bcbbacadba8fd1dc8a093c8acfeffd"
+    },
+    "philly_c6_s3301_host_rank": {
+      "run.json": "24660e9b149d48c40759be5ace61b13f0636462ee360d3bc01025d512c6f2692",
+      "jobs.json": "750c3805caa3860eed105887a722c825ec2cdf4b2d6ec80adea6ddbde5f1dc38",
+      "metrics.json": "f9fdf63f00bacc64129ab3a11cc7a0422672cbf976c7a8478a3ded59e63578b8",
+      "rounds.jsonl.gz": "0eb56bd9a6a629eb74cca62661d9d0160a99d11a4a1e4f3ef26b9e02f0f56728"
+    },
+    "philly_c6_s3302_retry_only": {
+      "run.json": "9f6e86b5286bc614ab18dc51204c4948207b83d1431b4629fade25f9bac2aad1",
+      "jobs.json": "d38a7e999e9fa78452fddfc2190aed4f9589e9f6223cd5cd4e749ebf21fb345d",
+      "metrics.json": "83cc8042d31c4ab24c2ba9c8f8b01aaab01093d5249f66a424a7d08b08330e1b",
+      "rounds.jsonl.gz": "9e21c239d39179b8d54815ad33b05fec007803a9f77774da8f4bb779cf854981",
+      "admissions.jsonl": "c9a496cc947d6c139946a6ee0457665bb18ff787fe26979c621f94b2d269153a"
+    },
+    "philly_c6_s3302_host_rank": {
+      "run.json": "45c7e6446b4b4eb2f8d9e1a1d8758308a3c44209dbb685a7c143c6f84e57be1f",
+      "jobs.json": "e0401f2066a0f0c499e3bd5affcb8fb7a1cbdb8577c9a01651c23bef2b7d40f9",
+      "metrics.json": "763efb36f8c9c920f895cd52c4d99e5aef123f7084bd5d65fe2b960a070d0bd5",
+      "rounds.jsonl.gz": "56dac23829a481c197d66499a7a792261f1b954a895028073db079ca162552b7"
+    },
+    "philly_c6_s3303_retry_only": {
+      "run.json": "282cd687704f22df811e804bf8a6a3c8d436ef7d694bba1444880e860de9994a",
+      "jobs.json": "75a3d9c7633c8dd6173e44ae519b9b41a6f1e1df886d43f2aa8ba31f6e4a57a7",
+      "metrics.json": "dcfe73de544e4eee6be3da2d92fea0fc3eb82b2f407a262aa45ac79ec1713ccb",
+      "rounds.jsonl.gz": "d7ef0dc57d85062543bf504caf03bc277324be5a92d1b860363df9a70c9d55d4",
+      "admissions.jsonl": "6fd112de1e9cf16b5f2516e77efe2a24ae6609f205f4230d122a033367f571d1"
+    },
+    "philly_c6_s3303_host_rank": {
+      "run.json": "abf1612b61d95b7f26511f43e8274e07c08dcb683ff45aa55b127a3b614bb1f4",
+      "jobs.json": "27ae8c73adf58b9c0af330e3eb03d8f8c72b57aa6d6de6cb0be4f534c55db452",
+      "metrics.json": "632a0fe0436bfc0c5865cfa7861bc56c309757b26ac8b2e16c31104156ffd8f6",
+      "rounds.jsonl.gz": "ac87f2af2007f977c01baacf451402bfe7ec410f0143848f5c023d9e57864366"
+    },
+    "philly_c6_s3304_retry_only": {
+      "run.json": "73213deb9f4d28da1ffb7708f0aca4426cd6ca5c22af43c93282d422339259e6",
+      "jobs.json": "d862d4688e66a0c2e7ede9b7c374b25f1efc1eb62a74babdf29aa882142ad779",
+      "metrics.json": "d681714748d8d73af99ddd74bf8c8f783ac3a897d75d5c7c1d59bc5bdf8b6e0b",
+      "rounds.jsonl.gz": "0ab41a7ad429ca269c836fa158f7462a92b9e1d9a3bae7f0294d8b10a8ac8db6",
+      "admissions.jsonl": "f1a3870a2f80c42a7eb5bd4612a1b1c160134aa76b0e771a3a0d512bf1fa4923"
+    },
+    "philly_c6_s3304_host_rank": {
+      "run.json": "789ea4a285b72459ff199be7470f9b7d2ce9b7c334164c85a4d6dd1df369ea96",
+      "jobs.json": "e65d1ae8e0338c7124929824e86cb38d996e049e9ab659ed3ad45f07fc8beec4",
+      "metrics.json": "b565f83d0ca595ab19933a2a46fee42e641b7844c6b6c7fca33974dd46a5675e",
+      "rounds.jsonl.gz": "b35a557e006a0900e0d409724f25c5080862ac5f849dc454d8bdd7ae874b4b80"
+    },
+    "philly_c6_s3305_retry_only": {
+      "run.json": "06a1dec96526dd96b76582e49e1ac7ebddee2c37b9bdd300aee1799c149058f6",
+      "jobs.json": "dccc7e0a58af3ecf2047236db7c6a1b9755151a15a85d7b6b380ca2967917bf1",
+      "metrics.json": "511c56c20a8d1ea492e383f0f31576c63a80f482745a3a7a6a072b62a9e4562f",
+      "rounds.jsonl.gz": "9a9e6420675651a978f974cd02d03155d96f7217cfc9e8426b7e8be68b3733a7",
+      "admissions.jsonl": "fe6d71f4ce065051d212d0e78ce769d9491a926cf9846c92874c20a7c6102b88"
+    },
+    "philly_c6_s3305_host_rank": {
+      "run.json": "188a26b66f64b8ded33a14f2c7e1a41693b34fabe09fb17d812156adad8a87ad",
+      "jobs.json": "403a5cf9025beea4ac66f3a4cc42be2be00a7a7fe346ed484abaef2a6a4b0a33",
+      "metrics.json": "ee9c70b99e6a8ff5b4e71dc086d842352b8183a124d5e2a965f8ca521feabdb0",
+      "rounds.jsonl.gz": "e4fa12fa5e4fcfdd863dd1effcb0c193ca841dc02965e5a642a17a4980c0a57b"
+    },
+    "philly_c3_s3301_retry_only": {
+      "run.json": "946de9ae0ce57b05c7e838f8077e5ebc7080a0ecbb2751fa3386c13f750ec214",
+      "jobs.json": "df1405af5d4e80815a9f976d1d11e65dad0f06b3fd1238da00f492b7313ec97f",
+      "metrics.json": "732d44689ab18020cff7b7ea1e42800f08b42fc559d1f6088797c53f8991f3cf",
+      "rounds.jsonl.gz": "426584a288b1a9ecfdbaf153b57fa0a2cefdc837cb21301a57fba99112a9a83d",
+      "admissions.jsonl": "f631861aaa2e1c09977c9f96cace1abd29eec0ae2a18d70a77506e56984ef64c"
+    },
+    "philly_c3_s3301_host_rank": {
+      "run.json": "1d39af21e6a47b99476b6d806b7a5f97ee237c1cf99e168824a6efb9defcbe07",
+      "jobs.json": "dfdc3b004f195c8ae577ab4c702ec228c0583588305552333e2c84b709a253f8",
+      "metrics.json": "abcfc9320d4a69b7fc6d5f3042da62c84b2bd0607c3ff96bb5e8c9b1c666c36d",
+      "rounds.jsonl.gz": "672be5840f8e41d0167f22e8a36671d7b8ec42d40e8f41015e1723d039b607a0"
+    },
+    "philly_c3_s3302_retry_only": {
+      "run.json": "e4ee8f889ccc249b232ed971ce4f33bc24adbe3a8d5d403828576d14c1ae3a5f",
+      "jobs.json": "c2e5d020e1ac76b9d375f69f27fd7da3454a8ed8f1e81ba873a26018cbc691f0",
+      "metrics.json": "164046546e65fddcb1e768b0fe0fafe79dd3ff3d9566d453e3aed8130c6b3db0",
+      "rounds.jsonl.gz": "262640f2d084a821613edb4e01d53665a2f5c1587aac776098019d314c1aa28f",
+      "admissions.jsonl": "622f725e76da843aecb74782dd2aaff94fc7f6b586c1bcf563cea9ec343a420e"
+    },
+    "philly_c3_s3302_host_rank": {
+      "run.json": "acb38040a0c4f23d136c56640d5b900ac1a2dcb9506f4ccfd5c8fac64b352d8a",
+      "jobs.json": "88379b8cbfc195310b07dd7a67a85bad0433a6ec23372a17a14f5f953060f87c",
+      "metrics.json": "882f38a1b9854c71ac0a5b68bfbc2a2a01eee2e4ab63adc1ffb43f26946c5e2e",
+      "rounds.jsonl.gz": "ff7d7546557f411a4899af7883f1db08d413b7b05936fa6b4d7b2ceb9af7880e"
+    },
+    "philly_c3_s3303_retry_only": {
+      "run.json": "552ab47a610952455409eadb821cc0154795c14995a974d10d282c8cc93409c8",
+      "jobs.json": "0eb58d75be10deac3b8f5ebf557a6bce696af215790f146b2348cb77d8c7c84b",
+      "metrics.json": "3f2df0f2a2580dfa08fb802e5c2621055be4682647470b1bec91bfdef71cec5f",
+      "rounds.jsonl.gz": "d6a9d0e67f259d2570f2ef89101884da945fff57d9b0950d81d45a4669cd821d",
+      "admissions.jsonl": "d927637d2a927c06ab13fd363f25668107c40f6afd547864af11193f545506db"
+    },
+    "philly_c3_s3303_host_rank": {
+      "run.json": "6c97eccfa2497c4c07e48b3a3ce0ca03acad2a200312a4f06f627b7ae4d2e491",
+      "jobs.json": "868e65fdd77b433d6874ad008b1a4e397dc8558e613296fd9a044e9325fb581d",
+      "metrics.json": "05d3a0594293712705c8e9f6186af2b5c4b0b85189e9c3e5a4a55c7d314a94ce",
+      "rounds.jsonl.gz": "9fbb42e5ec81772f90c8a95523c5a8e9737d870ce4f8eab55023b545cae5c9be"
+    },
+    "philly_c3_s3304_retry_only": {
+      "run.json": "7e268b07af5695b17e084e89e5f527b4312c7ebb7b128c07725c7b564759cb3b",
+      "jobs.json": "1e5aadd2b3ea241edffa07e0b25f1a01412f46cd1785981404b4420b4f4c9f84",
+      "metrics.json": "485e980c0d82234baee18139ddb43f18b9500d1608c45174a6f63d280a7d6445",
+      "rounds.jsonl.gz": "3c3d5c4138ab1fb011e1620d5c76d8b288e6207c30f6ba279ff2dd1903319133",
+      "admissions.jsonl": "dd3888c2fffe24d2808f08ab13959a93e4a6c503f96e22f9ccb369d2b75cdd5c"
+    },
+    "philly_c3_s3304_host_rank": {
+      "run.json": "bcf7639b7258a83377864ab69643971b3bbc2dc90320179a0ee00ee40b78719f",
+      "jobs.json": "2afadc22f942122c9d459f6716733f50c7dfa3af1ed40265350384ae07f45c9b",
+      "metrics.json": "7372944f8bdd1d24aec38e062ee10f32e2485a3fa070b0742cfbd13780a43f67",
+      "rounds.jsonl.gz": "3706639c644f0591a90b33a2e5be2d3d791a11feb2f12156936d93c6f026a07c"
+    },
+    "philly_c3_s3305_retry_only": {
+      "run.json": "d0aef67a9fb65cb98287f01b6cf356880bf2c535c4214cb1e79720e85db6677e",
+      "jobs.json": "323b884b9cb3afa122a0243e8e1358d8d69753bbc8364fb4a3aab00701be9e7a",
+      "metrics.json": "6cafab28c667dbfa35de71156da07de4c3ad14ce31c6297e0007827f97777b58",
+      "rounds.jsonl.gz": "b9bf2371bfb3e116c5e9ac830fd215ead8072893f667e00cdd3074e844f57bd4",
+      "admissions.jsonl": "120f619138c8b88bf29f76d037aba31e5b8211cd881b3f98941e0cec18b3e7a9"
+    },
+    "philly_c3_s3305_host_rank": {
+      "run.json": "d3c2bad7fe7df099d54c66c5c765b45b0efec9819a73f949367a5397bb45743e",
+      "jobs.json": "ad788c495d9208b4ccb3f295a0850fc8f06404272a095c0937224a7222ee02df",
+      "metrics.json": "179c56f77838447d536c518408d9b202a7b30fb43885dc409fcfa8230dbca1dd",
+      "rounds.jsonl.gz": "88d4cc868517d300e7db6c7e0adcf454b7608bf6060061bff3826f2498362953"
+    }
+  },
+  "script_sha256": "4c5031aaee483906b87ce440571bf613194d7382791b63896b161d868be10c56",
+  "notes": [
+    "Each event starts at the accepted round, including that round, and ends at completion.",
+    "Events can overlap. Direct job costs and the shorter-queue longer-JCT subset use first admissions.",
+    "Recovery is first observed, not necessarily sustained. Blank means never observed before completion.",
+    "Card target is the original requested count. Device type need not match.",
+    "Speed target is min(requested GPU samples/s, nominal shared host samples/s).",
+    "Speed uses logged effective samples/s before reconfiguration. Relative tolerance is 1e-10.",
+    "Time to recovery includes waits. Mean, median and nearest-rank P95 include recovered cases only.",
+    "Below-target seconds include only active intervals. Both means each target was reached at least once.",
+    "Costs cover full job lifetimes. Deltas are Retry-only minus Host-Rank. Positive means longer.",
+    "Charge is min(10 times committed cards, 40) seconds per changed interval including first deployment.",
+    "Run less charge retains interval rounding. Charge differences are accounting, not causal JCT effects.",
+    "Grouping is retrospective. The logs reveal no rejected or missed opportunities to restore service."
+  ]
+}

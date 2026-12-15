@@ -1,0 +1,112 @@
+{
+  "replayed": [
+    {
+      "policy": "resource",
+      "seed": 4601,
+      "matched": {
+        "jobs.json": "cb84fbfc3fdc78a78305a83817fc91467849cd06d99065587dcaccde6d91c31a",
+        "rounds": "6d608dbeae258511f0e60238d948e0071f0ea244abe60c736488e038c6c44ff3",
+        "slots": "23582a60ce074dd673afbf402eb8d511b27ce2c97e7855bf4fdfcc3c059b5a71",
+        "targets": "4b28d40f76982ca214f4b70bd5fa449339fa69ddebf81dea214aae5d0f7e283d"
+      },
+      "moves": 108,
+      "orders": 0
+    },
+    {
+      "policy": "priority",
+      "seed": 4601,
+      "matched": {
+        "jobs.json": "99d9d2b815321e3b91715879f8e38fa3dcf3294176dd672caa613ec7987547b5",
+        "rounds": "9d9e78b64ceab18efbb505c280c7d691523e7c33258040b6db1b39f882ddbd98",
+        "slots": "e72f4f7634e466dbb3d5e4bd145edc0bf3a9c276031033882faf223e2e3aeaf7",
+        "targets": "85f44a165e5e983d4998fc5cdc7edde437ec2a2b6e9dc0e0d0bc65f3931d699e"
+      },
+      "moves": 115,
+      "orders": 56
+    }
+  ],
+  "no_cpu_vs_no_host": [
+    {
+      "seed": 4601,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4602,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4603,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4604,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4605,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4606,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4607,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    },
+    {
+      "seed": 4608,
+      "identical": true,
+      "fields": {
+        "jobs.json": true,
+        "rounds": true,
+        "slots": true,
+        "targets": true
+      }
+    }
+  ],
+  "audit_sha256": "741a3492b841ec8d10b702005b338727034039783a91a8888597e8ec03d454f3",
+  "script_sha256": "b87af2bb77c26ff3172f28121cc652c2e2d836f7a17fd52ffc825b7f983c7f38"
+}

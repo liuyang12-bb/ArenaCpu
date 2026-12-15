@@ -1,0 +1,11 @@
+[
+  {
+    "timer": 41100,
+    "job": "job_301",
+    "node": "node_25",
+    "assertion": "To-switch GPUs should be occupied by other jobs.",
+    "line": 835,
+    "unchanged": true,
+    "committed_sha256": "11074b3a76d500d4eaf63eedc9952fd18301ce7ffd447e0ec046cc029b7b6104"
+  }
+]

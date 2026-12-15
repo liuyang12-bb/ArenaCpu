@@ -1,0 +1,70 @@
+{
+  "mode": "prefix",
+  "runs": [
+    {
+      "directory": "runs/c6_s2903",
+      "inputs": {
+        "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+        "executor_sha256": "799e9ecfc7fc488ea30de99eb3cf4370032d5b37a7d13002c1b5a806341f6244",
+        "trace_sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+        "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+        "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+        "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+        "rounds": 1440,
+        "skip_rounds": 0,
+        "policy": "share",
+        "cpu": 6.0,
+        "ram": 62.5,
+        "percent": 50,
+        "seed": 2903,
+        "supply": 1.1,
+        "input_map": "cards",
+        "overhead": "arena"
+      },
+      "observe": true,
+      "fast": true,
+      "observer_sha256": "e289a5c71340d63bac5dedc6821711e25d30f94cc6e19f6f50a58f4e70fd49f5",
+      "fast_sha256": "64f6e590ab684eac132061135ed2a8ebca075019dc4258e63296125e9493f741"
+    },
+    {
+      "directory": "runs/r1440_c6_s2903_share",
+      "inputs": {
+        "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+        "executor_sha256": "799e9ecfc7fc488ea30de99eb3cf4370032d5b37a7d13002c1b5a806341f6244",
+        "trace_sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+        "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+        "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+        "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+        "rounds": 1440,
+        "skip_rounds": 0,
+        "policy": "share",
+        "cpu": 6,
+        "ram": 62.5,
+        "percent": 50,
+        "seed": 2903,
+        "supply": 1.1,
+        "input_map": "cards",
+        "overhead": "arena"
+      },
+      "observe": false,
+      "fast": true,
+      "observer_sha256": null,
+      "fast_sha256": "64f6e590ab684eac132061135ed2a8ebca075019dc4258e63296125e9493f741"
+    }
+  ],
+  "input_difference": null,
+  "compared_rounds": 1440,
+  "different_rounds": 0,
+  "first_round_difference": null,
+  "jobs_equal": null,
+  "metrics_equal": null,
+  "rounds_sha256_lf": [
+    "b0bcf5b63da3e26dc62e3544b823e84f5506945a6ae92051f3e30f3bb3edb42e",
+    "b0bcf5b63da3e26dc62e3544b823e84f5506945a6ae92051f3e30f3bb3edb42e"
+  ],
+  "common_lines_equal": true,
+  "requested_prefix": 1440,
+  "prefix_complete": true,
+  "passed": true,
+  "values_passed": true
+}

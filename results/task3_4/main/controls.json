@@ -1,0 +1,10 @@
+{
+  "runs": 40,
+  "jobs": 38080,
+  "changed_runs": 0,
+  "runs_with_rejections": 12,
+  "changed_without_rejections": [],
+  "changed_records": 0,
+  "changed_jct": 0,
+  "changed_queue": 0
+}

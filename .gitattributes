@@ -13,3 +13,8 @@ data/arena/task2_9/** -text
 results/task2_9/** -text
 results/task[34]_*/** -text
 reports/** -text
+archives/*.csv -text
+data/arena/optimal_records.csv -text
+data/arena/arena_estimate_records.csv -text
+data/arena/job_cpu_cost_mapping.csv -text
+data/arena/task2_8/synergy_profiles.json -text

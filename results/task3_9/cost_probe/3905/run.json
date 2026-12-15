@@ -1,0 +1,24 @@
+{
+  "mix": 90,
+  "load": 3,
+  "cpu": 6,
+  "seed": 3905,
+  "policy": "retained",
+  "trace_sha256": "353b5ba7aca66b2963f041b499b3389ca5efe8f4af82c2ade1df8444447f3ccd",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "be4931aad60fbf7aa295a671462151716df24bbe6a150758120f63dd8eb62ca1",
+  "rounds": 45,
+  "freeze_sha256": "47f3ed5a05e03a879f569935aca9ee01a15b9f2c6b0294ca732053cd33b59a72",
+  "ram": 62.5,
+  "supply": 1.1,
+  "post_hoc": true,
+  "origin": 1595687,
+  "planner_stats": {
+    "solves": 77,
+    "configurations": 64048,
+    "fractional_jobs": 144,
+    "nonfirst_picks": 245,
+    "changed_cpu": 920,
+    "changed_cache": 9
+  }
+}

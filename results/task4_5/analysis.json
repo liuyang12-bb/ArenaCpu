@@ -1,0 +1,73 @@
+{
+  "freeze_sha256": "9ccff1256c4dfaad9a7ea3ca0b926cf4e6fe5c15c7b68da8800b436774fb001a",
+  "audit_sha256": "3a163df3206a48b941c6fc8b6421c74697960b5a09df577985e16740c8d6cd00",
+  "output_sha256": {
+    "runs.csv": "8056b43769d5b7a7ae04c238d96fb70a414c591b19cb67202de0b06e9357a0ed",
+    "actions.csv": "0e9371818742a8961999db921bb00934e799053fbfab3f5765e69d6aeb2f308e",
+    "arms.csv": "6b131b126d12cc930ee3efc13375dd326bc4bcec60772847ecd6930bb868ac1f",
+    "tiers.csv": "ec6ace5408e20bb5943505064210de1647e5b1b7597bd7fa8a6e66342c24c22b",
+    "summary.csv": "f6338f8d28d1ee2e22de2d04f04b98b2466c89958a85000e6f517d2ae1a45e61",
+    "pairs.csv": "46b8b3c9704485a030bb06a163f8b18c602ce879b7c5928d110409e98b190b63"
+  },
+  "tools": {
+    "task4_5_analysis": "2a64327a791909b908b96e1f2119dba0455d4aa640299f4c4d473e022c8abf4c",
+    "task4_3_analysis": "6d74445576ed3b643530cdac717e058eea71900b81efb10fd2d53c9d821cb623",
+    "task3_6_analysis": "c665774665340513915ff3ee13fc2bdb06b0b01ba8165b3f5295e27d4a86f2bd",
+    "task3_3_analysis": "44c2f2ec93ea269a91f3575d0719afbf3e81f0cfaad4db4c73843d30a3a17fe1"
+  },
+  "seeds": [
+    4601,
+    4602,
+    4603,
+    4604,
+    4605,
+    4606,
+    4607,
+    4608
+  ],
+  "contrasts": [
+    [
+      "share_backfill",
+      "share_fifo"
+    ],
+    [
+      "share_short",
+      "share_fifo"
+    ],
+    [
+      "joint_fifo",
+      "share_fifo"
+    ],
+    [
+      "joint_backfill",
+      "share_fifo"
+    ],
+    [
+      "joint_short",
+      "share_fifo"
+    ],
+    [
+      "joint_short",
+      "share_short"
+    ],
+    [
+      "joint_backfill",
+      "share_backfill"
+    ],
+    [
+      "joint_short",
+      "joint_fifo"
+    ],
+    [
+      "joint_backfill",
+      "joint_fifo"
+    ],
+    [
+      "joint_short",
+      "joint_backfill"
+    ]
+  ],
+  "bootstrap_draws": 5000,
+  "bootstrap_seed": 3301,
+  "unit": "Pooled through drain. Paired whole-window bootstrap within each condition. Conditions share the same jobs. Tiers use the initial label. Gains are relative to the named control within scenario."
+}

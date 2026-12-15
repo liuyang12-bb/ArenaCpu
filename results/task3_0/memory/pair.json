@@ -1,0 +1,344 @@
+{
+  "input_hashes": {
+    "c12_ram62": {
+      "run.json": "29e864346d5e403c8dbef064fab7a428eb5e2dad3408dc2c3d35f4e9bced5083",
+      "jobs.json": "4e8c5de3f9f4e297cc30a565813cdd49782bb67c2c023e14bd47d22fa30ba306",
+      "rounds.jsonl.gz": "328bbae2a7359b0656aa05956919021ec6ab7233edb26be9c5d60060630e9b44",
+      "metrics.json": "9eb00fb25078c80ffe346f0c26883d7a47d6c5e8a0278b0b37bc3759beeb9004"
+    },
+    "c12_ram125": {
+      "run.json": "e4b5eda8134f8b3e0e6f33a63e8784e1aa8a888215ce2d4be2478d1ce00ddcb1",
+      "jobs.json": "ca43f9631b9e80e6edbd6918911b7f9695900bd3c53209ca5cfc2703a19e46e6",
+      "rounds.jsonl.gz": "facd49b2e45c3f02ff6f9e38dc4e533028719fb479a2a27f3b1d8f439cd80cdb",
+      "metrics.json": "7bd43a81f5134d07bf8336f3c7040d9a4b88433a232e05bdf513a45ae689df1d"
+    }
+  },
+  "analysis_sha256": "ddf59ecf748f61160847f2d49f290622c956eae4579ab32866e26117b067c076",
+  "load_audit_sha256": "831d4eae69daca34e61597f9e6de90d36e6deba845bfb7a45903982443eeeddf",
+  "checked_job_keys": [
+    "job",
+    "arrive_round",
+    "batch",
+    "model_key",
+    "input_iter",
+    "family",
+    "requested_gpus",
+    "k_samples_per_s",
+    "reference_seconds",
+    "reference_device_key",
+    "reference_source",
+    "template"
+  ],
+  "different_manifest_fields": [
+    "guard_sha256",
+    "ram",
+    "swap_exceptions",
+    "wall_seconds"
+  ],
+  "primary_prefix": {
+    "identical_unguarded_prefix_rounds": 1374,
+    "swap_events": [
+      {
+        "timer": 2357845,
+        "job": "job_0765",
+        "node": "node_221",
+        "assertion": "To-switch GPUs should be occupied by other jobs.",
+        "line": 835,
+        "unchanged": true,
+        "committed_sha256": "16e64e2bfd401841c682f62b20bf215cc3f9cc1c3453ab3bcd5f210205634dbf"
+      }
+    ],
+    "unguarded_rounds_sha256": "30bad02944362d7651f3ac26ea555b781f355998bb562c4db4e25480ef21b9e8"
+  },
+  "supplementary_only": [
+    "960-1439",
+    "all"
+  ],
+  "scope": "Completion and normalized work credited at events. Queue uses post-decision pending intervals. No drain.",
+  "ram62.5": {
+    "0-239": {
+      "arrivals_in_window": 86,
+      "arrivals_through_cutoff": 86,
+      "completions_in_window": 27,
+      "unfinished_at_cutoff": 59,
+      "pending_job_seconds": 0,
+      "rounds_with_pending": 0,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": 30.849283854166668,
+      "progress_equivalents_in_window": 45.66962302538563,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 11.131233925467624,
+        "cpu_sensitive": 11.596026401049834,
+        "low_sensitivity": 22.942362698868177
+      },
+      "mean_completed_fraction_pct_through_cutoff": 53.10421282021586
+    },
+    "960-1373": {
+      "arrivals_in_window": 235,
+      "arrivals_through_cutoff": 766,
+      "completions_in_window": 102,
+      "unfinished_at_cutoff": 247,
+      "pending_job_seconds": 34800,
+      "rounds_with_pending": 84,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 99.44444444444444,
+      "progress_equivalents_in_window": 142.59257842590108,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 35.57370474265589,
+        "cpu_sensitive": 41.941778325089295,
+        "low_sensitivity": 65.07709535815592
+      },
+      "mean_completed_fraction_pct_through_cutoff": 78.46608791243627
+    },
+    "0-1373": {
+      "arrivals_in_window": 766,
+      "arrivals_through_cutoff": 766,
+      "completions_in_window": 519,
+      "unfinished_at_cutoff": 247,
+      "pending_job_seconds": 36300,
+      "rounds_with_pending": 89,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 71.11308224163028,
+      "progress_equivalents_in_window": 601.0502334092618,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 150.88839250265073,
+        "cpu_sensitive": 162.7160073299247,
+        "low_sensitivity": 287.4458335766863
+      },
+      "mean_completed_fraction_pct_through_cutoff": 78.46608791243627
+    },
+    "960-1439": {
+      "arrivals_in_window": 263,
+      "arrivals_through_cutoff": 794,
+      "completions_in_window": 120,
+      "unfinished_at_cutoff": 257,
+      "pending_job_seconds": 41100,
+      "rounds_with_pending": 105,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 99.52083333333333,
+      "progress_equivalents_in_window": 164.42563632662672,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 39.322220460387925,
+        "cpu_sensitive": 45.84308673654358,
+        "low_sensitivity": 79.26032912969521
+      },
+      "mean_completed_fraction_pct_through_cutoff": 78.44877724307146
+    },
+    "all": {
+      "arrivals_in_window": 794,
+      "arrivals_through_cutoff": 794,
+      "completions_in_window": 537,
+      "unfinished_at_cutoff": 257,
+      "pending_job_seconds": 42600,
+      "rounds_with_pending": 110,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 72.43706597222223,
+      "progress_equivalents_in_window": 622.8832913099874,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 154.63690822038276,
+        "cpu_sensitive": 166.617315741379,
+        "low_sensitivity": 301.62906734822565
+      },
+      "mean_completed_fraction_pct_through_cutoff": 78.44877724307146
+    }
+  },
+  "ram125": {
+    "0-239": {
+      "arrivals_in_window": 86,
+      "arrivals_through_cutoff": 86,
+      "completions_in_window": 28,
+      "unfinished_at_cutoff": 58,
+      "pending_job_seconds": 0,
+      "rounds_with_pending": 0,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": 30.2685546875,
+      "progress_equivalents_in_window": 47.0043044466914,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 12.519044696330791,
+        "cpu_sensitive": 11.59610523401446,
+        "low_sensitivity": 22.88915451634615
+      },
+      "mean_completed_fraction_pct_through_cutoff": 54.65616796126908
+    },
+    "960-1373": {
+      "arrivals_in_window": 235,
+      "arrivals_through_cutoff": 766,
+      "completions_in_window": 108,
+      "unfinished_at_cutoff": 233,
+      "pending_job_seconds": 28500,
+      "rounds_with_pending": 71,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 99.20289855072464,
+      "progress_equivalents_in_window": 146.14086564759023,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 39.52529421214841,
+        "cpu_sensitive": 42.07346646879071,
+        "low_sensitivity": 64.54210496665112
+      },
+      "mean_completed_fraction_pct_through_cutoff": 79.39860320587864
+    },
+    "0-1373": {
+      "arrivals_in_window": 766,
+      "arrivals_through_cutoff": 766,
+      "completions_in_window": 533,
+      "unfinished_at_cutoff": 233,
+      "pending_job_seconds": 28500,
+      "rounds_with_pending": 71,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 68.91460835152839,
+      "progress_equivalents_in_window": 608.1933005570304,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 158.202957210931,
+        "cpu_sensitive": 162.38395374284943,
+        "low_sensitivity": 287.60638960324997
+      },
+      "mean_completed_fraction_pct_through_cutoff": 79.39860320587864
+    },
+    "960-1439": {
+      "arrivals_in_window": 263,
+      "arrivals_through_cutoff": 794,
+      "completions_in_window": 121,
+      "unfinished_at_cutoff": 248,
+      "pending_job_seconds": 32700,
+      "rounds_with_pending": 85,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 99.3125,
+      "progress_equivalents_in_window": 167.29460722327607,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 43.490067013596615,
+        "cpu_sensitive": 46.3221765370345,
+        "low_sensitivity": 77.48236367264495
+      },
+      "mean_completed_fraction_pct_through_cutoff": 79.26285165399447
+    },
+    "all": {
+      "arrivals_in_window": 794,
+      "arrivals_through_cutoff": 794,
+      "completions_in_window": 546,
+      "unfinished_at_cutoff": 248,
+      "pending_job_seconds": 32700,
+      "rounds_with_pending": 85,
+      "peak_pending": 3,
+      "mean_gpu_allocation_pct": 70.33935546875,
+      "progress_equivalents_in_window": 629.3470421327162,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 162.1677300123792,
+        "cpu_sensitive": 166.6326638110932,
+        "low_sensitivity": 300.5466483092438
+      },
+      "mean_completed_fraction_pct_through_cutoff": 79.26285165399447
+    }
+  },
+  "ram125_minus_62.5": {
+    "0-239": {
+      "arrivals_in_window": 0,
+      "arrivals_through_cutoff": 0,
+      "completions_in_window": 1,
+      "unfinished_at_cutoff": -1,
+      "pending_job_seconds": 0,
+      "rounds_with_pending": 0,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": -0.5807291666666679,
+      "progress_equivalents_in_window": 1.334681421305767,
+      "mean_completed_fraction_pct_through_cutoff": 1.5519551410532202,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 1.387810770863167,
+        "cpu_sensitive": 7.883296462729561e-05,
+        "low_sensitivity": -0.053208182522027414
+      },
+      "paired_progress_at_cutoff": {
+        "tied": 63,
+        "ahead": 21,
+        "behind": 2
+      }
+    },
+    "960-1373": {
+      "arrivals_in_window": 0,
+      "arrivals_through_cutoff": 0,
+      "completions_in_window": 6,
+      "unfinished_at_cutoff": -14,
+      "pending_job_seconds": -6300,
+      "rounds_with_pending": -13,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": -0.2415458937198025,
+      "progress_equivalents_in_window": 3.548287221689151,
+      "mean_completed_fraction_pct_through_cutoff": 0.9325152934423784,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 3.951589469492518,
+        "cpu_sensitive": 0.13168814370141746,
+        "low_sensitivity": -0.5349903915047918
+      },
+      "paired_progress_at_cutoff": {
+        "tied": 546,
+        "ahead": 154,
+        "behind": 66
+      }
+    },
+    "0-1373": {
+      "arrivals_in_window": 0,
+      "arrivals_through_cutoff": 0,
+      "completions_in_window": 14,
+      "unfinished_at_cutoff": -14,
+      "pending_job_seconds": -7800,
+      "rounds_with_pending": -18,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": -2.1984738901018943,
+      "progress_equivalents_in_window": 7.143067147768647,
+      "mean_completed_fraction_pct_through_cutoff": 0.9325152934423784,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 7.3145647082802725,
+        "cpu_sensitive": -0.3320535870752792,
+        "low_sensitivity": 0.1605560265636541
+      },
+      "paired_progress_at_cutoff": {
+        "tied": 546,
+        "ahead": 154,
+        "behind": 66
+      }
+    },
+    "960-1439": {
+      "arrivals_in_window": 0,
+      "arrivals_through_cutoff": 0,
+      "completions_in_window": 1,
+      "unfinished_at_cutoff": -9,
+      "pending_job_seconds": -8400,
+      "rounds_with_pending": -20,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": -0.2083333333333286,
+      "progress_equivalents_in_window": 2.8689708966493583,
+      "mean_completed_fraction_pct_through_cutoff": 0.8140744109230127,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 4.16784655320869,
+        "cpu_sensitive": 0.4790898004909181,
+        "low_sensitivity": -1.7779654570502572
+      },
+      "paired_progress_at_cutoff": {
+        "tied": 559,
+        "ahead": 163,
+        "behind": 72
+      }
+    },
+    "all": {
+      "arrivals_in_window": 0,
+      "arrivals_through_cutoff": 0,
+      "completions_in_window": 9,
+      "unfinished_at_cutoff": -9,
+      "pending_job_seconds": -9900,
+      "rounds_with_pending": -25,
+      "peak_pending": 0,
+      "mean_gpu_allocation_pct": -2.0977105034722285,
+      "progress_equivalents_in_window": 6.463750822728798,
+      "mean_completed_fraction_pct_through_cutoff": 0.8140744109230127,
+      "progress_by_template_in_window": {
+        "cpu_cache_sensitive": 7.530821791996431,
+        "cpu_sensitive": 0.015348069714207213,
+        "low_sensitivity": -1.0824190389818682
+      },
+      "paired_progress_at_cutoff": {
+        "tied": 559,
+        "ahead": 163,
+        "behind": 72
+      }
+    }
+  }
+}

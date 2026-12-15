@@ -1,0 +1,21 @@
+{
+  "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+  "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+  "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+  "query_sha256": "d7881bbc41c6c83aaacefcb27ba0ad5835eeff60f29add65df2c226f55f60f37",
+  "trace_hashes": {
+    "philly": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+    "helios": "4fa14ca2552d45e8d2c6d14dc43a815d9c1628b835f0f0319c1cc48e4a7eda47",
+    "pai": "32cbcfaf01ebbc68aae25b84a06b8a43b5f7db99fe415f3944e3224eadeff6a6"
+  },
+  "gpu_rates_sha256": "2dc07a9858eb618a8e48cbb08e7ca1b94341a6258c3bbdbf13cade1151f5a481",
+  "models": 37,
+  "entries": 771,
+  "old_models": 35,
+  "old_entries": 760,
+  "added_models": [
+    "wide_resnet_2B_1024",
+    "wide_resnet_4B_1024"
+  ]
+}

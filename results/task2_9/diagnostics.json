@@ -1,0 +1,1880 @@
+{
+  "task28_independent_reproduction": {
+    "fcfs/mix40": {
+      "prop_loss_pp": 0.7668963431564241,
+      "share_loss_pp": 0.0
+    },
+    "crius/mix40": {
+      "prop_loss_pp": 0.5915371783072865,
+      "share_loss_pp": 0.0
+    }
+  },
+  "timing_control": {
+    "native_rounds": 3479,
+    "segmented_rounds": 3492,
+    "first_placement_or_queue_difference": 53,
+    "different_common_rounds": 3292,
+    "matched_finished_jobs": 86,
+    "different_jcts": 18,
+    "mean_segmented_minus_native_jct_s": 383.72093023255815
+  },
+  "archived_native_parity": {
+    "rounds_compared": 240,
+    "placement_or_start_time_differences": [],
+    "native_prefix_completion_count": 40,
+    "archived_prefix_completion_count": 40,
+    "prefix_jct_multiset_matches": true
+  },
+  "headroom": {
+    "c3_mix50_s2901_prop": {
+      "eligible_rounds": 27903,
+      "sample": [
+        {
+          "phase": "arrival_window",
+          "round": 0,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 52.994179165015694,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2
+          },
+          "rank_witness": null,
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 52.994179165015694,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 20,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 63.33120528824623,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 32,
+            "job_level_rank_reversals": 7,
+            "different_gpu_rates_tied_by_host_limit": 8
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 63.33120528824623,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 40,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.23291651542979,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 35,
+            "job_level_rank_reversals": 8,
+            "different_gpu_rates_tied_by_host_limit": 10
+          },
+          "rank_witness": {
+            "job": "job_0033",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_61",
+              "node_62"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -6.876167653269794,
+            "effective_delta_samples_per_s": 1.3573199357972232
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.23291651542979,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 60,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.23291651542979,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 35,
+            "job_level_rank_reversals": 8,
+            "different_gpu_rates_tied_by_host_limit": 10
+          },
+          "rank_witness": {
+            "job": "job_0033",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_61",
+              "node_62"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -6.876167653269794,
+            "effective_delta_samples_per_s": 1.3573199357972232
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.23291651542979,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 80,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.24239842259493,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 37,
+            "job_level_rank_reversals": 9,
+            "different_gpu_rates_tied_by_host_limit": 10
+          },
+          "rank_witness": {
+            "job": "job_0035",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_55",
+              "node_56"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -61.19508409968117,
+            "effective_delta_samples_per_s": 1.5650217635838999
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.24239842259493,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 100,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.24239842259493,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 37,
+            "job_level_rank_reversals": 9,
+            "different_gpu_rates_tied_by_host_limit": 10
+          },
+          "rank_witness": {
+            "job": "job_0035",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_55",
+              "node_56"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -61.19508409968117,
+            "effective_delta_samples_per_s": 1.5650217635838999
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.24239842259493,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 120,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.52325212660718,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 44,
+            "job_level_rank_reversals": 9,
+            "different_gpu_rates_tied_by_host_limit": 11
+          },
+          "rank_witness": {
+            "job": "job_0035",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_55",
+              "node_56"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -61.19508409968117,
+            "effective_delta_samples_per_s": 1.5650217635838999
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.52325212660718,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 140,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 64.48916456471989,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 49,
+            "job_level_rank_reversals": 11,
+            "different_gpu_rates_tied_by_host_limit": 14
+          },
+          "rank_witness": {
+            "job": "job_0045",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_69",
+              "node_70"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -68.67174639559491,
+            "effective_delta_samples_per_s": 13.021604024859428
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 64.48916456471989,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 160,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 56.000367519098674,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 4.9343245538895844e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 21,
+            "with_gpu_feasible_destination": 11,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 11
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 69,
+            "different_gpu_rates_tied_by_host_limit": 23,
+            "job_level_rank_reversals": 20
+          },
+          "rank_witness": {
+            "job": "job_0070",
+            "from_type": "a100",
+            "to_type": "a40",
+            "from_nodes": [
+              "node_52"
+            ],
+            "to_nodes": [
+              "node_133",
+              "node_134"
+            ],
+            "gpu_delta_samples_per_s": -13.430128230479054,
+            "effective_delta_samples_per_s": 0.9166464377455181
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 56.000367519098674,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 4.9343245538895844e-15
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 180,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 49.031486237921364,
+          "additional_gain_feasible_pp": 7.808161931429673e-15,
+          "additional_gain_upper_bound_pp": 7.808161931429673e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 29,
+            "with_gpu_feasible_destination": 3,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 3
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 87,
+            "different_gpu_rates_tied_by_host_limit": 39,
+            "job_level_rank_reversals": 11
+          },
+          "rank_witness": {
+            "job": "job_0070",
+            "from_type": "a100",
+            "to_type": "a40",
+            "from_nodes": [
+              "node_52"
+            ],
+            "to_nodes": [
+              "node_157",
+              "node_158"
+            ],
+            "gpu_delta_samples_per_s": -13.430128230479054,
+            "effective_delta_samples_per_s": 0.9166464377455181
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 49.031486237921364,
+            "additional_gain_feasible_pp": 7.808161931429673e-15,
+            "additional_gain_upper_bound_pp": 7.808161931429673e-15
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 200,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 51.25106998471131,
+          "additional_gain_feasible_pp": 8.167157882300002e-15,
+          "additional_gain_upper_bound_pp": 8.167157882300002e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 29,
+            "with_gpu_feasible_destination": 17,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 17
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 83,
+            "different_gpu_rates_tied_by_host_limit": 26,
+            "job_level_rank_reversals": 21
+          },
+          "rank_witness": {
+            "job": "job_0070",
+            "from_type": "a100",
+            "to_type": "a40",
+            "from_nodes": [
+              "node_52"
+            ],
+            "to_nodes": [
+              "node_109",
+              "node_110"
+            ],
+            "gpu_delta_samples_per_s": -13.430128230479054,
+            "effective_delta_samples_per_s": 0.9166464377455181
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 51.25106998471131,
+            "additional_gain_feasible_pp": 8.167157882300002e-15,
+            "additional_gain_upper_bound_pp": 8.167157882300002e-15
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 220,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 51.15749242711235,
+          "additional_gain_feasible_pp": 8.665155314147563e-15,
+          "additional_gain_upper_bound_pp": 1.7330310628295126e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 21,
+            "with_gpu_feasible_destination": 13,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 13
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 79,
+            "different_gpu_rates_tied_by_host_limit": 24,
+            "job_level_rank_reversals": 22
+          },
+          "rank_witness": {
+            "job": "job_0081",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_79",
+              "node_80"
+            ],
+            "to_nodes": [
+              "node_83"
+            ],
+            "gpu_delta_samples_per_s": -90.45291533409292,
+            "effective_delta_samples_per_s": 20.027290977003698
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 51.15749242711235,
+            "additional_gain_feasible_pp": 8.665155314147563e-15,
+            "additional_gain_upper_bound_pp": 1.7330310628295126e-14
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 240,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 49.06345808459783,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 8.359326303060002e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 18,
+            "with_gpu_feasible_destination": 14,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 14
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 70,
+            "job_level_rank_reversals": 18,
+            "different_gpu_rates_tied_by_host_limit": 21
+          },
+          "rank_witness": {
+            "job": "job_0081",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_79",
+              "node_80"
+            ],
+            "to_nodes": [
+              "node_84"
+            ],
+            "gpu_delta_samples_per_s": -90.45291533409292,
+            "effective_delta_samples_per_s": 20.027290977003698
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 49.06345808459783,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 8.359326303060002e-15
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 2545,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 75.77834697358765,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 15,
+            "job_level_rank_reversals": 5,
+            "different_gpu_rates_tied_by_host_limit": 9
+          },
+          "rank_witness": {
+            "job": "job_0050",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_73",
+              "node_74"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -103.82636260153339,
+            "effective_delta_samples_per_s": 18.086527592231022
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 75.77834697358765,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 4850,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 75.97083343263348,
+          "additional_gain_feasible_pp": 3.700743415417189e-15,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 10,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 7
+          },
+          "rank_witness": {
+            "job": "job_0033",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_54",
+              "node_62"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -6.876167653269794,
+            "effective_delta_samples_per_s": 1.3573199357972232
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 75.97083343263348,
+            "additional_gain_feasible_pp": 3.700743415417189e-15,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 7155,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 75.97083343263348,
+          "additional_gain_feasible_pp": 3.700743415417189e-15,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 10,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 7
+          },
+          "rank_witness": {
+            "job": "job_0033",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_54",
+              "node_62"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -6.876167653269794,
+            "effective_delta_samples_per_s": 1.3573199357972232
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 75.97083343263348,
+            "additional_gain_feasible_pp": 3.700743415417189e-15,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 9461,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 83.54771297758865,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 5,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 3
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 83.54771297758865,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 11766,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 83.54771297758865,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 5,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 3
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 83.54771297758865,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 14071,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 83.54771297758865,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 5,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 3
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 83.54771297758865,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 16376,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 88.49356959092866,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 88.49356959092866,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 18682,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 88.49356959092866,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 88.49356959092866,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 20987,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 88.49356959092866,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 88.49356959092866,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 23292,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 88.49356959092866,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 88.49356959092866,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 25597,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 88.49356959092866,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 1.7696528665024824
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 88.49356959092866,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        }
+      ],
+      "progress_loss_components": {
+        "allocated_gpu_rounds": 1054129.0,
+        "observed_prop_loss_pp": 69.59785029651529,
+        "intrinsic_k_ceiling_loss_pp_if_all_templates_saturate": 42.03105900076678
+      }
+    },
+    "c6_mix50_s2901_prop": {
+      "eligible_rounds": 15950,
+      "sample": [
+        {
+          "phase": "arrival_window",
+          "round": 0,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 45.94330603976805,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2
+          },
+          "rank_witness": null,
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 45.94330603976805,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 20,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 51.32791764848835,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.1460366705808067e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 32,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 9
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 51.32791764848835,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.1460366705808067e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 40,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 51.94567571266331,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.0150610510858574e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 35,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 11
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 51.94567571266331,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.0150610510858574e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 60,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 51.94567571266331,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.0150610510858574e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 35,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 11
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 51.94567571266331,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.0150610510858574e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 80,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 52.14886263590548,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.9737298215558338e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 37,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 11
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 52.14886263590548,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.9737298215558338e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 100,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 52.14886263590548,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.9737298215558338e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 37,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 11
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 52.14886263590548,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.9737298215558338e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 120,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 50.94031821576015,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.691768418476429e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 44,
+            "job_level_rank_reversals": 3,
+            "different_gpu_rates_tied_by_host_limit": 12
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 50.94031821576015,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.691768418476429e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 140,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 50.4867536017118,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 43,
+            "job_level_rank_reversals": 4,
+            "different_gpu_rates_tied_by_host_limit": 14
+          },
+          "rank_witness": {
+            "job": "job_0045",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_31",
+              "node_32"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -68.67174639559491,
+            "effective_delta_samples_per_s": 3.1197254077713943
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 50.4867536017118,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 160,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 39.83093768541104,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.0931426704001542e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 12,
+            "with_gpu_feasible_destination": 7,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 7
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 63,
+            "job_level_rank_reversals": 7,
+            "different_gpu_rates_tied_by_host_limit": 21
+          },
+          "rank_witness": {
+            "job": "job_0054",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_71",
+              "node_72"
+            ],
+            "to_nodes": [
+              "node_91"
+            ],
+            "gpu_delta_samples_per_s": -103.82636260153339,
+            "effective_delta_samples_per_s": 22.494608956296773
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 39.83093768541104,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.0931426704001542e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 180,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 32.407553333975706,
+          "additional_gain_feasible_pp": 8.26212483441977e-15,
+          "additional_gain_upper_bound_pp": 1.652424966883954e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 16,
+            "with_gpu_feasible_destination": 11,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 11
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 76,
+            "job_level_rank_reversals": 7,
+            "different_gpu_rates_tied_by_host_limit": 23
+          },
+          "rank_witness": {
+            "job": "job_0054",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_71",
+              "node_72"
+            ],
+            "to_nodes": [
+              "node_99"
+            ],
+            "gpu_delta_samples_per_s": -103.82636260153339,
+            "effective_delta_samples_per_s": 22.494608956296773
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 32.407553333975706,
+            "additional_gain_feasible_pp": 8.26212483441977e-15,
+            "additional_gain_upper_bound_pp": 1.652424966883954e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 200,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 36.51517587023954,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 1.7763568394002505e-14,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 15,
+            "with_gpu_feasible_destination": 10,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 10
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 71,
+            "job_level_rank_reversals": 8,
+            "different_gpu_rates_tied_by_host_limit": 25
+          },
+          "rank_witness": {
+            "job": "job_0081",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_77",
+              "node_78"
+            ],
+            "to_nodes": [
+              "node_90"
+            ],
+            "gpu_delta_samples_per_s": -90.45291533409292,
+            "effective_delta_samples_per_s": 16.386025195669873
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 36.51517587023954,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 1.7763568394002505e-14
+          }
+        },
+        {
+          "phase": "arrival_window",
+          "round": 220,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 34.8351236180672,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 8.881784197001252e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 12,
+            "with_gpu_feasible_destination": 10,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 10
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 63,
+            "job_level_rank_reversals": 7,
+            "different_gpu_rates_tied_by_host_limit": 20
+          },
+          "rank_witness": {
+            "job": "job_0081",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_77",
+              "node_78"
+            ],
+            "to_nodes": [
+              "node_90"
+            ],
+            "gpu_delta_samples_per_s": -90.45291533409292,
+            "effective_delta_samples_per_s": 16.386025195669873
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 34.8351236180672,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 8.881784197001252e-15
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 240,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 34.203395350119415,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 8.881784197001252e-15,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 9,
+            "with_gpu_feasible_destination": 9,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 9
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 62,
+            "job_level_rank_reversals": 7,
+            "different_gpu_rates_tied_by_host_limit": 20
+          },
+          "rank_witness": {
+            "job": "job_0085",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_53",
+              "node_63"
+            ],
+            "to_nodes": [
+              "node_89"
+            ],
+            "gpu_delta_samples_per_s": -61.19508409968117,
+            "effective_delta_samples_per_s": 7.124109486314207
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 34.203395350119415,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 8.881784197001252e-15
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 1549,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 62.19130130705604,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 12,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 7
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 62.19130130705604,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 2858,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 62.67978403333516,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 10,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 7
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 62.67978403333516,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 4167,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 62.67978403333516,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {
+            "constrained_single_node_job_rounds": 1,
+            "with_gpu_feasible_destination": 1,
+            "with_move_improving_without_injury": 0,
+            "with_move_restoring_gpu_reference": 0,
+            "gpu_spare_without_move_restoring_gpu_reference": 1
+          },
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 10,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 7
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 62.67978403333516,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 5476,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 62.67083395665154,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 8,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 5
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 62.67083395665154,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 6785,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 71.20849771078015,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 5,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 3
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 71.20849771078015,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 8095,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 71.20849771078015,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 5,
+            "job_level_rank_reversals": 2,
+            "different_gpu_rates_tied_by_host_limit": 3
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 71.20849771078015,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 9404,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 79.86374678412514,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 79.86374678412514,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 10713,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 79.86374678412514,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 79.86374678412514,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 12022,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 79.86374678412514,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 79.86374678412514,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 13331,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 79.86374678412514,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 79.86374678412514,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        },
+        {
+          "phase": "drain",
+          "round": 14640,
+          "solver_status": 0,
+          "gpu_weighted_share_loss_pp": 79.86374678412514,
+          "additional_gain_feasible_pp": 0.0,
+          "additional_gain_upper_bound_pp": 0.0,
+          "same_type_moves": {},
+          "placement_witness": null,
+          "exact_gpu_choices": {
+            "feasible_exact_alternatives": 2,
+            "job_level_rank_reversals": 1,
+            "different_gpu_rates_tied_by_host_limit": 1
+          },
+          "rank_witness": {
+            "job": "job_0027",
+            "from_type": "a100",
+            "to_type": "v100",
+            "from_nodes": [
+              "node_45",
+              "node_46"
+            ],
+            "to_nodes": [
+              "node_81"
+            ],
+            "gpu_delta_samples_per_s": -13.062223571731574,
+            "effective_delta_samples_per_s": 2.6898723570837735
+          },
+          "cpu_only_bound": {
+            "solver_status": 0,
+            "gpu_weighted_share_loss_pp": 79.86374678412514,
+            "additional_gain_feasible_pp": 0.0,
+            "additional_gain_upper_bound_pp": 0.0
+          }
+        }
+      ],
+      "progress_loss_components": {
+        "allocated_gpu_rounds": 683977.0,
+        "observed_prop_loss_pp": 53.26566819213969,
+        "intrinsic_k_ceiling_loss_pp_if_all_templates_saturate": 41.53544267490626
+      }
+    }
+  }
+}

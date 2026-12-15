@@ -1,0 +1,8 @@
+{
+  "rounds": 96,
+  "actions": 731,
+  "affected": 4965,
+  "selection": "Highest additional paid service round of each run with positive opportunities. Illustration only. Not an average.",
+  "witness_sha256": "283b08ecaa6322e072d24cc30760405eab2158c5699aec1bc181737de071ca42",
+  "headroom_sha256": "243f8c899ac0d493c31816b067eacf601d7d113121f0e2ee059cffd855684522"
+}

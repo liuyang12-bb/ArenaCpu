@@ -1,0 +1,78 @@
+{
+  "stage": "test",
+  "primary": "release",
+  "seeds": [
+    4601,
+    4602,
+    4603,
+    4604,
+    4605,
+    4606,
+    4607,
+    4608
+  ],
+  "comparisons": [
+    [
+      "priority",
+      "share"
+    ],
+    [
+      "dynamic",
+      "share"
+    ],
+    [
+      "release",
+      "share"
+    ],
+    [
+      "joint",
+      "share"
+    ],
+    [
+      "noise",
+      "share"
+    ],
+    [
+      "dynamic",
+      "priority"
+    ],
+    [
+      "release",
+      "priority"
+    ],
+    [
+      "joint",
+      "priority"
+    ],
+    [
+      "noise",
+      "priority"
+    ],
+    [
+      "noise",
+      "release"
+    ]
+  ],
+  "runs": 48,
+  "jobs": 15360,
+  "output_sha256": {
+    "runs.csv": "1276cf4a5ed6cf218746371ad0f335a4e979cf48dd5726b27da4c4b57fdfa872",
+    "actions.csv": "e75fbe9840a67de08dda3763e84f5090202ad0d4782b9bc6743dbabfd22b7caa",
+    "summary.csv": "f6881d5869c903cc2212f23cdf94280769a6ee0a60da62b9d2c25ae7dc68744c",
+    "pairs.csv": "27c21b4d5d5e5a63ed775c9ee09c4a0ffe76b61dcb520be4491aca33eda5c231"
+  },
+  "freeze_sha256": "9f2b48a1ed333df00b5f7607c91a5c002fd188016f7f0a185fafb8ebaa1232a2",
+  "audit_sha256": "303ac3f0ccfd3caf487c151718641325a57bfd7be212a1cebd750e109ff0d3bf",
+  "analyzer_sha256": "6d74445576ed3b643530cdac717e058eea71900b81efb10fd2d53c9d821cb623",
+  "inherited_sha256": {
+    "task3_1_analysis": "e359cc2b590769d9db7807e80b4714a9b44d32d0ba8372ae7eb574cc9bbaa423",
+    "task3_3_analysis": "44c2f2ec93ea269a91f3575d0719afbf3e81f0cfaad4db4c73843d30a3a17fe1",
+    "task3_6_analysis": "c665774665340513915ff3ee13fc2bdb06b0b01ba8165b3f5295e27d4a86f2bd",
+    "task4_3_matrix": "e23948fb495bb2242be5a4e8457dfb0db1fd7bd1f39e9baea8a928710b901909"
+  },
+  "estimand": "All submitted jobs through drain within this batch. Positive saved time and gain indicate improvement relative to the named control. P95 uses nearest rank.",
+  "intervals": "5000 paired whole-window draws with replacement using RNG 3301. Nearest-rank 2.5 and 97.5 percentiles. Single-window or undefined intervals are blank. Interpret descriptively, especially in small samples and reused traces.",
+  "robustness": "Strict wins above 20, 25 and 30 percent require a larger all-job mean JCT gain. No regression requires non-increasing P95 JCT and mean queue. LOO omits each window once and recomputes the pooled ratio.",
+  "decomposition": "Initial wait plus interrupted wait equals queue. Queue plus running equals JCT. Submission plus drain also equals JCT. Contributions divide saved time by control JCT.",
+  "overhead": "Wall times depend on machine and concurrency. Round means include quiet rounds. Decision latency uses only arrival and completion rounds in digest-verified scheduling samples and excludes the separately timed host allocator. Slot charges use simulated time."
+}

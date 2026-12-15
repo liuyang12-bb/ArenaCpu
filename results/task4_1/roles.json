@@ -1,0 +1,15 @@
+{
+  "post_hoc": true,
+  "source_sha256": "c55434578a3c92b88729fb97c9d82525a5a2f2fdeeed4781fae67542269c8d69",
+  "role": "Ever donor, ever receiver, both or neither on the policy trajectory. Conditional on treatment. No single-action causal interpretation.",
+  "input": "Job reference_seconds, mix 30, before scheduling, all eight windows.",
+  "audit_sha256": [
+    "8dbfc4977bd2371b11459b8d0e31cb70f226de0f76fc9fd3e449312b2275f801",
+    "715cdb531b6f96b0904b50cf06eae84d70a2f281affce9ca368d18b909f66715",
+    "39e7563d2e8462620be26f28523a9a4f817ec7c4ffce3a8eddb98b42ef4f8332"
+  ],
+  "output_sha256": {
+    "source_shift.csv": "4162f8b339ce3d6c903c6e54547e3d64bc633600ec1da647dbce85006e9227d0",
+    "roles.csv": "77a77ed4ffce2a47840f83f9a091d47b9a5ea1d45b04d73fe373f520679e36a6"
+  }
+}

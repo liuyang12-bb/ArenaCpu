@@ -1,0 +1,131 @@
+{
+  "3": {
+    "run": "r1440_c3_m62p5_s2901_joint",
+    "round": 417,
+    "node": "node_83",
+    "gpu": "v100",
+    "capacity": 16,
+    "cpu_budget": 48,
+    "ram_budget": 1000.0,
+    "jobs": [
+      {
+        "job": "job_0121",
+        "model": "moe_2.4B_256",
+        "template": "low_sensitivity",
+        "gpu_count": 8,
+        "equal_cpu": 24.0,
+        "actual_cpu": 32,
+        "equal_ram": 500.0,
+        "actual_ram": 500.0,
+        "gpu_rate": 63.116370808678504,
+        "equal_rate": 54.78679163606474,
+        "fixed_ram_rate": 63.00481038147444,
+        "actual_rate": 63.00481038147444,
+        "benefit": 8.218018745409701,
+        "ram_benefit": 0.0
+      },
+      {
+        "job": "job_0138",
+        "model": "moe_1.3B_256",
+        "template": "low_sensitivity",
+        "gpu_count": 8,
+        "equal_cpu": 24.0,
+        "actual_cpu": 8,
+        "equal_ram": 500.0,
+        "actual_ram": 500.0,
+        "gpu_rate": 94.81481481481481,
+        "equal_rate": 94.81481481481481,
+        "fixed_ram_rate": 94.81481481481481,
+        "actual_rate": 94.81481481481481,
+        "benefit": 0.0,
+        "ram_benefit": 0.0
+      }
+    ]
+  },
+  "6": {
+    "run": "r1440_c6_m62p5_s2901_joint",
+    "round": 424,
+    "node": "node_14",
+    "gpu": "a100",
+    "capacity": 4,
+    "cpu_budget": 24,
+    "ram_budget": 250.0,
+    "jobs": [
+      {
+        "job": "job_0187",
+        "model": "bert_760M_128",
+        "template": "low_sensitivity",
+        "gpu_count": 2,
+        "equal_cpu": 12.0,
+        "actual_cpu": 6,
+        "equal_ram": 125.0,
+        "actual_ram": 125.0,
+        "gpu_rate": 37.22012212852573,
+        "equal_rate": 37.22012212852573,
+        "fixed_ram_rate": 37.22012212852573,
+        "actual_rate": 37.22012212852573,
+        "benefit": 0.0,
+        "ram_benefit": 0.0
+      },
+      {
+        "job": "job_0188",
+        "model": "moe_1.3B_256",
+        "template": "cpu_cache_sensitive",
+        "gpu_count": 2,
+        "equal_cpu": 12.0,
+        "actual_cpu": 18,
+        "equal_ram": 125.0,
+        "actual_ram": 125.0,
+        "gpu_rate": 64.66279363475626,
+        "equal_rate": 19.941414003259094,
+        "fixed_ram_rate": 22.790187432296108,
+        "actual_rate": 22.790187432296108,
+        "benefit": 2.8487734290370135,
+        "ram_benefit": 0.0
+      }
+    ]
+  },
+  "12": {
+    "run": "r1440_c12_m93p75_s2901_joint",
+    "round": 168,
+    "node": "node_98",
+    "gpu": "v100",
+    "capacity": 16,
+    "cpu_budget": 192,
+    "ram_budget": 1500.0,
+    "jobs": [
+      {
+        "job": "job_0075",
+        "model": "moe_1.3B_256",
+        "template": "cpu_cache_sensitive",
+        "gpu_count": 8,
+        "equal_cpu": 96.0,
+        "actual_cpu": 96,
+        "equal_ram": 750.0,
+        "actual_ram": 1000,
+        "gpu_rate": 94.81481481481481,
+        "equal_rate": 71.77859769192045,
+        "fixed_ram_rate": 71.77859769192045,
+        "actual_rate": 94.81481481481481,
+        "benefit": 23.036217122894357,
+        "ram_benefit": 23.036217122894357
+      },
+      {
+        "job": "job_0081",
+        "model": "moe_2.4B_256",
+        "template": "cpu_sensitive",
+        "gpu_count": 8,
+        "equal_cpu": 96.0,
+        "actual_cpu": 72,
+        "equal_ram": 750.0,
+        "actual_ram": 500.0,
+        "gpu_rate": 63.116370808678504,
+        "equal_rate": 63.116370808678504,
+        "fixed_ram_rate": 63.116370808678504,
+        "actual_rate": 63.116370808678504,
+        "benefit": 0.0,
+        "ram_benefit": 0.0
+      }
+    ]
+  }
+}

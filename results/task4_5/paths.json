@@ -1,0 +1,10 @@
+{
+  "audit_sha256": "3a163df3206a48b941c6fc8b6421c74697960b5a09df577985e16740c8d6cd00",
+  "script_sha256": "9bdaa074bb95ff68f2687da2d4b718589d7b49eefad89bbec14aa980b48b282a",
+  "paths_sha256": "863503b028f522a851d74b5f8816059ef74c3ec0875e6c8434e0f063b90885e8",
+  "example_sha256": "78046c1ad9825a407ca1f0bd7830e0154bfc095cebb6a9715bde820f1eace441",
+  "changed_events": "At least one attempt bypassed an untried older same-level candidate.",
+  "early_launches": "Such an attempt succeeded. This does not assert a counterfactual speedup.",
+  "branch_events": "After a failed attempt there were at least two untried candidates of that level at the next attempt.",
+  "initial_lower_ahead": "Original label is numerically larger than an untried label at the SAME current level."
+}

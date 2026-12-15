@@ -1,0 +1,8373 @@
+[
+  {
+    "host_rank": "r1440_c3_s2901_host_rank",
+    "host_aware": "r1440_c3_s2901_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              6.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              6.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 5.003553660270079,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 775200
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              12.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              12.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 10.007107320540158,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 902100
+      }
+    },
+    "adjacent_pairs": 43,
+    "distinct_jobs": 43,
+    "during_submissions": 36,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 8,
+        "job": "job_0005",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_09",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_09",
+            4
+          ],
+          [
+            "node_10",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0006",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 12,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_14",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0009",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 23,
+        "job": "job_0015",
+        "first": 0.0,
+        "second": 248.69565217391303,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 25,
+        "job": "job_0016",
+        "first": 0.0,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_23",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_23",
+            4
+          ],
+          [
+            "node_24",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 12,
+        "log_index": 30,
+        "job": "job_0022",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_31",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_31",
+            4
+          ],
+          [
+            "node_32",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 38,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 40,
+        "job": "job_0013",
+        "first": -15.224913494809684,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 42,
+        "job": "job_0017",
+        "first": -51.30434782608691,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 44,
+        "job": "job_0018",
+        "first": -75.41666666666666,
+        "second": 13.75,
+        "first_nodes": [
+          [
+            "node_47",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 51,
+        "job": "job_0019",
+        "first": -113.49480968858131,
+        "second": 11.418685121107274,
+        "first_nodes": [
+          [
+            "node_51",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0014",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -140.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 69,
+        "job": "job_0040",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_57",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_57",
+            4
+          ],
+          [
+            "node_58",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 129,
+        "log_index": 81,
+        "job": "job_0047",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 274,
+        "log_index": 210,
+        "job": "job_0100",
+        "first": 0.0,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_205",
+            2
+          ],
+          [
+            "node_206",
+            2
+          ],
+          [
+            "node_207",
+            2
+          ],
+          [
+            "node_208",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_205",
+            2
+          ],
+          [
+            "node_206",
+            2
+          ],
+          [
+            "node_207",
+            2
+          ],
+          [
+            "node_208",
+            2
+          ],
+          [
+            "node_209",
+            2
+          ],
+          [
+            "node_210",
+            2
+          ],
+          [
+            "node_211",
+            2
+          ],
+          [
+            "node_212",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 277,
+        "log_index": 214,
+        "job": "job_0101",
+        "first": 0.0,
+        "second": 133.08715213526355,
+        "first_nodes": [
+          [
+            "node_261",
+            2
+          ],
+          [
+            "node_264",
+            2
+          ],
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_261",
+            2
+          ],
+          [
+            "node_264",
+            2
+          ],
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ],
+          [
+            "node_267",
+            2
+          ],
+          [
+            "node_268",
+            2
+          ],
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_270",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 399,
+        "log_index": 235,
+        "job": "job_0108",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 410,
+        "log_index": 238,
+        "job": "job_0109",
+        "first": -140.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_35",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_35",
+            4
+          ],
+          [
+            "node_36",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 411,
+        "log_index": 241,
+        "job": "job_0112",
+        "first": 0.0,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_46",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_46",
+            4
+          ],
+          [
+            "node_49",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 415,
+        "log_index": 253,
+        "job": "job_0123",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 512,
+        "log_index": 571,
+        "job": "job_0224",
+        "first": -37.3630961335941,
+        "second": 171.280276816609,
+        "first_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_359",
+            2
+          ],
+          [
+            "node_360",
+            2
+          ],
+          [
+            "node_371",
+            2
+          ],
+          [
+            "node_372",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 535,
+        "log_index": 611,
+        "job": "job_0282",
+        "first": -216.86905626218766,
+        "second": 410.46547633573323,
+        "first_nodes": [
+          [
+            "node_94",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 755,
+        "log_index": 970,
+        "job": "job_0270",
+        "first": 0.0,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_310",
+            2
+          ],
+          [
+            "node_311",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_310",
+            2
+          ],
+          [
+            "node_311",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ],
+          [
+            "node_387",
+            2
+          ],
+          [
+            "node_388",
+            2
+          ],
+          [
+            "node_395",
+            2
+          ],
+          [
+            "node_396",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 762,
+        "log_index": 986,
+        "job": "job_0129",
+        "first": -15.224913494809684,
+        "second": 98.96193771626295,
+        "first_nodes": [
+          [
+            "node_364",
+            2
+          ],
+          [
+            "node_365",
+            2
+          ],
+          [
+            "node_391",
+            2
+          ],
+          [
+            "node_392",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_364",
+            2
+          ],
+          [
+            "node_365",
+            2
+          ],
+          [
+            "node_391",
+            2
+          ],
+          [
+            "node_392",
+            2
+          ],
+          [
+            "node_393",
+            2
+          ],
+          [
+            "node_394",
+            2
+          ],
+          [
+            "node_397",
+            2
+          ],
+          [
+            "node_398",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 764,
+        "log_index": 994,
+        "job": "job_0382",
+        "first": -96.77018454440591,
+        "second": 26.32324106113029,
+        "first_nodes": [
+          [
+            "node_81",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 765,
+        "log_index": 998,
+        "job": "job_0385",
+        "first": -96.77018454440594,
+        "second": 26.32324106113029,
+        "first_nodes": [
+          [
+            "node_81",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 775,
+        "log_index": 1023,
+        "job": "job_0410",
+        "first": -137.79432778536835,
+        "second": 353.2103112770746,
+        "first_nodes": [
+          [
+            "node_81",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 779,
+        "log_index": 1032,
+        "job": "job_0435",
+        "first": -95.1557093425605,
+        "second": 91.3494809688581,
+        "first_nodes": [
+          [
+            "node_81",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 795,
+        "log_index": 1063,
+        "job": "job_0437",
+        "first": -90.17651734242389,
+        "second": 422.01637646325986,
+        "first_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_281",
+            2
+          ],
+          [
+            "node_282",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2858,
+        "log_index": 1877,
+        "job": "job_0549",
+        "first": 0.0,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_277",
+            2
+          ],
+          [
+            "node_278",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_281",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_277",
+            2
+          ],
+          [
+            "node_278",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_281",
+            2
+          ],
+          [
+            "node_293",
+            2
+          ],
+          [
+            "node_294",
+            2
+          ],
+          [
+            "node_297",
+            2
+          ],
+          [
+            "node_298",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2864,
+        "log_index": 1887,
+        "job": "job_0743",
+        "first": -15.224913494809698,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_319",
+            2
+          ],
+          [
+            "node_320",
+            2
+          ],
+          [
+            "node_321",
+            2
+          ],
+          [
+            "node_322",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_319",
+            2
+          ],
+          [
+            "node_320",
+            2
+          ],
+          [
+            "node_321",
+            2
+          ],
+          [
+            "node_322",
+            2
+          ],
+          [
+            "node_323",
+            2
+          ],
+          [
+            "node_324",
+            2
+          ],
+          [
+            "node_351",
+            2
+          ],
+          [
+            "node_352",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2901,
+        "log_index": 1896,
+        "job": "job_0691",
+        "first": 0.0,
+        "second": 59.583333333333336,
+        "first_nodes": [
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ],
+          [
+            "node_391",
+            2
+          ],
+          [
+            "node_392",
+            2
+          ],
+          [
+            "node_393",
+            2
+          ],
+          [
+            "node_394",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2935,
+        "log_index": 1900,
+        "job": "job_0526",
+        "first": -9.166666666666671,
+        "second": 59.58333333333334,
+        "first_nodes": [
+          [
+            "node_347",
+            2
+          ],
+          [
+            "node_348",
+            2
+          ],
+          [
+            "node_379",
+            2
+          ],
+          [
+            "node_380",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_347",
+            2
+          ],
+          [
+            "node_348",
+            2
+          ],
+          [
+            "node_379",
+            2
+          ],
+          [
+            "node_380",
+            2
+          ],
+          [
+            "node_411",
+            2
+          ],
+          [
+            "node_412",
+            2
+          ],
+          [
+            "node_419",
+            2
+          ],
+          [
+            "node_420",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 3050,
+        "log_index": 1919,
+        "job": "job_0637",
+        "first": -7.612456747404849,
+        "second": 49.48096885813148,
+        "first_nodes": [
+          [
+            "node_373",
+            2
+          ],
+          [
+            "node_374",
+            2
+          ],
+          [
+            "node_385",
+            2
+          ],
+          [
+            "node_386",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_373",
+            2
+          ],
+          [
+            "node_374",
+            2
+          ],
+          [
+            "node_385",
+            2
+          ],
+          [
+            "node_386",
+            2
+          ],
+          [
+            "node_387",
+            2
+          ],
+          [
+            "node_388",
+            2
+          ],
+          [
+            "node_415",
+            2
+          ],
+          [
+            "node_416",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 3178,
+        "log_index": 1945,
+        "job": "job_0600",
+        "first": -7.612456747404849,
+        "second": 49.48096885813149,
+        "first_nodes": [
+          [
+            "node_07",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_07",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3206,
+        "log_index": 1949,
+        "job": "job_0644",
+        "first": -9.166666666666664,
+        "second": 59.58333333333335,
+        "first_nodes": [
+          [
+            "node_09",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_09",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r1440_c3_s2902_host_rank",
+    "host_aware": "r1440_c3_s2902_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              6.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              6.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 5.003553660270079,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 804900
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              12.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              12.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 10.007107320540158,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 861900
+      }
+    },
+    "adjacent_pairs": 49,
+    "distinct_jobs": 48,
+    "during_submissions": 39,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 8,
+        "job": "job_0005",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_09",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_09",
+            4
+          ],
+          [
+            "node_10",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0006",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 12,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_14",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0009",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 23,
+        "job": "job_0015",
+        "first": 0.0,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 25,
+        "job": "job_0016",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_23",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_23",
+            4
+          ],
+          [
+            "node_24",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 12,
+        "log_index": 30,
+        "job": "job_0022",
+        "first": 0.0,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_31",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_31",
+            4
+          ],
+          [
+            "node_32",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 38,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 40,
+        "job": "job_0013",
+        "first": -38.260869565217405,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 42,
+        "job": "job_0019",
+        "first": -75.4166666666666,
+        "second": 13.75,
+        "first_nodes": [
+          [
+            "node_45",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 45,
+        "job": "job_0018",
+        "first": -113.49480968858134,
+        "second": 11.418685121107274,
+        "first_nodes": [
+          [
+            "node_47",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -140.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 69,
+        "job": "job_0040",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 129,
+        "log_index": 81,
+        "job": "job_0047",
+        "first": 0.0,
+        "second": 119.1666666666667,
+        "first_nodes": [
+          [
+            "node_49",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_49",
+            4
+          ],
+          [
+            "node_50",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_49",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_49",
+            4
+          ],
+          [
+            "node_50",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 166,
+        "log_index": 151,
+        "job": "job_0078",
+        "first": -250.1897034797662,
+        "second": 406.740497064321,
+        "first_nodes": [
+          [
+            "node_96",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_100",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 274,
+        "log_index": 207,
+        "job": "job_0100",
+        "first": 0.0,
+        "second": 128.77997420201737,
+        "first_nodes": [
+          [
+            "node_193",
+            2
+          ],
+          [
+            "node_194",
+            2
+          ],
+          [
+            "node_195",
+            2
+          ],
+          [
+            "node_196",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_193",
+            2
+          ],
+          [
+            "node_194",
+            2
+          ],
+          [
+            "node_195",
+            2
+          ],
+          [
+            "node_196",
+            2
+          ],
+          [
+            "node_197",
+            2
+          ],
+          [
+            "node_198",
+            2
+          ],
+          [
+            "node_199",
+            2
+          ],
+          [
+            "node_200",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 399,
+        "log_index": 231,
+        "job": "job_0108",
+        "first": 0.0,
+        "second": 119.16666666666671,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 410,
+        "log_index": 234,
+        "job": "job_0109",
+        "first": -11.304347826086882,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_19",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_19",
+            4
+          ],
+          [
+            "node_20",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 411,
+        "log_index": 237,
+        "job": "job_0112",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_35",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_35",
+            4
+          ],
+          [
+            "node_36",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 488,
+        "log_index": 545,
+        "job": "job_0261",
+        "first": -61.13603664609218,
+        "second": 195.4587929607065,
+        "first_nodes": [
+          [
+            "node_83",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_83",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 489,
+        "log_index": 550,
+        "job": "job_0034",
+        "first": -171.93050749711642,
+        "second": 342.560553633218,
+        "first_nodes": [
+          [
+            "node_83",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_314",
+            2
+          ],
+          [
+            "node_315",
+            2
+          ],
+          [
+            "node_316",
+            2
+          ],
+          [
+            "node_317",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 489,
+        "log_index": 554,
+        "job": "job_0279",
+        "first": -39.965397923875386,
+        "second": 342.560553633218,
+        "first_nodes": [
+          [
+            "node_83",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_373",
+            2
+          ],
+          [
+            "node_374",
+            2
+          ],
+          [
+            "node_375",
+            2
+          ],
+          [
+            "node_376",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 543,
+        "log_index": 627,
+        "job": "job_0204",
+        "first": -56.49702068313823,
+        "second": 7.370074206046326,
+        "first_nodes": [
+          [
+            "node_81",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_100",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 726,
+        "log_index": 936,
+        "job": "job_0399",
+        "first": -38.062283737024245,
+        "second": 114.18685121107262,
+        "first_nodes": [
+          [
+            "node_85",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_85",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 752,
+        "log_index": 991,
+        "job": "job_0129",
+        "first": -18.333333333333343,
+        "second": 119.16666666666666,
+        "first_nodes": [
+          [
+            "node_308",
+            2
+          ],
+          [
+            "node_309",
+            2
+          ],
+          [
+            "node_310",
+            2
+          ],
+          [
+            "node_311",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_308",
+            2
+          ],
+          [
+            "node_309",
+            2
+          ],
+          [
+            "node_310",
+            2
+          ],
+          [
+            "node_311",
+            2
+          ],
+          [
+            "node_415",
+            2
+          ],
+          [
+            "node_416",
+            2
+          ],
+          [
+            "node_417",
+            2
+          ],
+          [
+            "node_418",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 818,
+        "log_index": 1063,
+        "job": "job_0385",
+        "first": -10.574016179456635,
+        "second": 22.168141711112185,
+        "first_nodes": [
+          [
+            "node_99",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_99",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 825,
+        "log_index": 1067,
+        "job": "job_0418",
+        "first": -13.453542422268669,
+        "second": 206.31227067126454,
+        "first_nodes": [
+          [
+            "node_85",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_85",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 828,
+        "log_index": 1069,
+        "job": "job_0377",
+        "first": -18.333333333333357,
+        "second": 119.16666666666667,
+        "first_nodes": [
+          [
+            "node_01",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_01",
+            4
+          ],
+          [
+            "node_02",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 842,
+        "log_index": 1078,
+        "job": "job_0032",
+        "first": -19.130434782608702,
+        "second": 124.34782608695652,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_23",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 847,
+        "log_index": 1109,
+        "job": "job_0449",
+        "first": -15.224913494809698,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_242",
+            2
+          ],
+          [
+            "node_245",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_242",
+            2
+          ],
+          [
+            "node_245",
+            2
+          ],
+          [
+            "node_246",
+            2
+          ],
+          [
+            "node_250",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 881,
+        "log_index": 1189,
+        "job": "job_0489",
+        "first": -193.11440217614722,
+        "second": 801.8023966139115,
+        "first_nodes": [
+          [
+            "node_85",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_405",
+            2
+          ],
+          [
+            "node_406",
+            2
+          ],
+          [
+            "node_407",
+            2
+          ],
+          [
+            "node_408",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 941,
+        "log_index": 1270,
+        "job": "job_0529",
+        "first": -334.015100038703,
+        "second": 218.1105637320701,
+        "first_nodes": [
+          [
+            "node_85",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_85",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 2687,
+        "log_index": 1935,
+        "job": "job_0754",
+        "first": 0.0,
+        "second": 124.34782608695653,
+        "first_nodes": [
+          [
+            "node_271",
+            2
+          ],
+          [
+            "node_272",
+            2
+          ],
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_290",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_271",
+            2
+          ],
+          [
+            "node_272",
+            2
+          ],
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_290",
+            2
+          ],
+          [
+            "node_297",
+            2
+          ],
+          [
+            "node_298",
+            2
+          ],
+          [
+            "node_299",
+            2
+          ],
+          [
+            "node_300",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2762,
+        "log_index": 1947,
+        "job": "job_0577",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_301",
+            2
+          ],
+          [
+            "node_302",
+            2
+          ],
+          [
+            "node_313",
+            2
+          ],
+          [
+            "node_314",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_301",
+            2
+          ],
+          [
+            "node_302",
+            2
+          ],
+          [
+            "node_313",
+            2
+          ],
+          [
+            "node_314",
+            2
+          ],
+          [
+            "node_315",
+            2
+          ],
+          [
+            "node_316",
+            2
+          ],
+          [
+            "node_325",
+            2
+          ],
+          [
+            "node_326",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2793,
+        "log_index": 1959,
+        "job": "job_0526",
+        "first": 0.0,
+        "second": 95.98622143933868,
+        "first_nodes": [
+          [
+            "node_333",
+            2
+          ],
+          [
+            "node_334",
+            2
+          ],
+          [
+            "node_337",
+            2
+          ],
+          [
+            "node_338",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_333",
+            2
+          ],
+          [
+            "node_334",
+            2
+          ],
+          [
+            "node_337",
+            2
+          ],
+          [
+            "node_338",
+            2
+          ],
+          [
+            "node_343",
+            2
+          ],
+          [
+            "node_344",
+            2
+          ],
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2813,
+        "log_index": 1972,
+        "job": "job_0007",
+        "first": -9.166666666666679,
+        "second": 59.583333333333336,
+        "first_nodes": [
+          [
+            "node_333",
+            2
+          ],
+          [
+            "node_334",
+            2
+          ],
+          [
+            "node_337",
+            2
+          ],
+          [
+            "node_338",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_333",
+            2
+          ],
+          [
+            "node_334",
+            2
+          ],
+          [
+            "node_337",
+            2
+          ],
+          [
+            "node_338",
+            2
+          ],
+          [
+            "node_343",
+            2
+          ],
+          [
+            "node_344",
+            2
+          ],
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2890,
+        "log_index": 1991,
+        "job": "job_0270",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_263",
+            2
+          ],
+          [
+            "node_264",
+            2
+          ],
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_263",
+            2
+          ],
+          [
+            "node_264",
+            2
+          ],
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ],
+          [
+            "node_267",
+            2
+          ],
+          [
+            "node_268",
+            2
+          ],
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_270",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 3134,
+        "log_index": 2024,
+        "job": "job_0703",
+        "first": -7.612456747404849,
+        "second": 49.48096885813149,
+        "first_nodes": [
+          [
+            "node_10",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_10",
+            4
+          ],
+          [
+            "node_63",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3147,
+        "log_index": 2028,
+        "job": "job_0561",
+        "first": -0.9565217391304373,
+        "second": 211.39130434782618,
+        "first_nodes": [
+          [
+            "node_96",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 3148,
+        "log_index": 2030,
+        "job": "job_0522",
+        "first": -9.166666666666664,
+        "second": 59.58333333333335,
+        "first_nodes": [
+          [
+            "node_36",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_36",
+            4
+          ],
+          [
+            "node_45",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3171,
+        "log_index": 2037,
+        "job": "job_0644",
+        "first": -19.13043478260869,
+        "second": 124.34782608695656,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3181,
+        "log_index": 2039,
+        "job": "job_0600",
+        "first": -19.130434782608717,
+        "second": 124.34782608695656,
+        "first_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r1440_c3_s2903_host_rank",
+    "host_aware": "r1440_c3_s2903_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              6.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              6.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 10.442198943172338,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 261300
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              12.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              12.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 20.884397886344676,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 346200
+      }
+    },
+    "adjacent_pairs": 51,
+    "distinct_jobs": 51,
+    "during_submissions": 34,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 248.69565217391306,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 8,
+        "job": "job_0005",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_09",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_09",
+            4
+          ],
+          [
+            "node_10",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0006",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 12,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_14",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0009",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 12,
+        "log_index": 34,
+        "job": "job_0022",
+        "first": 0.0,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_33",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_33",
+            4
+          ],
+          [
+            "node_34",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 37,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_35",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_35",
+            4
+          ],
+          [
+            "node_36",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 39,
+        "job": "job_0016",
+        "first": -15.224913494809684,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 44,
+        "job": "job_0010",
+        "first": -38.260869565217405,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -201.03806228373702,
+        "second": 98.961937716263,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -11.30434782608691,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 69,
+        "job": "job_0040",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_19",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_19",
+            4
+          ],
+          [
+            "node_20",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_19",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_19",
+            4
+          ],
+          [
+            "node_20",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 129,
+        "log_index": 81,
+        "job": "job_0047",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_73",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_73",
+            4
+          ],
+          [
+            "node_74",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 119.16666666666671,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 150,
+        "log_index": 91,
+        "job": "job_0053",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 274,
+        "log_index": 199,
+        "job": "job_0100",
+        "first": 0.0,
+        "second": 128.77997420201737,
+        "first_nodes": [
+          [
+            "node_177",
+            2
+          ],
+          [
+            "node_178",
+            2
+          ],
+          [
+            "node_179",
+            2
+          ],
+          [
+            "node_180",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_177",
+            2
+          ],
+          [
+            "node_178",
+            2
+          ],
+          [
+            "node_179",
+            2
+          ],
+          [
+            "node_180",
+            2
+          ],
+          [
+            "node_181",
+            2
+          ],
+          [
+            "node_182",
+            2
+          ],
+          [
+            "node_183",
+            2
+          ],
+          [
+            "node_184",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 399,
+        "log_index": 235,
+        "job": "job_0108",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_43",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 410,
+        "log_index": 238,
+        "job": "job_0109",
+        "first": -11.304347826086882,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 411,
+        "log_index": 241,
+        "job": "job_0112",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_64",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_64",
+            4
+          ],
+          [
+            "node_73",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 417,
+        "log_index": 279,
+        "job": "job_0131",
+        "first": -124.7065217391305,
+        "second": 128.89130434782612,
+        "first_nodes": [
+          [
+            "node_93",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_93",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 519,
+        "log_index": 625,
+        "job": "job_0267",
+        "first": -20.710019171377212,
+        "second": 8.140038103687345,
+        "first_nodes": [
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_281",
+            2
+          ],
+          [
+            "node_282",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_281",
+            2
+          ],
+          [
+            "node_282",
+            2
+          ],
+          [
+            "node_283",
+            2
+          ],
+          [
+            "node_284",
+            2
+          ],
+          [
+            "node_285",
+            2
+          ],
+          [
+            "node_286",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 734,
+        "log_index": 990,
+        "job": "job_0385",
+        "first": -60.33185828888787,
+        "second": 279.6095771681168,
+        "first_nodes": [
+          [
+            "node_87",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_277",
+            2
+          ],
+          [
+            "node_278",
+            2
+          ],
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 734,
+        "log_index": 993,
+        "job": "job_0273",
+        "first": -136.2758493353029,
+        "second": 135.20233568712644,
+        "first_nodes": [
+          [
+            "node_87",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_87",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 735,
+        "log_index": 1000,
+        "job": "job_0410",
+        "first": -147.3574765742958,
+        "second": 327.8037368826109,
+        "first_nodes": [
+          [
+            "node_87",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_87",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 746,
+        "log_index": 1015,
+        "job": "job_0297",
+        "first": -67.7959571425713,
+        "second": 254.90912446518402,
+        "first_nodes": [
+          [
+            "node_87",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_305",
+            2
+          ],
+          [
+            "node_306",
+            2
+          ],
+          [
+            "node_349",
+            2
+          ],
+          [
+            "node_350",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 811,
+        "log_index": 1106,
+        "job": "job_0025",
+        "first": -7.612456747404849,
+        "second": 49.48096885813149,
+        "first_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 813,
+        "log_index": 1108,
+        "job": "job_0354",
+        "first": -9.166666666666664,
+        "second": 59.58333333333335,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_67",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 817,
+        "log_index": 1113,
+        "job": "job_0292",
+        "first": -30.449826989619396,
+        "second": 197.92387543252593,
+        "first_nodes": [
+          [
+            "node_12",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_12",
+            4
+          ],
+          [
+            "node_72",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 825,
+        "log_index": 1116,
+        "job": "job_0407",
+        "first": -6.83967933388692,
+        "second": 217.27446194258255,
+        "first_nodes": [
+          [
+            "node_86",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_86",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 1210,
+        "log_index": 1532,
+        "job": "job_0610",
+        "first": -402.2020535558249,
+        "second": 133.56246453618604,
+        "first_nodes": [
+          [
+            "node_89",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_89",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 1755,
+        "log_index": 1730,
+        "job": "job_0722",
+        "first": -437.7162629757788,
+        "second": 114.18685121107268,
+        "first_nodes": [
+          [
+            "node_96",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 1842,
+        "log_index": 1770,
+        "job": "job_0654",
+        "first": -442.08073817762426,
+        "second": 71.5,
+        "first_nodes": [
+          [
+            "node_96",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 1855,
+        "log_index": 1777,
+        "job": "job_0659",
+        "first": -442.08073817762426,
+        "second": 71.50000000000001,
+        "first_nodes": [
+          [
+            "node_96",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 1913,
+        "log_index": 1792,
+        "job": "job_0764",
+        "first": -43.08255943405301,
+        "second": 57.09342560553634,
+        "first_nodes": [
+          [
+            "node_96",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2237,
+        "log_index": 1875,
+        "job": "job_0706",
+        "first": -31.222518271004688,
+        "second": 280.43628704678815,
+        "first_nodes": [
+          [
+            "node_88",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_89",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 2457,
+        "log_index": 1943,
+        "job": "job_0433",
+        "first": 0.0,
+        "second": 124.34782608695654,
+        "first_nodes": [
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_288",
+            2
+          ],
+          [
+            "node_325",
+            2
+          ],
+          [
+            "node_326",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_288",
+            2
+          ],
+          [
+            "node_325",
+            2
+          ],
+          [
+            "node_326",
+            2
+          ],
+          [
+            "node_333",
+            2
+          ],
+          [
+            "node_334",
+            2
+          ],
+          [
+            "node_337",
+            2
+          ],
+          [
+            "node_338",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2457,
+        "log_index": 1947,
+        "job": "job_0636",
+        "first": 0.0,
+        "second": 124.34782608695654,
+        "first_nodes": [
+          [
+            "node_347",
+            2
+          ],
+          [
+            "node_348",
+            2
+          ],
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_347",
+            2
+          ],
+          [
+            "node_348",
+            2
+          ],
+          [
+            "node_353",
+            2
+          ],
+          [
+            "node_354",
+            2
+          ],
+          [
+            "node_355",
+            2
+          ],
+          [
+            "node_356",
+            2
+          ],
+          [
+            "node_357",
+            2
+          ],
+          [
+            "node_358",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2473,
+        "log_index": 1955,
+        "job": "job_0637",
+        "first": -19.13043478260869,
+        "second": 124.34782608695653,
+        "first_nodes": [
+          [
+            "node_375",
+            2
+          ],
+          [
+            "node_376",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_375",
+            2
+          ],
+          [
+            "node_376",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ],
+          [
+            "node_385",
+            2
+          ],
+          [
+            "node_386",
+            2
+          ],
+          [
+            "node_389",
+            2
+          ],
+          [
+            "node_390",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2484,
+        "log_index": 1961,
+        "job": "job_0526",
+        "first": 0.0,
+        "second": 95.98622143933868,
+        "first_nodes": [
+          [
+            "node_401",
+            2
+          ],
+          [
+            "node_404",
+            2
+          ],
+          [
+            "node_405",
+            2
+          ],
+          [
+            "node_406",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_401",
+            2
+          ],
+          [
+            "node_404",
+            2
+          ],
+          [
+            "node_405",
+            2
+          ],
+          [
+            "node_406",
+            2
+          ],
+          [
+            "node_409",
+            2
+          ],
+          [
+            "node_410",
+            2
+          ],
+          [
+            "node_415",
+            2
+          ],
+          [
+            "node_416",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2622,
+        "log_index": 1988,
+        "job": "job_0007",
+        "first": 0.0,
+        "second": 59.583333333333336,
+        "first_nodes": [
+          [
+            "node_301",
+            2
+          ],
+          [
+            "node_316",
+            2
+          ],
+          [
+            "node_317",
+            2
+          ],
+          [
+            "node_318",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_301",
+            2
+          ],
+          [
+            "node_316",
+            2
+          ],
+          [
+            "node_317",
+            2
+          ],
+          [
+            "node_318",
+            2
+          ],
+          [
+            "node_323",
+            2
+          ],
+          [
+            "node_324",
+            2
+          ],
+          [
+            "node_327",
+            2
+          ],
+          [
+            "node_328",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2738,
+        "log_index": 2003,
+        "job": "job_0440",
+        "first": 0.0,
+        "second": 49.4809688581315,
+        "first_nodes": [
+          [
+            "node_299",
+            2
+          ],
+          [
+            "node_300",
+            2
+          ],
+          [
+            "node_349",
+            2
+          ],
+          [
+            "node_350",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_299",
+            2
+          ],
+          [
+            "node_300",
+            2
+          ],
+          [
+            "node_349",
+            2
+          ],
+          [
+            "node_350",
+            2
+          ],
+          [
+            "node_359",
+            2
+          ],
+          [
+            "node_360",
+            2
+          ],
+          [
+            "node_361",
+            2
+          ],
+          [
+            "node_362",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2876,
+        "log_index": 2024,
+        "job": "job_0549",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_273",
+            2
+          ],
+          [
+            "node_274",
+            2
+          ],
+          [
+            "node_275",
+            2
+          ],
+          [
+            "node_276",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_273",
+            2
+          ],
+          [
+            "node_274",
+            2
+          ],
+          [
+            "node_275",
+            2
+          ],
+          [
+            "node_276",
+            2
+          ],
+          [
+            "node_363",
+            2
+          ],
+          [
+            "node_364",
+            2
+          ],
+          [
+            "node_365",
+            2
+          ],
+          [
+            "node_366",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 3011,
+        "log_index": 2058,
+        "job": "job_0544",
+        "first": -6.83967933388692,
+        "second": 217.27446194258255,
+        "first_nodes": [
+          [
+            "node_92",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_92",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 3186,
+        "log_index": 2078,
+        "job": "job_0644",
+        "first": -7.612456747404842,
+        "second": 49.4809688581315,
+        "first_nodes": [
+          [
+            "node_22",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_22",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3335,
+        "log_index": 2086,
+        "job": "job_0445",
+        "first": -15.224913494809698,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_66",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_66",
+            4
+          ],
+          [
+            "node_75",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3431,
+        "log_index": 2089,
+        "job": "job_0032",
+        "first": -19.130434782608702,
+        "second": 124.34782608695652,
+        "first_nodes": [
+          [
+            "node_05",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_05",
+            4
+          ],
+          [
+            "node_47",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 3599,
+        "log_index": 2091,
+        "job": "job_0703",
+        "first": -19.130434782608702,
+        "second": 124.34782608695654,
+        "first_nodes": [
+          [
+            "node_01",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_01",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r1440_c6_s2901_host_rank",
+    "host_aware": "r1440_c6_s2901_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              12.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              12.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 8.756218905472638,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 216300
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              24.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              24.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 17.512437810945276,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 453600
+      }
+    },
+    "adjacent_pairs": 37,
+    "distinct_jobs": 37,
+    "during_submissions": 32,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0005",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 38,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_39",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_39",
+            4
+          ],
+          [
+            "node_40",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 40,
+        "job": "job_0015",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 42,
+        "job": "job_0010",
+        "first": -26.64359861591697,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 44,
+        "job": "job_0013",
+        "first": -26.64359861591697,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 51,
+        "job": "job_0016",
+        "first": -32.083333333333314,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0014",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -51.458333333333286,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_66",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 166,
+        "log_index": 156,
+        "job": "job_0078",
+        "first": 0.0,
+        "second": 331.5523838066954,
+        "first_nodes": [
+          [
+            "node_85",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_88",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 274,
+        "log_index": 211,
+        "job": "job_0100",
+        "first": 0.0,
+        "second": 168.93395970926372,
+        "first_nodes": [
+          [
+            "node_173",
+            2
+          ],
+          [
+            "node_174",
+            2
+          ],
+          [
+            "node_175",
+            2
+          ],
+          [
+            "node_176",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_173",
+            2
+          ],
+          [
+            "node_174",
+            2
+          ],
+          [
+            "node_175",
+            2
+          ],
+          [
+            "node_176",
+            2
+          ],
+          [
+            "node_177",
+            2
+          ],
+          [
+            "node_178",
+            2
+          ],
+          [
+            "node_179",
+            2
+          ],
+          [
+            "node_180",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 410,
+        "log_index": 236,
+        "job": "job_0109",
+        "first": -51.45833333333326,
+        "second": 208.54166666666674,
+        "first_nodes": [
+          [
+            "node_26",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_26",
+            4
+          ],
+          [
+            "node_28",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 411,
+        "log_index": 239,
+        "job": "job_0112",
+        "first": 0.0,
+        "second": 208.54166666666674,
+        "first_nodes": [
+          [
+            "node_31",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_31",
+            4
+          ],
+          [
+            "node_32",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 417,
+        "log_index": 280,
+        "job": "job_0124",
+        "first": -13.560542213390875,
+        "second": 258.36678200692046,
+        "first_nodes": [
+          [
+            "node_90",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_92",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 488,
+        "log_index": 589,
+        "job": "job_0225",
+        "first": -5.797013017201323,
+        "second": 14.79642616274117,
+        "first_nodes": [
+          [
+            "node_175",
+            2
+          ],
+          [
+            "node_225",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_97",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 504,
+        "log_index": 627,
+        "job": "job_0279",
+        "first": -13.499564753147013,
+        "second": 178.8321348458068,
+        "first_nodes": [
+          [
+            "node_84",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_270",
+            2
+          ],
+          [
+            "node_271",
+            2
+          ],
+          [
+            "node_272",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 505,
+        "log_index": 634,
+        "job": "job_0224",
+        "first": -156.81660899653983,
+        "second": 125.36725626732579,
+        "first_nodes": [
+          [
+            "node_84",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_84",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 691,
+        "log_index": 903,
+        "job": "job_0392",
+        "first": -87.865254697377,
+        "second": 208.3967369774152,
+        "first_nodes": [
+          [
+            "node_93",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_93",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 722,
+        "log_index": 1000,
+        "job": "job_0320",
+        "first": -7.715603273994702,
+        "second": 59.85341673651794,
+        "first_nodes": [
+          [
+            "node_119",
+            2
+          ],
+          [
+            "node_120",
+            2
+          ],
+          [
+            "node_216",
+            2
+          ],
+          [
+            "node_217",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_325",
+            2
+          ],
+          [
+            "node_326",
+            2
+          ],
+          [
+            "node_329",
+            2
+          ],
+          [
+            "node_330",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 722,
+        "log_index": 1003,
+        "job": "job_0322",
+        "first": -12.35127167340599,
+        "second": 28.72390035581165,
+        "first_nodes": [
+          [
+            "node_119",
+            2
+          ],
+          [
+            "node_120",
+            2
+          ],
+          [
+            "node_216",
+            2
+          ],
+          [
+            "node_217",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_119",
+            2
+          ],
+          [
+            "node_120",
+            2
+          ],
+          [
+            "node_216",
+            2
+          ],
+          [
+            "node_217",
+            2
+          ],
+          [
+            "node_222",
+            2
+          ],
+          [
+            "node_223",
+            2
+          ],
+          [
+            "node_237",
+            2
+          ],
+          [
+            "node_238",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 728,
+        "log_index": 1015,
+        "job": "job_0352",
+        "first": -12.629340247282926,
+        "second": 132.9263273387504,
+        "first_nodes": [
+          [
+            "node_123",
+            2
+          ],
+          [
+            "node_127",
+            2
+          ],
+          [
+            "node_128",
+            2
+          ],
+          [
+            "node_131",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_261",
+            2
+          ],
+          [
+            "node_262",
+            2
+          ],
+          [
+            "node_263",
+            2
+          ],
+          [
+            "node_264",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 743,
+        "log_index": 1033,
+        "job": "job_0314",
+        "first": -14.000000000000057,
+        "second": 285.99999999999994,
+        "first_nodes": [
+          [
+            "node_22",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_22",
+            4
+          ],
+          [
+            "node_26",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 745,
+        "log_index": 1035,
+        "job": "job_0277",
+        "first": -26.37164376953723,
+        "second": 326.4304207902825,
+        "first_nodes": [
+          [
+            "node_22",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_22",
+            4
+          ],
+          [
+            "node_26",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 747,
+        "log_index": 1039,
+        "job": "job_0377",
+        "first": -26.64359861591697,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_45",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 754,
+        "log_index": 1046,
+        "job": "job_0385",
+        "first": -32.083333333333314,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_42",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_42",
+            4
+          ],
+          [
+            "node_50",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 838,
+        "log_index": 1073,
+        "job": "job_0439",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_01",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_01",
+            4
+          ],
+          [
+            "node_02",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 844,
+        "log_index": 1087,
+        "job": "job_0445",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_32",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_32",
+            4
+          ],
+          [
+            "node_34",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 844,
+        "log_index": 1089,
+        "job": "job_0444",
+        "first": -26.643598615916943,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_39",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 846,
+        "log_index": 1099,
+        "job": "job_0449",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_66",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_66",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 1486,
+        "log_index": 1686,
+        "job": "job_0643",
+        "first": -193.37651981118557,
+        "second": 417.0833333333334,
+        "first_nodes": [
+          [
+            "node_90",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_90",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 1964,
+        "log_index": 1922,
+        "job": "job_0033",
+        "first": 0.0,
+        "second": 134.06935787560053,
+        "first_nodes": [
+          [
+            "node_363",
+            2
+          ],
+          [
+            "node_364",
+            2
+          ],
+          [
+            "node_369",
+            2
+          ],
+          [
+            "node_370",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_363",
+            2
+          ],
+          [
+            "node_364",
+            2
+          ],
+          [
+            "node_369",
+            2
+          ],
+          [
+            "node_370",
+            2
+          ],
+          [
+            "node_371",
+            2
+          ],
+          [
+            "node_372",
+            2
+          ],
+          [
+            "node_383",
+            2
+          ],
+          [
+            "node_384",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2650,
+        "log_index": 2026,
+        "job": "job_0703",
+        "first": -13.321799307958486,
+        "second": 86.5916955017301,
+        "first_nodes": [
+          [
+            "node_25",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_25",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2720,
+        "log_index": 2028,
+        "job": "job_0771",
+        "first": -14.0,
+        "second": 255.50349650349654,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_75",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2843,
+        "log_index": 2032,
+        "job": "job_0644",
+        "first": -16.04166666666667,
+        "second": 104.27083333333336,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_49",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r1440_c6_s2902_host_rank",
+    "host_aware": "r1440_c6_s2902_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              12.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              12.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 8.756218905472638,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 217200
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              24.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              24.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 17.512437810945276,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 443700
+      }
+    },
+    "adjacent_pairs": 35,
+    "distinct_jobs": 35,
+    "during_submissions": 30,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 39,
+        "job": "job_0013",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 41,
+        "job": "job_0022",
+        "first": -26.643598615916943,
+        "second": 173.18339100346017,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 43,
+        "job": "job_0015",
+        "first": -26.64359861591697,
+        "second": 173.18339100346017,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 45,
+        "job": "job_0016",
+        "first": -26.64359861591697,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ],
+          [
+            "node_48",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -51.458333333333286,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 129,
+        "log_index": 81,
+        "job": "job_0047",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_73",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_73",
+            4
+          ],
+          [
+            "node_74",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 151,
+        "log_index": 96,
+        "job": "job_0054",
+        "first": -86.8166089965398,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 399,
+        "log_index": 240,
+        "job": "job_0108",
+        "first": 0.0,
+        "second": 208.54166666666674,
+        "first_nodes": [
+          [
+            "node_17",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_17",
+            4
+          ],
+          [
+            "node_18",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 415,
+        "log_index": 264,
+        "job": "job_0123",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_77",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_77",
+            4
+          ],
+          [
+            "node_78",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 415,
+        "log_index": 266,
+        "job": "job_0118",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 417,
+        "log_index": 285,
+        "job": "job_0124",
+        "first": -13.560542213390875,
+        "second": 572.0,
+        "first_nodes": [
+          [
+            "node_92",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_96",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 418,
+        "log_index": 297,
+        "job": "job_0127",
+        "first": -5.051137549572161,
+        "second": 8.682422465773243,
+        "first_nodes": [
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ],
+          [
+            "node_267",
+            2
+          ],
+          [
+            "node_268",
+            2
+          ],
+          [
+            "node_269",
+            2
+          ],
+          [
+            "node_270",
+            2
+          ],
+          [
+            "node_271",
+            2
+          ],
+          [
+            "node_272",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_159",
+            2
+          ],
+          [
+            "node_160",
+            2
+          ],
+          [
+            "node_161",
+            2
+          ],
+          [
+            "node_162",
+            2
+          ],
+          [
+            "node_163",
+            2
+          ],
+          [
+            "node_164",
+            2
+          ],
+          [
+            "node_165",
+            2
+          ],
+          [
+            "node_166",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 490,
+        "log_index": 610,
+        "job": "job_0257",
+        "first": -2.8716865787408636,
+        "second": 22.27696881634148,
+        "first_nodes": [
+          [
+            "node_227",
+            2
+          ],
+          [
+            "node_230",
+            2
+          ],
+          [
+            "node_231",
+            2
+          ],
+          [
+            "node_234",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_265",
+            2
+          ],
+          [
+            "node_266",
+            2
+          ],
+          [
+            "node_267",
+            2
+          ],
+          [
+            "node_268",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 490,
+        "log_index": 613,
+        "job": "job_0165",
+        "first": -7.269361308238217,
+        "second": 114.97885851494215,
+        "first_nodes": [
+          [
+            "node_227",
+            2
+          ],
+          [
+            "node_230",
+            2
+          ],
+          [
+            "node_231",
+            2
+          ],
+          [
+            "node_234",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_227",
+            2
+          ],
+          [
+            "node_230",
+            2
+          ],
+          [
+            "node_231",
+            2
+          ],
+          [
+            "node_234",
+            2
+          ],
+          [
+            "node_237",
+            2
+          ],
+          [
+            "node_238",
+            2
+          ],
+          [
+            "node_247",
+            2
+          ],
+          [
+            "node_248",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 493,
+        "log_index": 616,
+        "job": "job_0252",
+        "first": -7.269361308238217,
+        "second": 56.39171641403402,
+        "first_nodes": [
+          [
+            "node_157",
+            2
+          ],
+          [
+            "node_158",
+            2
+          ],
+          [
+            "node_181",
+            2
+          ],
+          [
+            "node_182",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_282",
+            2
+          ],
+          [
+            "node_283",
+            2
+          ],
+          [
+            "node_284",
+            2
+          ],
+          [
+            "node_285",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 715,
+        "log_index": 1000,
+        "job": "job_0382",
+        "first": -19.14586947817969,
+        "second": 69.01120613653376,
+        "first_nodes": [
+          [
+            "node_84",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_361",
+            2
+          ],
+          [
+            "node_362",
+            2
+          ],
+          [
+            "node_363",
+            2
+          ],
+          [
+            "node_364",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 723,
+        "log_index": 1028,
+        "job": "job_0410",
+        "first": -7.058744877821198,
+        "second": 263.58199480551355,
+        "first_nodes": [
+          [
+            "node_179",
+            2
+          ],
+          [
+            "node_190",
+            2
+          ],
+          [
+            "node_243",
+            2
+          ],
+          [
+            "node_246",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_84",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 724,
+        "log_index": 1032,
+        "job": "job_0297",
+        "first": -145.83840331076482,
+        "second": 14.70404285742876,
+        "first_nodes": [
+          [
+            "node_84",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_84",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 744,
+        "log_index": 1056,
+        "job": "job_0385",
+        "first": -14.0,
+        "second": 255.52505446623093,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_65",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 753,
+        "log_index": 1067,
+        "job": "job_0377",
+        "first": -32.083333333333314,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_06",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_06",
+            4
+          ],
+          [
+            "node_13",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 844,
+        "log_index": 1107,
+        "job": "job_0444",
+        "first": -32.08333333333337,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_48",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_48",
+            4
+          ],
+          [
+            "node_49",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 846,
+        "log_index": 1114,
+        "job": "job_0449",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_65",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_65",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 846,
+        "log_index": 1116,
+        "job": "job_0451",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_74",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_74",
+            4
+          ],
+          [
+            "node_77",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 846,
+        "log_index": 1118,
+        "job": "job_0450",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2235,
+        "log_index": 2031,
+        "job": "job_0735",
+        "first": -32.08333333333334,
+        "second": 130.13297728208792,
+        "first_nodes": [
+          [
+            "node_166",
+            2
+          ],
+          [
+            "node_169",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_166",
+            2
+          ],
+          [
+            "node_169",
+            2
+          ],
+          [
+            "node_180",
+            2
+          ],
+          [
+            "node_194",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2456,
+        "log_index": 2056,
+        "job": "job_0478",
+        "first": -13.321799307958472,
+        "second": 86.59169550173009,
+        "first_nodes": [
+          [
+            "node_49",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_49",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2467,
+        "log_index": 2058,
+        "job": "job_0771",
+        "first": -14.0,
+        "second": 255.50349650349654,
+        "first_nodes": [
+          [
+            "node_19",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_19",
+            4
+          ],
+          [
+            "node_48",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2519,
+        "log_index": 2062,
+        "job": "job_0600",
+        "first": -22.0,
+        "second": 143.00000000000003,
+        "first_nodes": [
+          [
+            "node_22",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_22",
+            4
+          ],
+          [
+            "node_77",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2561,
+        "log_index": 2066,
+        "job": "job_0644",
+        "first": -22.0,
+        "second": 143.00000000000003,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_27",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r1440_c6_s2903_host_rank",
+    "host_aware": "r1440_c6_s2903_host_aware",
+    "first_divergence": {
+      "round": 6,
+      "log_index": 10,
+      "job": "job_0006",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_11",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0006",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              12.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              12.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 20.77584807661094,
+          "effective_samples_per_s": 13.838583926462306,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 78037.0
+        },
+        "jct_s": 822900
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0006",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_11",
+              4,
+              24.0,
+              250.0
+            ],
+            [
+              "node_12",
+              4,
+              24.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 97.19058466211087,
+          "effective_samples_per_s": 27.67716785292461,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 78037.0
+        },
+        "jct_s": 854100
+      }
+    },
+    "adjacent_pairs": 37,
+    "distinct_jobs": 36,
+    "during_submissions": 30,
+    "pairs": [
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0006",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 12,
+        "log_index": 34,
+        "job": "job_0022",
+        "first": 0.0,
+        "second": 173.18339100346017,
+        "first_nodes": [
+          [
+            "node_33",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_33",
+            4
+          ],
+          [
+            "node_34",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 39,
+        "job": "job_0013",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 41,
+        "job": "job_0015",
+        "first": -26.64359861591697,
+        "second": 173.18339100346017,
+        "first_nodes": [
+          [
+            "node_39",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_39",
+            4
+          ],
+          [
+            "node_40",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 43,
+        "job": "job_0016",
+        "first": -26.64359861591697,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -126.81660899653977,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_35",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_35",
+            4
+          ],
+          [
+            "node_36",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 129,
+        "log_index": 81,
+        "job": "job_0047",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_73",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_73",
+            4
+          ],
+          [
+            "node_74",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 208.54166666666674,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 153,
+        "log_index": 106,
+        "job": "job_0058",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 399,
+        "log_index": 235,
+        "job": "job_0108",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_14",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 411,
+        "log_index": 241,
+        "job": "job_0112",
+        "first": 0.0,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 415,
+        "log_index": 259,
+        "job": "job_0120",
+        "first": 0.0,
+        "second": 208.54166666666674,
+        "first_nodes": [
+          [
+            "node_75",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_75",
+            4
+          ],
+          [
+            "node_76",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 470,
+        "log_index": 561,
+        "job": "job_0224",
+        "first": -31.449352729214013,
+        "second": 177.98914511675727,
+        "first_nodes": [
+          [
+            "node_98",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_273",
+            2
+          ],
+          [
+            "node_274",
+            2
+          ],
+          [
+            "node_275",
+            2
+          ],
+          [
+            "node_276",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 491,
+        "log_index": 621,
+        "job": "job_0257",
+        "first": -2.8716865787408636,
+        "second": 45.42121801844041,
+        "first_nodes": [
+          [
+            "node_161",
+            2
+          ],
+          [
+            "node_162",
+            2
+          ],
+          [
+            "node_176",
+            2
+          ],
+          [
+            "node_177",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_161",
+            2
+          ],
+          [
+            "node_162",
+            2
+          ],
+          [
+            "node_176",
+            2
+          ],
+          [
+            "node_177",
+            2
+          ],
+          [
+            "node_180",
+            2
+          ],
+          [
+            "node_181",
+            2
+          ],
+          [
+            "node_184",
+            2
+          ],
+          [
+            "node_185",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 491,
+        "log_index": 623,
+        "job": "job_0195",
+        "first": -3.059343074105101,
+        "second": 32.20019660152269,
+        "first_nodes": [
+          [
+            "node_165",
+            2
+          ],
+          [
+            "node_222",
+            2
+          ],
+          [
+            "node_223",
+            2
+          ],
+          [
+            "node_224",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_307",
+            2
+          ],
+          [
+            "node_308",
+            2
+          ],
+          [
+            "node_313",
+            2
+          ],
+          [
+            "node_314",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 494,
+        "log_index": 625,
+        "job": "job_0252",
+        "first": -7.269361308238217,
+        "second": 114.97885851494215,
+        "first_nodes": [
+          [
+            "node_101",
+            2
+          ],
+          [
+            "node_102",
+            2
+          ],
+          [
+            "node_121",
+            2
+          ],
+          [
+            "node_122",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_101",
+            2
+          ],
+          [
+            "node_102",
+            2
+          ],
+          [
+            "node_121",
+            2
+          ],
+          [
+            "node_122",
+            2
+          ],
+          [
+            "node_127",
+            2
+          ],
+          [
+            "node_128",
+            2
+          ],
+          [
+            "node_165",
+            2
+          ],
+          [
+            "node_178",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 557,
+        "log_index": 665,
+        "job": "job_0180",
+        "first": -126.95724570833949,
+        "second": 58.20292504570381,
+        "first_nodes": [
+          [
+            "node_82",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_82",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 654,
+        "log_index": 682,
+        "job": "job_0295",
+        "first": -86.81660899653974,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_40",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_40",
+            4
+          ],
+          [
+            "node_53",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 731,
+        "log_index": 1027,
+        "job": "job_0352",
+        "first": -12.629340247282926,
+        "second": 132.9263273387504,
+        "first_nodes": [
+          [
+            "node_151",
+            2
+          ],
+          [
+            "node_155",
+            2
+          ],
+          [
+            "node_156",
+            2
+          ],
+          [
+            "node_171",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_313",
+            2
+          ],
+          [
+            "node_314",
+            2
+          ],
+          [
+            "node_315",
+            2
+          ],
+          [
+            "node_316",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 741,
+        "log_index": 1037,
+        "job": "job_0385",
+        "first": -82.99249444032611,
+        "second": 22.168141711112185,
+        "first_nodes": [
+          [
+            "node_82",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_82",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 743,
+        "log_index": 1043,
+        "job": "job_0377",
+        "first": -14.0,
+        "second": 255.50349650349654,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_58",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 743,
+        "log_index": 1046,
+        "job": "job_0314",
+        "first": -14.000000000000057,
+        "second": 285.99999999999994,
+        "first_nodes": [
+          [
+            "node_71",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_71",
+            4
+          ],
+          [
+            "node_78",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 744,
+        "log_index": 1048,
+        "job": "job_0324",
+        "first": -22.0,
+        "second": 143.0,
+        "first_nodes": [
+          [
+            "node_01",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_01",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 745,
+        "log_index": 1050,
+        "job": "job_0292",
+        "first": -26.37164376953723,
+        "second": 326.4304207902825,
+        "first_nodes": [
+          [
+            "node_71",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_71",
+            4
+          ],
+          [
+            "node_76",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 745,
+        "log_index": 1052,
+        "job": "job_0376",
+        "first": -64.16666666666669,
+        "second": 417.0833333333335,
+        "first_nodes": [
+          [
+            "node_78",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_78",
+            4
+          ],
+          [
+            "node_79",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 844,
+        "log_index": 1103,
+        "job": "job_0445",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_33",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_33",
+            4
+          ],
+          [
+            "node_35",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 844,
+        "log_index": 1105,
+        "job": "job_0444",
+        "first": -13.999999999999943,
+        "second": 286.00000000000006,
+        "first_nodes": [
+          [
+            "node_36",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_36",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 846,
+        "log_index": 1116,
+        "job": "job_0449",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_69",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_69",
+            4
+          ],
+          [
+            "node_71",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 1741,
+        "log_index": 1818,
+        "job": "job_0033",
+        "first": -24.587442329873184,
+        "second": 168.54166666666669,
+        "first_nodes": [
+          [
+            "node_83",
+            8
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_84",
+            16
+          ]
+        ]
+      },
+      {
+        "round": 2022,
+        "log_index": 1934,
+        "job": "job_0636",
+        "first": -21.99999999999997,
+        "second": 116.99999999999997,
+        "first_nodes": [
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_293",
+            2
+          ],
+          [
+            "node_294",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_279",
+            2
+          ],
+          [
+            "node_280",
+            2
+          ],
+          [
+            "node_293",
+            2
+          ],
+          [
+            "node_294",
+            2
+          ],
+          [
+            "node_335",
+            2
+          ],
+          [
+            "node_336",
+            2
+          ],
+          [
+            "node_405",
+            2
+          ],
+          [
+            "node_406",
+            2
+          ]
+        ]
+      },
+      {
+        "round": 2131,
+        "log_index": 1966,
+        "job": "job_0618",
+        "first": -129.32557310709154,
+        "second": 99.50201864405807,
+        "first_nodes": [
+          [
+            "node_82",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_82",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 2380,
+        "log_index": 2009,
+        "job": "job_0664",
+        "first": -162.25634371395626,
+        "second": 125.71430557409127,
+        "first_nodes": [
+          [
+            "node_93",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_93",
+            8
+          ]
+        ]
+      },
+      {
+        "round": 2654,
+        "log_index": 2040,
+        "job": "job_0644",
+        "first": -13.321799307958472,
+        "second": 86.59169550173011,
+        "first_nodes": [
+          [
+            "node_33",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_33",
+            4
+          ],
+          [
+            "node_34",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2679,
+        "log_index": 2044,
+        "job": "job_0600",
+        "first": -22.0,
+        "second": 143.00000000000003,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 2703,
+        "log_index": 2046,
+        "job": "job_0445",
+        "first": -26.643598615916943,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_20",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_20",
+            4
+          ],
+          [
+            "node_72",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r240_c3_s2901_host_rank",
+    "host_aware": "r240_c3_s2901_host_aware",
+    "first_divergence": {
+      "round": 0,
+      "log_index": 4,
+      "job": "job_0001",
+      "score": 0.0,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_03",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a40",
+          "nodes": [
+            [
+              "node_101",
+              2,
+              6.0,
+              125.0
+            ],
+            [
+              "node_102",
+              2,
+              6.0,
+              125.0
+            ]
+          ],
+          "gpu_samples_per_s": 10.91684434968017,
+          "effective_samples_per_s": 10.442198943172338,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 588300
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0001",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_03",
+              4,
+              12.0,
+              250.0
+            ],
+            [
+              "node_04",
+              4,
+              12.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 49.155145929339476,
+          "effective_samples_per_s": 20.884397886344676,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 23993.0
+        },
+        "jct_s": 294300
+      }
+    },
+    "adjacent_pairs": 20,
+    "distinct_jobs": 20,
+    "during_submissions": 20,
+    "pairs": [
+      {
+        "round": 0,
+        "log_index": 4,
+        "job": "job_0001",
+        "first": 0.0,
+        "second": 248.69565217391306,
+        "first_nodes": [
+          [
+            "node_03",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_03",
+            4
+          ],
+          [
+            "node_04",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 8,
+        "job": "job_0005",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_09",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_09",
+            4
+          ],
+          [
+            "node_10",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 6,
+        "log_index": 10,
+        "job": "job_0006",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_11",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_11",
+            4
+          ],
+          [
+            "node_12",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 12,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_13",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_13",
+            4
+          ],
+          [
+            "node_14",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0009",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 23,
+        "job": "job_0015",
+        "first": 0.0,
+        "second": 248.69565217391303,
+        "first_nodes": [
+          [
+            "node_21",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_21",
+            4
+          ],
+          [
+            "node_22",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 11,
+        "log_index": 25,
+        "job": "job_0016",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_23",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_23",
+            4
+          ],
+          [
+            "node_24",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 12,
+        "log_index": 33,
+        "job": "job_0022",
+        "first": 0.0,
+        "second": 98.96193771626297,
+        "first_nodes": [
+          [
+            "node_33",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_33",
+            4
+          ],
+          [
+            "node_34",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 37,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 98.96193771626298,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 41,
+        "job": "job_0010",
+        "first": -38.260869565217405,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 43,
+        "job": "job_0013",
+        "first": -38.260869565217405,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_45",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_45",
+            4
+          ],
+          [
+            "node_46",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 45,
+        "job": "job_0018",
+        "first": -75.41666666666666,
+        "second": 13.75,
+        "first_nodes": [
+          [
+            "node_47",
+            2
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_47",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -180.83333333333331,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 21,
+        "log_index": 56,
+        "job": "job_0030",
+        "first": -11.30434782608691,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_55",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_55",
+            4
+          ],
+          [
+            "node_56",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 119.16666666666669,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 69,
+        "job": "job_0040",
+        "first": 0.0,
+        "second": 119.1666666666667,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0039",
+        "first": 0.0,
+        "second": 248.6956521739131,
+        "first_nodes": [
+          [
+            "node_71",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_71",
+            4
+          ],
+          [
+            "node_72",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 126,
+        "log_index": 79,
+        "job": "job_0046",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_79",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_79",
+            4
+          ],
+          [
+            "node_80",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 145,
+        "log_index": 83,
+        "job": "job_0048",
+        "first": 0.0,
+        "second": 248.69565217391312,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "host_rank": "r240_c6_s2901_host_rank",
+    "host_aware": "r240_c6_s2901_host_aware",
+    "first_divergence": {
+      "round": 2,
+      "log_index": 6,
+      "job": "job_0003",
+      "score": -86.8166089965398,
+      "candidate_count": 1,
+      "intermediate_nodes": [
+        [
+          "node_05",
+          4
+        ],
+        [
+          "node_06",
+          4
+        ]
+      ],
+      "host_aware": {
+        "final_placement": {
+          "job": "job_0003",
+          "gpu": "v100",
+          "nodes": [
+            [
+              "node_81",
+              8,
+              96.0,
+              1000.0
+            ]
+          ],
+          "gpu_samples_per_s": 35.9955005624297,
+          "effective_samples_per_s": 35.9955005624297,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 24846.0
+        },
+        "jct_s": 177000
+      },
+      "host_rank": {
+        "final_placement": {
+          "job": "job_0003",
+          "gpu": "a100",
+          "nodes": [
+            [
+              "node_05",
+              4,
+              24.0,
+              250.0
+            ],
+            [
+              "node_06",
+              4,
+              24.0,
+              250.0
+            ]
+          ],
+          "gpu_samples_per_s": 97.19058466211087,
+          "effective_samples_per_s": 23.976241724109745,
+          "evidence": "exact",
+          "changed": true,
+          "remaining_iterations": 24846.0
+        },
+        "jct_s": 265500
+      }
+    },
+    "adjacent_pairs": 11,
+    "distinct_jobs": 11,
+    "during_submissions": 11,
+    "pairs": [
+      {
+        "round": 9,
+        "log_index": 14,
+        "job": "job_0008",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_15",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_15",
+            4
+          ],
+          [
+            "node_16",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 38,
+        "job": "job_0028",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_37",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_37",
+            4
+          ],
+          [
+            "node_38",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 40,
+        "job": "job_0016",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_39",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_39",
+            4
+          ],
+          [
+            "node_40",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 42,
+        "job": "job_0010",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_41",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_41",
+            4
+          ],
+          [
+            "node_42",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 14,
+        "log_index": 44,
+        "job": "job_0013",
+        "first": -14.0,
+        "second": 286.0,
+        "first_nodes": [
+          [
+            "node_43",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_43",
+            4
+          ],
+          [
+            "node_44",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 52,
+        "job": "job_0014",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_51",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_51",
+            4
+          ],
+          [
+            "node_52",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 18,
+        "log_index": 54,
+        "job": "job_0017",
+        "first": -91.45833333333329,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_53",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_53",
+            4
+          ],
+          [
+            "node_54",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 28,
+        "log_index": 64,
+        "job": "job_0034",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_63",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_63",
+            4
+          ],
+          [
+            "node_64",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 116,
+        "log_index": 71,
+        "job": "job_0040",
+        "first": 0.0,
+        "second": 208.5416666666667,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 150,
+        "log_index": 91,
+        "job": "job_0053",
+        "first": 0.0,
+        "second": 173.18339100346023,
+        "first_nodes": [
+          [
+            "node_67",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_67",
+            4
+          ],
+          [
+            "node_68",
+            4
+          ]
+        ]
+      },
+      {
+        "round": 151,
+        "log_index": 96,
+        "job": "job_0054",
+        "first": -86.8166089965398,
+        "second": 173.1833910034602,
+        "first_nodes": [
+          [
+            "node_77",
+            4
+          ]
+        ],
+        "second_nodes": [
+          [
+            "node_77",
+            4
+          ],
+          [
+            "node_78",
+            4
+          ]
+        ]
+      }
+    ]
+  }
+]

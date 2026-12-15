@@ -1,0 +1,62 @@
+{
+  "jobs": 160,
+  "rounds": 24,
+  "cost_gpu_ms": 2689385733,
+  "realized_load": 2.918170283203125,
+  "raw_sha256": "0cce665be3831f7594cdd26fda37d3f82f547b3efad9277c53f92f994b64234b",
+  "reference_fallback": 18,
+  "duration_seed": 434701,
+  "assignment_seeds": [
+    47010
+  ],
+  "mix": 30,
+  "load": 3,
+  "seed": 4701,
+  "scenario": "m30_l3",
+  "tick_first": 0,
+  "tick_last": 7200,
+  "arrival_counts": [
+    40,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    40
+  ],
+  "cards": {
+    "2": 64,
+    "1": 48,
+    "4": 48
+  },
+  "templates": {
+    "low_sensitivity": 80,
+    "cpu_sensitive": 40,
+    "cpu_cache_sensitive": 40
+  },
+  "models": {
+    "bert__760M": 40,
+    "wide_resnet__500M": 40,
+    "moe__690M": 80
+  },
+  "trace_sha256": "097cd04aa86bb18edf5039891d3a985eb2bc345d375415e20b5f8aa9b4b4337b",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "887b342f67d800e3b47680f473b62d0f904eb4b71c0c935145afcdb1b9e15956"
+}

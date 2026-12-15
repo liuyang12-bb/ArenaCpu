@@ -1,0 +1,177 @@
+{
+  "complete_matrix": true,
+  "freeze_sha256": "8854d3a7e7bf6f257b0a3b6cde9eb08c77b45e6aef0235dc4ed73f9d460c3e4f",
+  "pair_totals": {
+    "pair_trials": 1218,
+    "pair_commits": 530,
+    "pair_cards": 804,
+    "pair_grow": 107,
+    "pair_htc": 35,
+    "pair_swap": 388,
+    "pair_rounds": 328,
+    "pair_gain_sum": 16.078247819081252,
+    "pair_budget_spent": 43,
+    "pair_saved_s": 229372.73336104472,
+    "pair_commit_searches": 918,
+    "peak_upgrade_steps": 10
+  },
+  "pair_by_policy": {
+    "share": {
+      "pair_trials": 0,
+      "pair_commits": 0,
+      "pair_cards": 0,
+      "pair_grow": 0,
+      "pair_htc": 0,
+      "pair_swap": 0,
+      "pair_rounds": 0,
+      "pair_gain_sum": 0,
+      "pair_budget_spent": 0,
+      "pair_saved_s": 0,
+      "pair_commit_searches": 0,
+      "peak_upgrade_steps": 10
+    },
+    "compact": {
+      "pair_trials": 0,
+      "pair_commits": 0,
+      "pair_cards": 0,
+      "pair_grow": 0,
+      "pair_htc": 0,
+      "pair_swap": 0,
+      "pair_rounds": 0,
+      "pair_gain_sum": 0,
+      "pair_budget_spent": 0,
+      "pair_saved_s": 0,
+      "pair_commit_searches": 0,
+      "peak_upgrade_steps": 10
+    },
+    "transfer": {
+      "pair_trials": 132,
+      "pair_commits": 42,
+      "pair_cards": 102,
+      "pair_grow": 35,
+      "pair_htc": 7,
+      "pair_swap": 0,
+      "pair_rounds": 29,
+      "pair_gain_sum": 2.0041964304288213,
+      "pair_budget_spent": 14,
+      "pair_saved_s": 0.0,
+      "pair_commit_searches": 42,
+      "peak_upgrade_steps": 10
+    },
+    "cross": {
+      "pair_trials": 120,
+      "pair_commits": 25,
+      "pair_cards": 66,
+      "pair_grow": 0,
+      "pair_htc": 25,
+      "pair_swap": 0,
+      "pair_rounds": 19,
+      "pair_gain_sum": 1.124778072784364,
+      "pair_budget_spent": 0,
+      "pair_saved_s": 16479.33316122161,
+      "pair_commit_searches": 25,
+      "peak_upgrade_steps": 10
+    },
+    "swap": {
+      "pair_trials": 276,
+      "pair_commits": 138,
+      "pair_cards": 194,
+      "pair_grow": 0,
+      "pair_htc": 0,
+      "pair_swap": 138,
+      "pair_rounds": 85,
+      "pair_gain_sum": 2.8276753525887695,
+      "pair_budget_spent": 0,
+      "pair_saved_s": 53434.5592177297,
+      "pair_commit_searches": 276,
+      "peak_upgrade_steps": 10
+    },
+    "balance": {
+      "pair_trials": 338,
+      "pair_commits": 164,
+      "pair_cards": 238,
+      "pair_grow": 40,
+      "pair_htc": 2,
+      "pair_swap": 122,
+      "pair_rounds": 100,
+      "pair_gain_sum": 5.061616688269139,
+      "pair_budget_spent": 16,
+      "pair_saved_s": 80092.54756196137,
+      "pair_commit_searches": 286,
+      "peak_upgrade_steps": 10
+    },
+    "burst": {
+      "pair_trials": 352,
+      "pair_commits": 161,
+      "pair_cards": 204,
+      "pair_grow": 32,
+      "pair_htc": 1,
+      "pair_swap": 128,
+      "pair_rounds": 95,
+      "pair_gain_sum": 5.059981275010158,
+      "pair_budget_spent": 13,
+      "pair_saved_s": 79366.29342013206,
+      "pair_commit_searches": 289,
+      "peak_upgrade_steps": 10
+    }
+  },
+  "files": {
+    "m30_l3_c6_free_s4501_share": {
+      "jobs.json": "c8fee44fabb6c084b35c7823ada04a997da7eff0fc7a0ec0ce7f510672feff8c",
+      "run.json": "beccf044b3e1aff9cb74fa0a045d091dfe56628d1c1fd4562fef76cf62f83c2c",
+      "metrics.json": "91d30c4c4629a8276ecfa64f1e471a52b45f74f8bc8e36f72595cc831b2a7d8c",
+      "rounds.jsonl.gz": "de3124bc8be75a459fe11c7b47b1599a72f4ac7d8a0e281ab41b6b07109f194c"
+    },
+    "m30_l3_c6_s4501_compact": {
+      "jobs.json": "88c36bf1e06236983e5b5ccf7b75e00d9bdbb3275171485cb489b52e1f0b1590",
+      "run.json": "b49642b8e7febd819e6d69fcc78916427542f90bb9312e196407355eab82d2ed",
+      "metrics.json": "027b02da01193361f143a568b795a1c26457c30f2b0c809f01e894274cc5e0b8",
+      "rounds.jsonl.gz": "f6f58a4e45426b6e0066ceb66e5180e759431f45b248b93e5effeea75b410a86"
+    },
+    "m30_l3_c6_s4501_transfer": {
+      "jobs.json": "cb4280d3a2a921609d43fc02b11e7b8dd1ae7f6e94b872381ba8f8f2d00ed939",
+      "run.json": "85743f61ba1cafe6ede408330421d183520f03f070e88f75e45e0c35b7527681",
+      "metrics.json": "96023c41e0f88dde57bc25c61b68bae4ab79c75eb66f25bf2e9f2f3514e53e1f",
+      "rounds.jsonl.gz": "1448aab63b33feb33012daae68fa066f41067f09a5333d51ea6205d1dde52b5d"
+    },
+    "m30_l3_c6_s4501_cross": {
+      "jobs.json": "a281deaeb9eb36e3e29d7041fdf10975def18c357ee5d7abe987a0cbe0f89699",
+      "run.json": "ad266620753d5df191b90de7ea6eefb890b5910562ab939235e3a142bf626f28",
+      "metrics.json": "e238860982eec4ed775b2b64b927e86b3ba4087addc7fdd62e9bc4234ba00f79",
+      "rounds.jsonl.gz": "596b72246c85c0851f1370c7369afa8539c8cc701b631d8d7882b66f0f5155ac"
+    },
+    "m30_l3_c6_s4501_swap": {
+      "jobs.json": "42e3fc66ac92e24456a04112a4319fd39ce684e0758108baa293a4dca87f19fe",
+      "run.json": "aef2292523a9fb95aa3219eaf36faf0f02e25442ad379d116ec00412f3483960",
+      "metrics.json": "626dec92ce7ed2c10a0403b48f526673143c669a88bba78a8e36eff8cc117f1a",
+      "rounds.jsonl.gz": "7d956c1b03e1870e67df81b1a92cb1ea5c6e55a1b81daba22406d452de7adaa8"
+    },
+    "m30_l3_c6_s4501_balance": {
+      "jobs.json": "bfbf82192d59f94a309c8505f5b7b9be29393594d4725c3d43c269308f13c442",
+      "run.json": "0107129a309e8b98e144798a284ef9ba64f5c0fd33be78e6841b8cd56d300ff3",
+      "metrics.json": "5c681b19b5027b486fb6a58632576454ee55561438b69619211edd2dda9a1e00",
+      "rounds.jsonl.gz": "1b552c22d510ede5ccbab4c1565e35517790c0cdbeee1e73c1557a095aac7785"
+    },
+    "m30_l3_c6_s4501_burst": {
+      "jobs.json": "3645c368b1f5dc1474fac54bdc093b3820e89d7bc456288b58bcacc7e0484732",
+      "run.json": "f9340a54d74ead7c828e01115d9bd8bf9aeeccc2627fc573c7f9ecf9519ae2a3",
+      "metrics.json": "0d2daf9669a21550274942268397077e08881ec44342a9c94dfc70147ff5eec2",
+      "rounds.jsonl.gz": "6c030449f7fde98226407f8fb7d71e35f7f04ea055ff10c73e27c5febc1424b1"
+    }
+  },
+  "runs": 7,
+  "jobs": 3360,
+  "rounds": 1515,
+  "budget_violations": 0,
+  "rate_mismatches": 0,
+  "csv_sha256": "ff9008094ce42fd3b13ddc19f1f699a636d0aa58996870e037c5f6f856413ec2",
+  "control_audit_sha256": "410b77b505f6147a1492ea15054d1837aa1a2903ee607cb2a72db56abf21bcb1",
+  "auditors": {
+    "task4_2_audit": "d0a109e9e4b4783f472bc4bcbcb8b1493174ce8bd72da37158ff1478fdbe7e4a",
+    "task3_9_audit": "e8cb900c3235f9eefc3362238ced51c58fc4838696b266e0853d63427cb2eb86",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0",
+    "task3_8_audit": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+    "task3_2_audit": "dbff774fdc47b1de2af72ec8cab4a6d35515166a36e7d51a704baf57ec451586",
+    "task3_1_audit": "f68194129b27ec782115d1a3e3eb026f5d60ee27237751c569c22c825f47599d"
+  }
+}

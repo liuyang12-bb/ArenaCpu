@@ -1,0 +1,22 @@
+{
+  "stage": "test",
+  "winner": "balance",
+  "post_hoc": true,
+  "output_sha256": {
+    "actions.csv": "ed6ddec4f173232ea94f24515dd69aa9d2da3d296b243007fc8085b627c81d20",
+    "moves.csv": "a7436c76a0647b458b8db0ef13fa798cf80a350d56ef6c9d65890bec313364bc",
+    "phase_pairs.csv": "6209690912d1354da5b9f07b20c9ab5add947bb265d54a902b2dedf7f811082d",
+    "sizes.csv": "2d2e6b840ee799db644337dee52a97c0e181d5a571ca7dbdec5e946a4b4e0670"
+  },
+  "analysis_sha256": "0daf05e80da09a4dbac72e67d8227b6330491da661a07fccfc7f3031ea932595",
+  "source_sha256": "6ddbb17bea5e139b0c9ec19558a67814a70a6103931ee45078d820c0ffa28129",
+  "inherited_sha256": {
+    "task4_0_diagnostics": "f610fff8d502ca18c256aaa7336b1b185881f0509d532884eeba93dc28fa5251",
+    "task4_1_diagnostics": "cdc8e5ee243a7848baf7a0182002cd314ed289239ea4a3582c6bcb397a242d7e",
+    "task4_2_matrix": "ef560f3e955ff4dd2bc635fc6dbc912a77c52ff0707ea7a83d399ee09452d289"
+  },
+  "actions": "Policy totals. Scheduler plus host allocation time is normalized per replay round.",
+  "sizes": "Within-window quartiles of predicted initial single-card time. Positive means saved.",
+  "phase_pairs": "Winner versus three controls. Phase savings divide by all submitted jobs and contribution points divide by control total JCT, including drain.",
+  "moves": "Each committed decision compared with final physical type and width in the same round. Ordinary upgrades can alter either final allocation. Donor cards released count only shrinks. Swaps report cards per side and can debit both migration legs. Blank retention rates mean no moves. Forecasts sum over overlapping decisions including other jobs. They are unavailable on Transfer and cannot be interpreted as realized JCT savings."
+}

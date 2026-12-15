@@ -1,0 +1,63 @@
+{
+  "task34_sha256": "b83ad307c90e418acca9eb3982e04e1e93efd9c8346c70392f9ecdf6534a9495",
+  "intervention_sha256": "e04ceeb35a14c2ac5904b1350a0d00dd2aac4aba664eeb754a9a098eb7f3d146",
+  "development": {
+    "admit": "8c14760985cbcc8bb45c17d61550fb881b9b52f6bb74765973d21322f2941498",
+    "combined": "8ded7a523fc934d9aa9a8e1fb7fab0c54acaabc9a63f3b5971f0eb48aa740afd",
+    "host_rank": "f286cebb7ba7289677663d386353b42986cb11f00fa856b09c0c74965884d306",
+    "joint_retry": "9388611c7c76661a12ab9a8ce2c7583ef5140b9ec8d679b622be75c6a710896d",
+    "recover": "27819936509400f0ceaf2b5bf7059cf64c2822b1537ebeb27d2ef69487814de5",
+    "retry_only": "38fb87d521b66af47c56a65123efda51e195ce7f4be643650129fff96e242cbf",
+    "share": "615467981f1540d051f752f320250adb3edeba4ddd62ba72e1555be62a88f8d0"
+  },
+  "parity": [
+    {
+      "name": "philly_c6_s2901_joint_retry",
+      "jobs": 794,
+      "changed_jobs": 0,
+      "rounds": 44360,
+      "uncompressed_sha256": {
+        "rounds.jsonl.gz": "5cde3a65f2c64cbe82247dd41fbd14d104eb17bfcbc607bb120121d9e5324141",
+        "decisions.jsonl.gz": "934c076f8bc0e7e9a2c65c0036127bfa78b65b356cde0484fc34f77a9f47eb8d",
+        "admissions.jsonl": "04d7c767f34ad883b1abc94979e31ea0e33d943c506eeb837c06396e4309e9f7",
+        "rejections.json": "6cc89c78f8f421a06f37f8b55445adc748cce2a22a163cdd58cf428f0e454830"
+      }
+    },
+    {
+      "name": "philly_c6_s2901_retry_only",
+      "jobs": 794,
+      "changed_jobs": 0,
+      "rounds": 44360,
+      "uncompressed_sha256": {
+        "rounds.jsonl.gz": "8732da831bb1ae5bb3c19adadbd27966382f897e2a2f024ab0d4dbbee249bb34",
+        "decisions.jsonl.gz": "6e0c65d6a03f61b4f9bf66025dcc18111d947986e3086f440a94c48689ea9314",
+        "admissions.jsonl": "4e69215218b54c44d022bdd3cfb2715e06896245f8ab85ea813f523a84cc9060",
+        "rejections.json": "a5338d955b09046ec0b16f3a9625b7955c763aae07dc722e474e6078745f932f"
+      }
+    }
+  ],
+  "primary": "joint_retry",
+  "window": [
+    2000,
+    5716
+  ],
+  "primary_cpu": 6,
+  "sensitivity_cpu": 3,
+  "ram_gb_per_gpu": 62.5,
+  "seeds": [
+    3301,
+    3302,
+    3303,
+    3304,
+    3305
+  ],
+  "policies": [
+    "admit",
+    "combined",
+    "host_rank",
+    "joint_retry",
+    "recover",
+    "retry_only",
+    "share"
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "runs": {
+    "c3_s2901": {
+      "completed": 477,
+      "submitted": 794,
+      "wall_s": 333.409,
+      "guard_rounds": [],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 6551,
+        "arrival_selected": 722,
+        "upgrade": 1786,
+        "upgrade_options": 220934,
+        "upgrade_selected": 1137,
+        "restart": 222,
+        "restart_options": 513,
+        "restart_selected": 146
+      },
+      "verified_running_job_rounds": 211377,
+      "verified_reschedules": 1865
+    },
+    "c3_s2902": {
+      "completed": 486,
+      "submitted": 794,
+      "wall_s": 325.16,
+      "guard_rounds": [
+        1131,
+        1355
+      ],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 6888,
+        "arrival_selected": 736,
+        "upgrade": 1824,
+        "upgrade_options": 220277,
+        "upgrade_selected": 1178,
+        "restart": 167,
+        "restart_options": 553,
+        "restart_selected": 134
+      },
+      "verified_running_job_rounds": 206355,
+      "verified_reschedules": 1931
+    },
+    "c3_s2903": {
+      "completed": 479,
+      "submitted": 794,
+      "wall_s": 337.326,
+      "guard_rounds": [
+        664,
+        1152
+      ],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 6760,
+        "arrival_selected": 724,
+        "upgrade": 1816,
+        "upgrade_options": 232587,
+        "upgrade_selected": 1183,
+        "restart": 228,
+        "restart_options": 598,
+        "restart_selected": 154
+      },
+      "verified_running_job_rounds": 208049,
+      "verified_reschedules": 1927
+    },
+    "c6_s2901": {
+      "completed": 527,
+      "submitted": 794,
+      "wall_s": 322.079,
+      "guard_rounds": [],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 7346,
+        "arrival_selected": 758,
+        "upgrade": 1924,
+        "upgrade_options": 267867,
+        "upgrade_selected": 1272,
+        "restart": 107,
+        "restart_options": 405,
+        "restart_selected": 89
+      },
+      "verified_running_job_rounds": 175032,
+      "verified_reschedules": 1795
+    },
+    "c6_s2902": {
+      "completed": 531,
+      "submitted": 794,
+      "wall_s": 317.994,
+      "guard_rounds": [],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 7850,
+        "arrival_selected": 762,
+        "upgrade": 1972,
+        "upgrade_options": 276858,
+        "upgrade_selected": 1327,
+        "restart": 77,
+        "restart_options": 305,
+        "restart_selected": 68
+      },
+      "verified_running_job_rounds": 171276,
+      "verified_reschedules": 1800
+    },
+    "c6_s2903": {
+      "completed": 528,
+      "submitted": 794,
+      "wall_s": 321.388,
+      "guard_rounds": [],
+      "observations": {
+        "arrival": 794,
+        "arrival_options": 7970,
+        "arrival_selected": 762,
+        "upgrade": 1952,
+        "upgrade_options": 265275,
+        "upgrade_selected": 1295,
+        "restart": 74,
+        "restart_options": 309,
+        "restart_selected": 66
+      },
+      "verified_running_job_rounds": 172349,
+      "verified_reschedules": 1747
+    }
+  },
+  "native_validation_extra": 1440,
+  "plain_prefix": 240,
+  "parity": 1440,
+  "guard_prefix_c3": 1131,
+  "guard_prefix_c12": 1374,
+  "matched_seeds": [
+    2901,
+    2902,
+    2903
+  ],
+  "decisions": 16913,
+  "observations": 1144438,
+  "changes": 11065,
+  "csv_sha256": "9303926e6a16d00700c4dc993b708d08d84a61fa49f6a8638af2eb695e71aeed"
+}

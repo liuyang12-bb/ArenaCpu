@@ -1,0 +1,422 @@
+{
+  "runs": [
+    {
+      "name": "r_native",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3479,
+      "wall_seconds": 354.105,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "r_segmented",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3492,
+      "wall_seconds": 356.963,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix0_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3492,
+      "wall_seconds": 356.217,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix0_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3492,
+      "wall_seconds": 354.2,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 546.522,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 569.274,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 561.621,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 570.021,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 518.665,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix20_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 522.332,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 536.186,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 573.184,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 550.429,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 550.712,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 530.182,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 9665,
+      "wall_seconds": 528.479,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 537.25,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 563.23,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 563.547,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 13249,
+      "wall_seconds": 548.885,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 568.503,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix80_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 564.505,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix0_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3492,
+      "wall_seconds": 382.463,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix0_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 3492,
+      "wall_seconds": 382.682,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 11112,
+      "wall_seconds": 547.199,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 11112,
+      "wall_seconds": 548.136,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 573.198,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 579.167,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 11112,
+      "wall_seconds": 556.502,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix20_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 11112,
+      "wall_seconds": 549.499,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 716.855,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 718.564,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 596.437,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 593.02,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 14473,
+      "wall_seconds": 580.009,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix50_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 14473,
+      "wall_seconds": 581.671,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2901_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 691.903,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2901_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 695.137,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2902_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 602.371,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2902_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 23176,
+      "wall_seconds": 602.192,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2903_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 735.051,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c3_mix80_s2903_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 27904,
+      "wall_seconds": 734.162,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_ram125_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 545.077,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_ram125_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 574.381,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_supply080_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 21928,
+      "wall_seconds": 633.527,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_supply080_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 21928,
+      "wall_seconds": 644.688,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_supply125_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 14039,
+      "wall_seconds": 551.237,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_supply125_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 14039,
+      "wall_seconds": 551.888,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_central_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 31890,
+      "wall_seconds": 609.497,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_central_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 31890,
+      "wall_seconds": 605.643,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_uniform_prop",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 511.497,
+      "gpu_runtime_modules": []
+    },
+    {
+      "name": "c6_mix50_s2901_uniform_share",
+      "submitted": 86,
+      "completed": 86,
+      "rounds": 15951,
+      "wall_seconds": 527.383,
+      "gpu_runtime_modules": []
+    }
+  ],
+  "complete_pairs": 25,
+  "total_completions": 4472
+}

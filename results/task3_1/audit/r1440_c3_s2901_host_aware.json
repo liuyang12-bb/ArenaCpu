@@ -1,0 +1,63 @@
+{
+  "run": "r1440_c3_s2901_host_aware",
+  "rounds": 47277,
+  "jobs": 794,
+  "active_job_rounds": 1010511,
+  "queued_job_rounds": 4991,
+  "changes": 1792,
+  "cards_by_lookup": {
+    "exact": 5971611,
+    "native_fallback": 478096
+  },
+  "gpu_rounds": {
+    "early": 71406,
+    "middle": 644343,
+    "busy": 613894,
+    "drain": 5120064
+  },
+  "full_rounds": {
+    "early": 0,
+    "middle": 69,
+    "busy": 407,
+    "drain": 371
+  },
+  "peak_queue": {
+    "early": 0,
+    "middle": 4,
+    "busy": 34,
+    "drain": 26
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "middle": 38,
+    "busy": 3411,
+    "drain": 1542
+  },
+  "swap_exceptions": 0,
+  "stderr_bytes": 0,
+  "decisions": {
+    "earlier": {
+      "upgrade_with_options": 912,
+      "upgrade_candidates": 70557,
+      "upgrade_stopped": 335,
+      "upgrade_changed_target": 519,
+      "arrival_multiple": 146,
+      "arrival_changed": 20
+    },
+    "busy": {
+      "upgrade_with_options": 124,
+      "upgrade_candidates": 6412,
+      "upgrade_stopped": 30,
+      "upgrade_changed_target": 76,
+      "arrival_multiple": 114,
+      "arrival_changed": 4
+    },
+    "drain": {
+      "upgrade_with_options": 515,
+      "upgrade_candidates": 52296,
+      "upgrade_stopped": 250,
+      "upgrade_changed_target": 234
+    }
+  },
+  "sources_match": true
+}

@@ -1,0 +1,16 @@
+{
+  "freeze_sha256": "16b392b0e289d538286154e7a805febc800dfc73e0db9b05137c55c5ad398ec7",
+  "policies": [
+    "no_cpu",
+    "no_cache",
+    "no_host",
+    "no_preview",
+    "no_cross",
+    "no_transfer"
+  ],
+  "cells": 48,
+  "modules": {
+    "task4_4_host": "da5b306d045728116cf19e588a602902fcd25ec1fc902b430494476b13eb285d",
+    "task4_4_gpu": "6251f70a3b416b1cb3b92e0c7747374f5c110283ae1405f046d2131d7acf50bc"
+  }
+}

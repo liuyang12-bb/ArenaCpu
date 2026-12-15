@@ -1,0 +1,49 @@
+{
+  "run": "r1440_c6_s2901_host_arrival",
+  "rounds": 44361,
+  "jobs": 794,
+  "active_job_rounds": 543304,
+  "queued_job_rounds": 202,
+  "changes": 2291,
+  "cards_by_lookup": {
+    "exact": 4013692,
+    "native_fallback": 779300
+  },
+  "gpu_rounds": {
+    "early": 99353,
+    "middle": 674415,
+    "busy": 614304,
+    "drain": 3404920
+  },
+  "full_rounds": {
+    "early": 0,
+    "middle": 115,
+    "busy": 474,
+    "drain": 571
+  },
+  "peak_queue": {
+    "early": 0,
+    "middle": 2,
+    "busy": 4,
+    "drain": 0
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "middle": 10,
+    "busy": 192,
+    "drain": 0
+  },
+  "swap_exceptions": 0,
+  "stderr_bytes": 0,
+  "decisions": {
+    "earlier": {
+      "arrival_multiple": 238,
+      "arrival_changed": 84
+    },
+    "busy": {
+      "arrival_multiple": 190,
+      "arrival_changed": 10
+    }
+  },
+  "sources_match": true
+}

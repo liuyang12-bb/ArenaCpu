@@ -1,0 +1,34 @@
+{
+  "scenario": "m30_l3",
+  "mix": 30,
+  "load": 3,
+  "seed": 4007,
+  "jobs": 160,
+  "rounds": 28,
+  "cost_gpu_ms": 3160143014,
+  "realized_load": 2.939121106770833,
+  "reference_fallback": 18,
+  "tick_first": 1890706,
+  "tick_last": 1910567,
+  "source_begin": 6848,
+  "source_end_exclusive": 7008,
+  "raw_sha256": "d56b4927df17ed199122295a7672e0548b54e408c8b403b3c0d784eedd323d67",
+  "trace_sha256": "f8cf2fafe22b1f85b2baf73cc3bfa98d408e93354ad14fa6a47926abe8cec9b9",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "2055cdd9a0da031b9601edaf4d1c123f75ef99915bdaf4bf8aac2ea41b7a39fd",
+  "cards": {
+    "1": 48,
+    "2": 64,
+    "4": 48
+  },
+  "models": {
+    "wide_resnet__500M": 40,
+    "moe__690M": 80,
+    "bert__760M": 40
+  },
+  "templates": {
+    "low_sensitivity": 80,
+    "cpu_cache_sensitive": 40,
+    "cpu_sensitive": 40
+  }
+}

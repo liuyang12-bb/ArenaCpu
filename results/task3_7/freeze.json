@@ -1,0 +1,2269 @@
+{
+  "primary": {
+    "mix": 90,
+    "load": 3,
+    "cpu": 6,
+    "capped": false,
+    "policy": "preview",
+    "control": "share",
+    "strict_goal_pct": 20
+  },
+  "oracle": {
+    "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+    "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+    "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+    "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+    "query_sha256": "d7881bbc41c6c83aaacefcb27ba0ad5835eeff60f29add65df2c226f55f60f37",
+    "trace_hashes": {
+      "philly": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+      "helios": "4fa14ca2552d45e8d2c6d14dc43a815d9c1628b835f0f0319c1cc48e4a7eda47",
+      "pai": "32cbcfaf01ebbc68aae25b84a06b8a43b5f7db99fe415f3944e3224eadeff6a6"
+    },
+    "gpu_rates_sha256": "2dc07a9858eb618a8e48cbb08e7ca1b94341a6258c3bbdbf13cade1151f5a481",
+    "models": 37,
+    "entries": 771,
+    "old_models": 35,
+    "old_entries": 760,
+    "added_models": [
+      "wide_resnet_2B_1024",
+      "wide_resnet_4B_1024"
+    ]
+  },
+  "versions": {
+    "task35_sha256": "cf52872e37faff5f6c633938574fbe8e0ded896ca0c4076e9204e3974ff442de",
+    "policy35_sha256": "28d5b2a4e5a453b4c69104b9b3385057ccfb1ab20409a5ba31fe0b1f14d6dd84",
+    "preview35_sha256": "486152fc5b29f2c532d95733c0bb0943e072fea886bac29582825615038f072c",
+    "task34_sha256": "b83ad307c90e418acca9eb3982e04e1e93efd9c8346c70392f9ecdf6534a9495",
+    "intervention_sha256": "e04ceeb35a14c2ac5904b1350a0d00dd2aac4aba664eeb754a9a098eb7f3d146"
+  },
+  "cells": 256,
+  "policies": [
+    "share",
+    "preview"
+  ],
+  "seeds": [
+    3701,
+    3702,
+    3703,
+    3704,
+    3705,
+    3706,
+    3707,
+    3708
+  ],
+  "mixes": [
+    30,
+    50,
+    70,
+    90
+  ],
+  "settings": [
+    [
+      3,
+      6,
+      false
+    ],
+    [
+      6,
+      6,
+      false
+    ],
+    [
+      3,
+      3,
+      false
+    ],
+    [
+      3,
+      6,
+      true
+    ]
+  ],
+  "capacity": 128,
+  "source_sha256": {
+    "simulate_trace_row.csv": "579df365ac0abba18dfddea9b11f1d523e457ad400fc623911481c1fb66f8612",
+    "dummy_trace.csv": "ef9aa4e9cefd42f1386ccd2637b700fdc8b92422e3ade105ca52c4eecd747e91"
+  },
+  "protocol_sha256": "e6e158056998b8331d0df42265957e959749c583d3097b6f237acac649b85920",
+  "matrix37_sha256": "e96534205c61c3eda4ead766523a3a105eb544af53681a5163dfa87bdfdd90ce",
+  "inherited_matrix_sha256": "f1021c0ef8e4eabc1786ca0181d5162e2b4833b539d12e075a448de1dafc8f59",
+  "task37_sha256": "1c86a9d6be0dd95991c724d18798f8910bcb12f4630fdf2fd8c94c7c23cd8a36",
+  "inputs": {
+    "m30_l3_s3701": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 27,
+      "cost_gpu_ms": 3078070539,
+      "realized_load": 2.968818035300926,
+      "reference_fallback": 18,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "47e4a621165717689095c51ee444bdf38322cf3ffeb16a5c95fef1c9d32c04fb",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m30_l6_s3701": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 14,
+      "cost_gpu_ms": 3078070539,
+      "realized_load": 5.725577639508929,
+      "reference_fallback": 18,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "9e36c306403715cf88475a048b679e2a90608fe0ce80d6c3aaa05ee2b9ff938f",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m50_l3_s3701": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 26,
+      "cost_gpu_ms": 2927123378,
+      "realized_load": 2.931814280849359,
+      "reference_fallback": 12,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "46ac685aee0f43c9b21fdafc22e8e1f805f90354eab01f8b736e5dd78627af4c",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "2": 48,
+        "4": 32,
+        "1": 80
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m50_l6_s3701": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 13,
+      "cost_gpu_ms": 2927123378,
+      "realized_load": 5.863628561698718,
+      "reference_fallback": 12,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "a1cfb26413f70ca25f4690a42f9f660ffdb290530b83a0cfeb0cd5bf6de26c80",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "2": 48,
+        "4": 32,
+        "1": 80
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m70_l3_s3701": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 24,
+      "cost_gpu_ms": 2762378889,
+      "realized_load": 2.9973729264322917,
+      "reference_fallback": 6,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "fe8d2890daa17e5d99a608539599a536b167907998fc481f193a43f2cbfc7cb3",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "2": 32,
+        "1": 112,
+        "4": 16
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m70_l6_s3701": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 12,
+      "cost_gpu_ms": 2762378889,
+      "realized_load": 5.994745852864583,
+      "reference_fallback": 6,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "68297a580241c8bccc4dc60cd58248838ce189f6da2fcea9de67111905f3c3cb",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "2": 32,
+        "1": 112,
+        "4": 16
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m90_l3_s3701": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 24,
+      "cost_gpu_ms": 2653178824,
+      "realized_load": 2.8788832725694444,
+      "reference_fallback": 3,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "ff8e3c755754558c17a32e1d72dad958574a58f6c1368b1454e0bcef066316ad",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "1": 144,
+        "4": 8,
+        "2": 8
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m90_l6_s3701": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3701,
+      "jobs": 160,
+      "rounds": 12,
+      "cost_gpu_ms": 2653178824,
+      "realized_load": 5.757766545138889,
+      "reference_fallback": 3,
+      "tick_first": 806005,
+      "tick_last": 852226,
+      "source_begin": 2048,
+      "source_end_exclusive": 2208,
+      "raw_sha256": "970e3f0709a4bcf5abfcba723bf41429f5207a81652cc358b7bb7f611736f266",
+      "trace_sha256": "2b87ffb359a0fe2c6eb3bbc614db5e3cc7cd7489065f18cefc09d8430f37001b",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "5d6f30e1b3933bd8a1a0f72364d791ccd502995906c08e2efff5fefbfb9fe9d1",
+      "cards": {
+        "1": 144,
+        "4": 8,
+        "2": 8
+      },
+      "models": {
+        "bert__760M": 40,
+        "moe__690M": 80,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80
+      }
+    },
+    "m30_l3_s3702": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 34,
+      "cost_gpu_ms": 3812469564,
+      "realized_load": 2.9200900459558823,
+      "reference_fallback": 18,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "4817d527ce0137094f570487f7c917876947e36f7b22dc2d9340a4179c4007d5",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "2": 64,
+        "1": 48,
+        "4": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l6_s3702": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 3812469564,
+      "realized_load": 5.840180091911765,
+      "reference_fallback": 18,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "7d3ef0bed359bca83d489ea1cf58f72a71eb71a7b3625e72bbd681161fa697eb",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "2": 64,
+        "1": 48,
+        "4": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l3_s3702": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 32,
+      "cost_gpu_ms": 3577735501,
+      "realized_load": 2.911568604329427,
+      "reference_fallback": 12,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "9938e2ff08056fd35bd3c3dddfb88d5d77f1bf0fbf17662566fdb4718eb13e3c",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 80,
+        "2": 48,
+        "4": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l6_s3702": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 16,
+      "cost_gpu_ms": 3577735501,
+      "realized_load": 5.823137208658854,
+      "reference_fallback": 12,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "88dd1c28ac1e764ff25f36164e99ef9902ac70983ad0b71f13cd276fceafee83",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 80,
+        "2": 48,
+        "4": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l3_s3702": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 30,
+      "cost_gpu_ms": 3391922791,
+      "realized_load": 2.9443774227430555,
+      "reference_fallback": 6,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "fefc7f28e5d8179e767f685d61083a82cf4e764f9388a9362b5996b271ae7293",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l6_s3702": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 3391922791,
+      "realized_load": 5.888754845486111,
+      "reference_fallback": 6,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "75bd6510bb8d81e6c6b3732d7e41618df2468f1330f600ec8ad41c896e2f2ea6",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l3_s3702": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 29,
+      "cost_gpu_ms": 3242964084,
+      "realized_load": 2.9121444719827587,
+      "reference_fallback": 3,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "bba363e4d0e6f3db259536a8406041bd776ad0f2bb64099c20d4f667e2c9d3e0",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l6_s3702": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3702,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 3242964084,
+      "realized_load": 5.630145979166667,
+      "reference_fallback": 3,
+      "tick_first": 852274,
+      "tick_last": 920395,
+      "source_begin": 2208,
+      "source_end_exclusive": 2368,
+      "raw_sha256": "030cdc5cb56f023e52d11cd36b2b05ab3e0f96a661cf8d04d4469789343c88b6",
+      "trace_sha256": "f039b7506e3bdfe12dd20e4eb4bff7caac22e01cf217fd2901dd0d1588cd8a1e",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "1daf566b0ab8da308852abff4c5d9fd9f63691dbd5019a8761d8750d76b4c1ae",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l3_s3703": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 20,
+      "cost_gpu_ms": 2204250153,
+      "realized_load": 2.87011738671875,
+      "reference_fallback": 18,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "57e995f8e5ca22eee8ee68bf8d1eeab8902da31db257acaaef2cdd0d58f0e6b3",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 48,
+        "1": 48,
+        "2": 64
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m30_l6_s3703": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 10,
+      "cost_gpu_ms": 2204250153,
+      "realized_load": 5.7402347734375,
+      "reference_fallback": 18,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "ef4da5991966f84c75c673dbec9413d18e1062d3ef83e6eaa380c391952ae69e",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 48,
+        "1": 48,
+        "2": 64
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m50_l3_s3703": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 19,
+      "cost_gpu_ms": 2076685054,
+      "realized_load": 2.8463336814692983,
+      "reference_fallback": 12,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "6119908cb75211b401966cc1f9752e71bf9810da99f6592bd3f5184d24200d51",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 32,
+        "1": 80,
+        "2": 48
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m50_l6_s3703": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 10,
+      "cost_gpu_ms": 2076685054,
+      "realized_load": 5.4080339947916665,
+      "reference_fallback": 12,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "c684774f7578112047d4fb39b9f16db822f99031c3929f514fbf79fe46aadf9a",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 32,
+        "1": 80,
+        "2": 48
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m70_l3_s3703": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 1936783031,
+      "realized_load": 2.966885770526961,
+      "reference_fallback": 6,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "b8fbeddaf294954c495456294f82afa19aef5a3d78314c393a5243887d4f4abf",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 16,
+        "1": 112,
+        "2": 32
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m70_l6_s3703": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 9,
+      "cost_gpu_ms": 1936783031,
+      "realized_load": 5.604117566550926,
+      "reference_fallback": 6,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "b5f67a53812ea1d226fcebe27c4615a37d5e96f89bc365beddde874ca09b5204",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 16,
+        "1": 112,
+        "2": 32
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m90_l3_s3703": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 1846105455,
+      "realized_load": 2.827980170036765,
+      "reference_fallback": 3,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "6a67b99688cccc3512bec36cd27fd82c0c9f890247205809136ecdbdac342ac0",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 8,
+        "1": 144,
+        "2": 8
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m90_l6_s3703": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3703,
+      "jobs": 160,
+      "rounds": 9,
+      "cost_gpu_ms": 1846105455,
+      "realized_load": 5.341740321180556,
+      "reference_fallback": 3,
+      "tick_first": 920514,
+      "tick_last": 941967,
+      "source_begin": 2368,
+      "source_end_exclusive": 2528,
+      "raw_sha256": "1e2019d78cbab81509c372578c6e2395d34c9f106271a252dbaa1a972726d457",
+      "trace_sha256": "3c2b9dedbde930be143928ae9be408b8119779335846fce7cf4cf89c37689e27",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "89a379f38ccb9459eeee0ef6efc59a90c78bf7573f3822a2e3bd1f14918c581e",
+      "cards": {
+        "4": 8,
+        "1": 144,
+        "2": 8
+      },
+      "models": {
+        "bert__760M": 40,
+        "wide_resnet__500M": 40,
+        "moe__690M": 80
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m30_l3_s3704": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 849771841,
+      "realized_load": 2.7661843782552085,
+      "reference_fallback": 18,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "4dbd099d9c8feee4a063573471e814172c023cb3dc2377c89ed15a9567bbfb1c",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l6_s3704": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 4,
+      "cost_gpu_ms": 849771841,
+      "realized_load": 5.532368756510417,
+      "reference_fallback": 18,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "49c8a103138c5e5cd49ce8ecf6869d07d838f60b303aeeb3bf1b81ab564a9f25",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l3_s3704": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 810980610,
+      "realized_load": 2.63991083984375,
+      "reference_fallback": 12,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "76842636ad3311363e1b89d78f5ad28c460334b8c132cd67b268337c82446ceb",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 32,
+        "2": 48,
+        "1": 80
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l6_s3704": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 4,
+      "cost_gpu_ms": 810980610,
+      "realized_load": 5.2798216796875,
+      "reference_fallback": 12,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "c3552fb860d671bd2115cd3333b5e76e599437d8d68f4fc3b0b24f0652f76725",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 32,
+        "2": 48,
+        "1": 80
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l3_s3704": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 7,
+      "cost_gpu_ms": 757380235,
+      "realized_load": 2.817634802827381,
+      "reference_fallback": 6,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "a6208503646d72bc6f44ad5007ff737cf9ee24e1f5fbf7b7005e6a585e6cc4fd",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 16,
+        "1": 112,
+        "2": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l6_s3704": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 4,
+      "cost_gpu_ms": 757380235,
+      "realized_load": 4.930860904947917,
+      "reference_fallback": 6,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "f5a89685ea6909de4a234757aa411d26c5283be1b6f2544d2f6f00b6dfff9ec7",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 16,
+        "1": 112,
+        "2": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l3_s3704": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 7,
+      "cost_gpu_ms": 719516496,
+      "realized_load": 2.6767726785714285,
+      "reference_fallback": 3,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "5d82b5a680f2b913203d84047b1debb382378c9cf0f8f398897c7b46a32d296b",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 8,
+        "1": 144,
+        "2": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l6_s3704": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3704,
+      "jobs": 160,
+      "rounds": 4,
+      "cost_gpu_ms": 719516496,
+      "realized_load": 4.6843521875,
+      "reference_fallback": 3,
+      "tick_first": 941970,
+      "tick_last": 959612,
+      "source_begin": 2528,
+      "source_end_exclusive": 2688,
+      "raw_sha256": "6fc4e92d9a51fce7821d7604e8ffd9d8fd192c9bad765e4dda115fe0dc68b282",
+      "trace_sha256": "449e63d59be63923998e2231aa852631d871ec85ecfa6e48c127fe7e4fefadf9",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "095d6aa4f0df243f04f5c7632e9d09f91acff0f364c9e46c252cc64c985f9d48",
+      "cards": {
+        "4": 8,
+        "1": 144,
+        "2": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l3_s3705": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 1679958564,
+      "realized_load": 2.9165947291666665,
+      "reference_fallback": 18,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "96b99ae80c2c96a9f32c3daa3950ca06fd457fb778ac5690eabf16b01e23602f",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "2": 64,
+        "4": 48,
+        "1": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m30_l6_s3705": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 1679958564,
+      "realized_load": 5.4686151171875,
+      "reference_fallback": 18,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "4df0a9a942b303461e50f63de393144bf7d807729e01ad7ddc265d7090b72d0c",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "2": 64,
+        "4": 48,
+        "1": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m50_l3_s3705": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 14,
+      "cost_gpu_ms": 1593914231,
+      "realized_load": 2.9648702213541664,
+      "reference_fallback": 12,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "d4b9327753369b0537502ad70fcba783f1ade2b3df2d22b9679634285b9a3263",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "2": 48,
+        "4": 32,
+        "1": 80
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m50_l6_s3705": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 7,
+      "cost_gpu_ms": 1593914231,
+      "realized_load": 5.929740442708333,
+      "reference_fallback": 12,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "eb65bee6dee9bf2d2cb1b3cc34777201627e6243d9b3deffda01606be3778b5b",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "2": 48,
+        "4": 32,
+        "1": 80
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m70_l3_s3705": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 13,
+      "cost_gpu_ms": 1463025055,
+      "realized_load": 2.93073929286859,
+      "reference_fallback": 6,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "fa636337b58b7f5508aa2645238e5e7857f22fc49911b9c6799a77d46ffd0fbe",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m70_l6_s3705": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 7,
+      "cost_gpu_ms": 1463025055,
+      "realized_load": 5.44280154389881,
+      "reference_fallback": 6,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "c880fdff74b75616f8a42d3cc40c2a5e0a02454ca49f2e8d8c36aa1a2cb42643",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m90_l3_s3705": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 13,
+      "cost_gpu_ms": 1402891100,
+      "realized_load": 2.8102786458333333,
+      "reference_fallback": 3,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "8b1e8bb4825aa0f81672d0232c8100925495b4abaa470ca8984edc53ea72b7b5",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m90_l6_s3705": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3705,
+      "jobs": 160,
+      "rounds": 7,
+      "cost_gpu_ms": 1402891100,
+      "realized_load": 5.219088913690476,
+      "reference_fallback": 3,
+      "tick_first": 959695,
+      "tick_last": 981595,
+      "source_begin": 2688,
+      "source_end_exclusive": 2848,
+      "raw_sha256": "992cac1904e1c6c0acbbb0c9042ce4d0f1e5b2b625f61938d274ce7e54748b75",
+      "trace_sha256": "8b74f071bdff1f7dee0d53bb06729a8565ed0967a4cc1d892f40fb4b24cdece8",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "d32324be47848b71a66a60367a641dd0a04b95f93b1df8bfee1c46e61f0707ec",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40
+      }
+    },
+    "m30_l3_s3706": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 34,
+      "cost_gpu_ms": 3859046195,
+      "realized_load": 2.9557645488664215,
+      "reference_fallback": 18,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "4281c756ff9ab6df93fe355d08cc673c5904a52d91940a463f969c83b4ec1eac",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "2": 64,
+        "4": 48,
+        "1": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l6_s3706": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 3859046195,
+      "realized_load": 5.911529097732843,
+      "reference_fallback": 18,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "151c58a775eef1714443c2bc6557477a823c8b43fc8664a489c5dde86ea306dd",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "2": 64,
+        "4": 48,
+        "1": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l3_s3706": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 32,
+      "cost_gpu_ms": 3640316463,
+      "realized_load": 2.962497121582031,
+      "reference_fallback": 12,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "465466f731bb773e00f7c52182143f674e228c58f614df0da4f6e48ef0ff59a6",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 80,
+        "4": 32,
+        "2": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l6_s3706": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 16,
+      "cost_gpu_ms": 3640316463,
+      "realized_load": 5.924994243164062,
+      "reference_fallback": 12,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "1bdc866416568c76f9145155eb4c0e1729c3270ad4c32c42cf8f0b2bbfbfe5eb",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 80,
+        "4": 32,
+        "2": 48
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l3_s3706": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 30,
+      "cost_gpu_ms": 3397669912,
+      "realized_load": 2.9493662430555556,
+      "reference_fallback": 6,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "f101aececb6080ded8a183298304275070be5b093c0da46b2c8fcd024e052e7d",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l6_s3706": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 3397669912,
+      "realized_load": 5.898732486111111,
+      "reference_fallback": 6,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "b9542d45fa72f7d3163d5be62ee57271eb4d6db7634361c209a41923ca6010cc",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l3_s3706": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 29,
+      "cost_gpu_ms": 3274866750,
+      "realized_load": 2.940792699353448,
+      "reference_fallback": 3,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "a59ae35f6066887b0a4e455fd444b67ccc1a553a907e879a0d05748b5d4f0c3d",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 144,
+        "4": 8,
+        "2": 8
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l6_s3706": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3706,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 3274866750,
+      "realized_load": 5.685532552083333,
+      "reference_fallback": 3,
+      "tick_first": 981599,
+      "tick_last": 1039814,
+      "source_begin": 2848,
+      "source_end_exclusive": 3008,
+      "raw_sha256": "0b67637f0237988e6d27fc4ce9d9bb4bcaace82cc6b7689db0fe515b8f506862",
+      "trace_sha256": "be45fc02b6119adfb11e249a7ffc411874eb1d558e366c33ac9a85ae406f756b",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c1cf9a5ce333c8be1a747ecc00d1eb5f6f0a16f4bc9a2d6d9704f7758cadac59",
+      "cards": {
+        "1": 144,
+        "4": 8,
+        "2": 8
+      },
+      "models": {
+        "wide_resnet__500M": 40,
+        "moe__690M": 80,
+        "bert__760M": 40
+      },
+      "templates": {
+        "cpu_cache_sensitive": 40,
+        "low_sensitivity": 80,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l3_s3707": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 16,
+      "cost_gpu_ms": 1823363412,
+      "realized_load": 2.96771388671875,
+      "reference_fallback": 18,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "b32cbdf148b9ad52deddcd5d5e961bb53fb8251ed66fbc5c1f24e717303857d7",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "2": 64,
+        "1": 48,
+        "4": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l6_s3707": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 1823363412,
+      "realized_load": 5.9354277734375,
+      "reference_fallback": 18,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "fa9cc4a06ad7a578b1df864332cd1397a99f942efc72c526893370afcf1daeb2",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "2": 64,
+        "1": 48,
+        "4": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l3_s3707": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 16,
+      "cost_gpu_ms": 1733845849,
+      "realized_load": 2.822014728190104,
+      "reference_fallback": 12,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "5119649cdd1da98e18b4cd93970ed48a30892d3cf010f208851dc09c077bfa4b",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 80,
+        "2": 48,
+        "4": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l6_s3707": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 1733845849,
+      "realized_load": 5.644029456380208,
+      "reference_fallback": 12,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "8e7ca4cd0b3bad98655f34e33e7c658e193ef936ce2351dc5dc96748a97071ad",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 80,
+        "2": 48,
+        "4": 32
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l3_s3707": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 1679046916,
+      "realized_load": 2.9150120069444445,
+      "reference_fallback": 6,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "2ceb23f004cced4004b511e4dbf49ff60567143e61d9fbb0c3bac25dcfd8c229",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l6_s3707": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 1679046916,
+      "realized_load": 5.4656475130208335,
+      "reference_fallback": 6,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "155bbe48ca005e09f910c8c68fee4615ef61121a168d7e9335b7ae11221095a9",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 112,
+        "2": 32,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l3_s3707": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 15,
+      "cost_gpu_ms": 1630114619,
+      "realized_load": 2.8300601024305556,
+      "reference_fallback": 3,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "39e5073552a579088257699a192d5660ae0f31fa636a548c9ca1a6ae21ba06f1",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l6_s3707": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3707,
+      "jobs": 160,
+      "rounds": 8,
+      "cost_gpu_ms": 1630114619,
+      "realized_load": 5.3063626920572915,
+      "reference_fallback": 3,
+      "tick_first": 1039846,
+      "tick_last": 1056096,
+      "source_begin": 3008,
+      "source_end_exclusive": 3168,
+      "raw_sha256": "a0cf20e82c5d447f8ce1f1d689514710f91a142dd2adcad9167c872ad7150f18",
+      "trace_sha256": "dce0c90851c7473fde970079fab2c86dd38bba1bc2ab62a7a190df01ec9d597f",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "64646465ef389d349b575234ee92df0bb0976bddcdcb147309c8fda84e7f0e33",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "wide_resnet__500M": 40,
+        "bert__760M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l3_s3708": {
+      "scenario": "m30_l3",
+      "mix": 30,
+      "load": 3,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 19,
+      "cost_gpu_ms": 2164264677,
+      "realized_load": 2.9663715419407897,
+      "reference_fallback": 18,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "66bf770967a800672c4db361825da0ca02939752aaab051d97b4e7429478c4de",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m30_l6_s3708": {
+      "scenario": "m30_l6",
+      "mix": 30,
+      "load": 6,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 10,
+      "cost_gpu_ms": 2164264677,
+      "realized_load": 5.6361059296875,
+      "reference_fallback": 18,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "4d57da625ececfb7850899f553560a3c65c101f75553446d3578dab3190c6149",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "4": 48,
+        "2": 64,
+        "1": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l3_s3708": {
+      "scenario": "m50_l3",
+      "mix": 50,
+      "load": 3,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 18,
+      "cost_gpu_ms": 2046879993,
+      "realized_load": 2.961342582465278,
+      "reference_fallback": 12,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "c7441b59585be6d4192e978e0d2178bbeedeb8ad6c7c30d8148f9585f54de3e2",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "4": 32,
+        "1": 80,
+        "2": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m50_l6_s3708": {
+      "scenario": "m50_l6",
+      "mix": 50,
+      "load": 6,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 9,
+      "cost_gpu_ms": 2046879993,
+      "realized_load": 5.922685164930556,
+      "reference_fallback": 12,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "50e74d97625962a52669881862b96f61f476eea41b72f2dd9b8ea3ff96646470",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "4": 32,
+        "1": 80,
+        "2": 48
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l3_s3708": {
+      "scenario": "m70_l3",
+      "mix": 70,
+      "load": 3,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 1944862352,
+      "realized_load": 2.979262181372549,
+      "reference_fallback": 6,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "c41dc2257845d3ee45fc4b3dfc0b70c1e35b6652bb9acd2292f33a5bf65bbc45",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "2": 32,
+        "1": 112,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m70_l6_s3708": {
+      "scenario": "m70_l6",
+      "mix": 70,
+      "load": 6,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 9,
+      "cost_gpu_ms": 1944862352,
+      "realized_load": 5.627495231481482,
+      "reference_fallback": 6,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "b22f7cefca61b67be5ab08b90e6488a5efed88d10a79c1975d95b4ec4ba31752",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "2": 32,
+        "1": 112,
+        "4": 16
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l3_s3708": {
+      "scenario": "m90_l3",
+      "mix": 90,
+      "load": 3,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 17,
+      "cost_gpu_ms": 1861435303,
+      "realized_load": 2.8514633930759805,
+      "reference_fallback": 3,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "aa077e4d9be9649932a3e4af998bdde40b69cd10b3521001b6a566e8404d94fc",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    },
+    "m90_l6_s3708": {
+      "scenario": "m90_l6",
+      "mix": 90,
+      "load": 6,
+      "seed": 3708,
+      "jobs": 160,
+      "rounds": 9,
+      "cost_gpu_ms": 1861435303,
+      "realized_load": 5.38609752025463,
+      "reference_fallback": 3,
+      "tick_first": 1056120,
+      "tick_last": 1098322,
+      "source_begin": 3168,
+      "source_end_exclusive": 3328,
+      "raw_sha256": "af3c09b4035e6eb516bb14cf1a741ac5abdf202c23660709b85829a6dfc85da0",
+      "trace_sha256": "5460242020354dee7f6dadadc6747fcfc0c87b944fe3171574410439b6363732",
+      "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+      "labels_sha256": "c61415be3a41151dcfa8d8c49748743d6e0976eaff851854c896e6cd97536efe",
+      "cards": {
+        "1": 144,
+        "2": 8,
+        "4": 8
+      },
+      "models": {
+        "moe__690M": 80,
+        "bert__760M": 40,
+        "wide_resnet__500M": 40
+      },
+      "templates": {
+        "low_sensitivity": 80,
+        "cpu_cache_sensitive": 40,
+        "cpu_sensitive": 40
+      }
+    }
+  }
+}

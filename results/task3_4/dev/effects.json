@@ -1,0 +1,8 @@
+{
+  "jobs": 5558,
+  "versions_verified": true,
+  "fixed": "Subgroups fixed by Joint-Retry under each label. Control reached and never are subsets of control_retry. Counts of jobs reaching target require a retry in that arm.",
+  "decomposition": "Partitions are veto by policy, other retry in either policy, then all others. Contributions divide by all observations. Positive seconds saved favor policy.",
+  "forecast": "First valid forecast only. Estimate minus observed. Compare only executed paths. For accepted jobs, delays conditional on speed recovery. After a veto, measure first start regardless of size. Never treat these as counterfactual effects.",
+  "opportunity": "First scored upgrade crossing the rate target under shared prediction. Actual execution can cross without that option via host allocations, other moves or resumes."
+}

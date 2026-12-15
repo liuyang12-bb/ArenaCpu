@@ -1,0 +1,141 @@
+{
+  "complete_matrix": true,
+  "post_hoc": true,
+  "independent_sample": false,
+  "freeze_sha256": "f5e836955cf986cd75bf27baf86403ecf0cdf8bb696692f375315adf4d09f57f",
+  "files": {
+    "m30_l3_c6_s4101_balance": {
+      "jobs.json": "584c91cf2db22cf4902cabde1f73aae71f3522b417c049eda85bbea8e072ca87",
+      "run.json": "0b16480763898b711f721096726258982d982d04bf9f56c94da722f98a90698e",
+      "metrics.json": "bc0a88c1d5173aadce51474a91956c2767d6f1e56b5355d9e26bbc420acb46b0",
+      "rounds.jsonl.gz": "ac46a01ebba93e9e2a171917021846f1016f1136c12333a25c1eb8152a77df86"
+    },
+    "m30_l3_c6_s4101_priority": {
+      "jobs.json": "a147d67f734d3fa04811024279143438ac42678580ba287b1bea3bc0e845c31b",
+      "run.json": "f543e0caa1b55222be1d56ca7de33d151e7fea6dd41109c7da2a7858d04292c3",
+      "metrics.json": "36dd75c1a3e2445218aae808afa0c44274b9100361dac073362755554a600467",
+      "rounds.jsonl.gz": "cb7082de5f735af83a1adbd12e5c8daa764e643822f3fec534f7d33a63b42969"
+    },
+    "m30_l3_c6_s4102_balance": {
+      "jobs.json": "cd7704420620321ae1e5142cf5321a8952b7c7e767faae05c8eaac12b25a6065",
+      "run.json": "d768de069542cd93e795794550907672c7ae878b4bdc64caa7e8e20ec7d48528",
+      "metrics.json": "b83499d87ce20a708b2eca514278c3ae614eb03c0914c18dccb9b55db556f596",
+      "rounds.jsonl.gz": "50a355718fc2fd05e915bbede12c84cbbc42d97730af79bf8e519a2aff5304eb"
+    },
+    "m30_l3_c6_s4102_priority": {
+      "jobs.json": "82ffca51abb29bdcf6ff962179fad953dbc8167c017c1ffb8885fbfba3515fd4",
+      "run.json": "f9ec7b6fe5ebef2f3885632854e8d3ff8fe5b8ac2ef836f63cb1a592f489ee0d",
+      "metrics.json": "4a8548000149fcce4e8fc5d42704537781282d787fb9cfc1982e4c76eee25b83",
+      "rounds.jsonl.gz": "7d4f1976731a07eda56def6659f8cd49cbb70b3924e124e201ee712d17b28898"
+    },
+    "m30_l3_c6_s4103_balance": {
+      "jobs.json": "7452c0d90067ecf201f3b9d68d9d1314dc49ff90a029cc870bc0bf118890e7c8",
+      "run.json": "88d527c4f07db495a5ff8b799515a1a41effb6e2709486f0a820bf1c72f2903d",
+      "metrics.json": "a22676fa168166ef8490f7b54d6ad65c59f89f93af7cda5e1acf8f056d4cc8cc",
+      "rounds.jsonl.gz": "0b9f6812475732afc81566ee288c70dd5804ba8eac4db91cdb74f3e357ddca91"
+    },
+    "m30_l3_c6_s4103_priority": {
+      "jobs.json": "ccc3d35235a301bdb05ca4aba72ca794dc2dd6056ff514338d35ed59edcd22cc",
+      "run.json": "d97c6e17fecc80e20b95e191aa8f466dab115eec26d2272fa090093b8c2b1755",
+      "metrics.json": "e0a4c543bc5d015f5701da3bad30afadf30f41183d0f4c3a2b4f37d64c232ec6",
+      "rounds.jsonl.gz": "c4a730ce434bdf13b2d3ac57aa7a4ef86d6fe896d24afa8c354fe3b8dc272c91"
+    },
+    "m30_l3_c6_s4104_balance": {
+      "jobs.json": "75feb16628a70c84b708626b71ba4a3c3678028e540640da4f847251da6ce248",
+      "run.json": "d2953db48f36eb68a8e0e1800afca8c2e7ad0f5ac1ddd0cbcfe12348c25e20d3",
+      "metrics.json": "d71538b0458a5f39377c4113fffabc697792fec68c883e0bdd92b7aba37da581",
+      "rounds.jsonl.gz": "bb961bcfdc8c9cc5ac4b3966fda49f997ceed8b092a7d83ced2d4b96e2fa2cc7"
+    },
+    "m30_l3_c6_s4104_priority": {
+      "jobs.json": "b4f57a4bdb7bda1e3395da5d268e0c65b6a682ae6e28277937968643c679652d",
+      "run.json": "a1346699a39bfb7d93cad1831c4cbae5c8d2924c7ce2f560bafe03a81280c511",
+      "metrics.json": "c915fa17523338f8063ad523cb1fbdae80de314bbc8e6c8de2874296c9d0c13f",
+      "rounds.jsonl.gz": "b72a502f8226b040557f97df2644ba34006b8dadecd88291c42c17efbab9a35e"
+    }
+  },
+  "controls": {
+    "m30_l3_c6_free_s4101_share": {
+      "jobs.json": "fe343211d1063cdfd334bd78e32d89de16602eabc7ed7a5c05845b592c0407c3",
+      "run.json": "493c967ca04d14c0e5fdce2bad2c5180261ca8c9309fdef52c2b46648a84b29c",
+      "metrics.json": "ab5d3178a1d643f871a4540ab94b613820b0f7cfea3113d40fd4709518efcfbe",
+      "rounds.jsonl.gz": "f9af977df5835fe475bc2b9adfb36dae2b6d7f003fb94595d66cc5f295d2783f"
+    },
+    "m30_l3_c6_s4101_compact": {
+      "jobs.json": "a940c63d538a8b710bc2eb186cc91f46d1a43960c273d31405dae25b5836bc59",
+      "run.json": "3a468efb41965eaf65fa2da8c7cb182cc57972272846f01a8db769a10f90a227",
+      "metrics.json": "9f5608f70db3e25c9091d254286959c13f310c167dbf2b0ce97fd1dd94ca01b6",
+      "rounds.jsonl.gz": "49cace422c44142fc0cd88810c24f27d74f23a38bf4278125bf10f99430228e5"
+    },
+    "m30_l3_c6_free_s4102_share": {
+      "jobs.json": "f042ef60c46eea47be1c57404ce02d3393576525a3747fb93e4c8f7b9d232f3c",
+      "run.json": "96324e7dd070b252b5fe0644d54d89a60771839f9a8c11fb7de2a547f36d5271",
+      "metrics.json": "9f262ab8228410dfc3a7d14494e1134e2030954a49dec6cfbb9bf3bc99cc64d6",
+      "rounds.jsonl.gz": "57825259097e3afd5e03f076389c734b818df854b145da431e3126236451ce9a"
+    },
+    "m30_l3_c6_s4102_compact": {
+      "jobs.json": "b31b11eac740a89a81fffba440b097ce9c60dbea53c9ec48b58c32d9470b2d38",
+      "run.json": "c99b522053b586e8dccb26cacd4403464b3075fbd08ed1a779475ecbda676e57",
+      "metrics.json": "0c6ba987163d10384ce1ff15a9c535e50fb87b52e3b1f66b51fb7351f5b4f900",
+      "rounds.jsonl.gz": "de0a00ec0f0e0f40209fa486e0306bdffaab5cf1bb56c361021dc2dd285ac765"
+    },
+    "m30_l3_c6_free_s4103_share": {
+      "jobs.json": "37e32e013d41fb2f07d1010821a6870add23ddccdd0a9bf52caa2f43fd49be39",
+      "run.json": "bf810dae1c9c4907f07164dd0b3d0e2493f876ab1827c9d5f8b421fce361814d",
+      "metrics.json": "94da4a46a1cd943fe5b3d727ce0aa2029624582fd576e9bf8b0cd62994e2aeb7",
+      "rounds.jsonl.gz": "d8f9e82d63d6009aad5bedfc9879b66de343b12f31fa5a7ffa0d958ff9106b49"
+    },
+    "m30_l3_c6_s4103_compact": {
+      "jobs.json": "cef71b37cde49c50a42be9e37b3f656a06cfcf5afe51a80131f6e6d51765e54c",
+      "run.json": "c93f6bd8ec02f9cd52c0f0ce47f2d70432440aa1758a46857ba45cd6af03f76a",
+      "metrics.json": "564910637ac910cb4993cfb5b46669a5a837fb26233ad1c5ce4a6468558e026f",
+      "rounds.jsonl.gz": "b5dec3561e64e7f663b1dc10ff7561d357edb459e60536d47518cec2b7c27b0f"
+    },
+    "m30_l3_c6_free_s4104_share": {
+      "jobs.json": "518176390f1ad1ef85af68f57c5447ec8c9f8338f0ccc174bea7a1e5f9d1ba00",
+      "run.json": "49a11da862b8e6a8f839d835586865b1627ba3522e7e600d557fa67f2b487c98",
+      "metrics.json": "d5e33b57aaa2bf3c11f32569d3cbe025656cded93e2f92e7b78ba5bc154e035d",
+      "rounds.jsonl.gz": "ed13cb864e56e7a7cd7592b9c930a91a0e47d2f61a9c342617d18d737751fbeb"
+    },
+    "m30_l3_c6_s4104_compact": {
+      "jobs.json": "526bce9cf77fdc4b36a9ed072407ff71af7a4f0ebdde8fa245623295e32d25ce",
+      "run.json": "3deb15bc72550e3e7915edad32ea18875e64f90fd1a3b55d3dbdaa51ff1358fe",
+      "metrics.json": "47cd420e0420df161dd0a970f259a9cb6b5aca1a23db1acbff72eb4829903091",
+      "rounds.jsonl.gz": "f4ce931ac7ad9ea17f049b1735026ab9e8349c4faeb029a4c073a1db60ed4443"
+    }
+  },
+  "runs": 8,
+  "jobs": 2560,
+  "rounds": 1766,
+  "budget_violations": 0,
+  "rate_mismatches": 0,
+  "counts": {
+    "pair_trials": 2775,
+    "pair_commits": 938,
+    "pair_cards": 1770,
+    "pair_grow": 385,
+    "pair_htc": 22,
+    "pair_swap": 531,
+    "pair_rounds": 593,
+    "pair_gain_sum": 42.96909178453206,
+    "pair_budget_spent": 178,
+    "pair_saved_s": 473104.7313138697,
+    "pair_commit_searches": 1469,
+    "peak_upgrade_steps": 10
+  },
+  "archive_audit_sha256": "924557c947da7efaec59795dbad2a0381046f53f229db1d8409da0bb46927dff",
+  "auditors": {
+    "task4_2_stream_check": "6adc46a8eb51acba4bebbfc0f541b4754031e80212d1255efde49a2c6c399730",
+    "task4_2_priority_check": "4259328f1d583572da13adc77b81d4704e201ced7f6bc67364f536f1734d47d7",
+    "task4_2_audit": "d0a109e9e4b4783f472bc4bcbcb8b1493174ce8bd72da37158ff1478fdbe7e4a",
+    "task3_9_audit": "e8cb900c3235f9eefc3362238ced51c58fc4838696b266e0853d63427cb2eb86",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0"
+  },
+  "scope": "Task 4.0 streams 4101 and 4102 reuse development source jobs 4001-4004. 4103 and 4104 use source 4005-4008. All windows are historical. Intervals from four windows and two-window subsets are descriptive only.",
+  "output_sha256": {
+    "audit.csv": "ff9fa73d1cea5de5a4caea43741dbd96aca93c10c3b84f749d72753d0ef19ed7",
+    "actions.csv": "3878983a4fb5ccf3e4713648c35ef4720b3a953d625d9604456b7f4c7c123a4a",
+    "summary.csv": "cedd7a8e2bee60a017801f33896b7b6e4e6c219351f3a8cc49284057717ee5a2",
+    "pairs.csv": "31fdbdc483d65b80411d2cb727f7c16a385dbbcfe6de4f50adafcb079952ce77",
+    "subsets.csv": "f2a114516f7bdf87cfd9815479c089e3edc565335014c15db6cd535e3815beca"
+  }
+}

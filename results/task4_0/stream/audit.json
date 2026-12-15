@@ -1,0 +1,93 @@
+{
+  "complete_matrix": true,
+  "freeze_sha256": "8568d6b7fa8baffc6581ea4b86ce13d193291816cc7a0def155dea9b374987e1",
+  "files": {
+    "m30_l3_c6_free_s4101_share": {
+      "jobs.json": "fe343211d1063cdfd334bd78e32d89de16602eabc7ed7a5c05845b592c0407c3",
+      "run.json": "493c967ca04d14c0e5fdce2bad2c5180261ca8c9309fdef52c2b46648a84b29c",
+      "metrics.json": "ab5d3178a1d643f871a4540ab94b613820b0f7cfea3113d40fd4709518efcfbe",
+      "rounds.jsonl.gz": "f9af977df5835fe475bc2b9adfb36dae2b6d7f003fb94595d66cc5f295d2783f"
+    },
+    "m30_l3_c6_s4101_native": {
+      "jobs.json": "46d77a352c7cfa5031b3bfbad9ef120c1619f45eadc8c1f7b03752489e4c5ba0",
+      "run.json": "bc535745ffd742d90fd095ef4828e1c18a40739f70206577a4259cae2fd587f7",
+      "metrics.json": "c2b049690bf3dfd9ad940431703429eaab24cb8f669ec711206502be7edecbc6",
+      "rounds.jsonl.gz": "533134702bc700d2c6bbae90913cf338814e5b9ea7d2c7086fac9b836301106f"
+    },
+    "m30_l3_c6_s4101_compact": {
+      "jobs.json": "a940c63d538a8b710bc2eb186cc91f46d1a43960c273d31405dae25b5836bc59",
+      "run.json": "3a468efb41965eaf65fa2da8c7cb182cc57972272846f01a8db769a10f90a227",
+      "metrics.json": "9f5608f70db3e25c9091d254286959c13f310c167dbf2b0ce97fd1dd94ca01b6",
+      "rounds.jsonl.gz": "49cace422c44142fc0cd88810c24f27d74f23a38bf4278125bf10f99430228e5"
+    },
+    "m30_l3_c6_free_s4102_share": {
+      "jobs.json": "f042ef60c46eea47be1c57404ce02d3393576525a3747fb93e4c8f7b9d232f3c",
+      "run.json": "96324e7dd070b252b5fe0644d54d89a60771839f9a8c11fb7de2a547f36d5271",
+      "metrics.json": "9f262ab8228410dfc3a7d14494e1134e2030954a49dec6cfbb9bf3bc99cc64d6",
+      "rounds.jsonl.gz": "57825259097e3afd5e03f076389c734b818df854b145da431e3126236451ce9a"
+    },
+    "m30_l3_c6_s4102_native": {
+      "jobs.json": "d81fc3dec3619b94d6243677504ce7d7bf686a6279eafb9e130487be8cf55234",
+      "run.json": "00d5392c6ec7f443a1ed949d6b0761482f673a59a29e98797e7a362ba8f36022",
+      "metrics.json": "8889025606ab526224f0854c3eb8dc848ba89c5224f5b8a11d839f2fcf987de5",
+      "rounds.jsonl.gz": "523268492410648a14d19176b2e93c88f448945478cb6a9e4cc32e8233341deb"
+    },
+    "m30_l3_c6_s4102_compact": {
+      "jobs.json": "b31b11eac740a89a81fffba440b097ce9c60dbea53c9ec48b58c32d9470b2d38",
+      "run.json": "c99b522053b586e8dccb26cacd4403464b3075fbd08ed1a779475ecbda676e57",
+      "metrics.json": "0c6ba987163d10384ce1ff15a9c535e50fb87b52e3b1f66b51fb7351f5b4f900",
+      "rounds.jsonl.gz": "de0a00ec0f0e0f40209fa486e0306bdffaab5cf1bb56c361021dc2dd285ac765"
+    },
+    "m30_l3_c6_free_s4103_share": {
+      "jobs.json": "37e32e013d41fb2f07d1010821a6870add23ddccdd0a9bf52caa2f43fd49be39",
+      "run.json": "bf810dae1c9c4907f07164dd0b3d0e2493f876ab1827c9d5f8b421fce361814d",
+      "metrics.json": "94da4a46a1cd943fe5b3d727ce0aa2029624582fd576e9bf8b0cd62994e2aeb7",
+      "rounds.jsonl.gz": "d8f9e82d63d6009aad5bedfc9879b66de343b12f31fa5a7ffa0d958ff9106b49"
+    },
+    "m30_l3_c6_s4103_native": {
+      "jobs.json": "838fd049e20b7abb9c297803f05f454b33ff3ae594b5209801120f7352b18f4f",
+      "run.json": "5b6f6a4c44523c96e80388c983579b4e183968a6d217c184d1de7ccdc276b465",
+      "metrics.json": "19613900379ea9410a07f1915c6f5559e7015fe57df9fe1fdcc0bca7a1a7a1ad",
+      "rounds.jsonl.gz": "5bc51062d1108e985809a8ef443430447abc961bec1095f908be5d107ff58b75"
+    },
+    "m30_l3_c6_s4103_compact": {
+      "jobs.json": "cef71b37cde49c50a42be9e37b3f656a06cfcf5afe51a80131f6e6d51765e54c",
+      "run.json": "c93f6bd8ec02f9cd52c0f0ce47f2d70432440aa1758a46857ba45cd6af03f76a",
+      "metrics.json": "564910637ac910cb4993cfb5b46669a5a837fb26233ad1c5ce4a6468558e026f",
+      "rounds.jsonl.gz": "b5dec3561e64e7f663b1dc10ff7561d357edb459e60536d47518cec2b7c27b0f"
+    },
+    "m30_l3_c6_free_s4104_share": {
+      "jobs.json": "518176390f1ad1ef85af68f57c5447ec8c9f8338f0ccc174bea7a1e5f9d1ba00",
+      "run.json": "49a11da862b8e6a8f839d835586865b1627ba3522e7e600d557fa67f2b487c98",
+      "metrics.json": "d5e33b57aaa2bf3c11f32569d3cbe025656cded93e2f92e7b78ba5bc154e035d",
+      "rounds.jsonl.gz": "ed13cb864e56e7a7cd7592b9c930a91a0e47d2f61a9c342617d18d737751fbeb"
+    },
+    "m30_l3_c6_s4104_native": {
+      "jobs.json": "c2940b72b2439a6357441da76cd736defb0595acf005485d7d44fd11ed4ae196",
+      "run.json": "1579d0cb2bfebad2a04ff3fd73b9ff1111c694686235b296ac2da53f17531c84",
+      "metrics.json": "f348ade24024deabf73c273828a651a8706799865cc35b0a8a8232029f440e1e",
+      "rounds.jsonl.gz": "0b1f8179c905e029ce0b466d14b5c6ff3b3e2b01417530f9fb831600e3d09099"
+    },
+    "m30_l3_c6_s4104_compact": {
+      "jobs.json": "526bce9cf77fdc4b36a9ed072407ff71af7a4f0ebdde8fa245623295e32d25ce",
+      "run.json": "3deb15bc72550e3e7915edad32ea18875e64f90fd1a3b55d3dbdaa51ff1358fe",
+      "metrics.json": "47cd420e0420df161dd0a970f259a9cb6b5aca1a23db1acbff72eb4829903091",
+      "rounds.jsonl.gz": "f4ce931ac7ad9ea17f049b1735026ab9e8349c4faeb029a4c073a1db60ed4443"
+    }
+  },
+  "runs": 12,
+  "jobs": 3840,
+  "rounds": 2709,
+  "budget_violations": 0,
+  "rate_mismatches": 0,
+  "csv_sha256": "4b1b26881ab20a64fbdf93186565ed55c0a58cc424779b70d38f7ff6da09e33d",
+  "control_audit_sha256": "8593ab4a0e5b2a9d3a2fd7c1a14b17c55932571fcbf6a3a8ab5e0b2e95b64d6e",
+  "auditors": {
+    "task4_0_audit": "590ee7c964f09f33eea429b665db1566364b92bf1d8bc1c86d3b5632df38f271",
+    "task3_9_audit": "e8cb900c3235f9eefc3362238ced51c58fc4838696b266e0853d63427cb2eb86",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0",
+    "task3_8_audit": "a4e1244ab254f62d220f4ab6f2d1e0ba6a101002457960608639adbd8056b1a7",
+    "task3_2_audit": "dbff774fdc47b1de2af72ec8cab4a6d35515166a36e7d51a704baf57ec451586",
+    "task3_1_audit": "f68194129b27ec782115d1a3e3eb026f5d60ee27237751c569c22c825f47599d"
+  }
+}

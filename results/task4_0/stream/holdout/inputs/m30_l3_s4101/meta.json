@@ -1,0 +1,90 @@
+{
+  "scenario": "m30_l3",
+  "mix": 30,
+  "load": 3,
+  "seed": 4101,
+  "jobs": 320,
+  "rounds": 39,
+  "cost_gpu_ms": 4389192189,
+  "realized_load": 2.9308174338942306,
+  "reference_fallback": 36,
+  "source_begin": 5888,
+  "source_end_exclusive": 6208,
+  "source_seeds": [
+    4001,
+    4002
+  ],
+  "source_trace_sha256": [
+    "edf35bee9791f134fb7572efccaf9732c78c1ee7f30c8172ece4b477bd75b3e3",
+    "f6fde1ec7fdfb000a4a45dc7f06c2616fd66704fb6bb18807fa60800737065d1"
+  ],
+  "source_labels_sha256": [
+    "b7f7ce7b68b49ae4039ac0bda2c04bf758747e6d19b9adc9645acca1edaf5be3",
+    "874cee421cf8c30b02417efe9dbe2a87665efb99018d9d347d314936973b608c"
+  ],
+  "source_raw_sha256": [
+    "357383c638a0dbf1d28dab41d58c5f6d4e8076960568bbe3ce6779b44e652ef1",
+    "760a4d978e7473e5e622eeef969c6f502ee3fade435d5466e4d35d710d3e5ca6"
+  ],
+  "tick_first": 1751250,
+  "tick_last": 1781406,
+  "arrival_counts": [
+    9,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9,
+    8,
+    8,
+    8,
+    8,
+    9
+  ],
+  "trace_sha256": "de4432c570207f261371a68b1c7c74d9a4fee2aebc902377969a8531d38f7176",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "460aad50b61d201bbe25c5cb2a243ce716396b943ea5460bddcee07b6a7cbf0e",
+  "cards": {
+    "4": 96,
+    "2": 128,
+    "1": 96
+  },
+  "models": {
+    "bert__760M": 80,
+    "moe__690M": 160,
+    "wide_resnet__500M": 80
+  },
+  "templates": {
+    "low_sensitivity": 160,
+    "cpu_cache_sensitive": 80,
+    "cpu_sensitive": 80
+  }
+}

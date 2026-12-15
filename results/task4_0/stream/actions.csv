@@ -1,0 +1,4 @@
+mix,policy,slot_charge_s,slot_reconfig_s,slot_reconfigs,slot_swap_skips,slot_decisions,cpu_changed_job_rounds,ram_changed_job_rounds,slot_job_rounds,positive_gpu_trials,nonproductive_trials,preview_candidates,preview_node_plans,arrival_batches,reordered_batches,first_proposals,first_accepted,fit_multiple,fit_changed,targets,hits,fallback_gpu_rounds,slot_gpu_rounds,unrated_trials,unsupported_candidates,rounds,mean_scheduler_and_quota_ms,fallback_pct
+30,share,71340,51940,3265,0,654,0,0,71664,0,0,0,0,0,0,0,0,0,0,0,0,12312,92663,0,0,887,261.4715133037412,13.28685667418495
+30,native,73880,54260,3221,0,614,32683,108,65041,55933,23451,0,0,0,0,0,0,897,456,55953,27018,13528,86432,0,0,901,422.87424206384844,15.651610514624213
+30,compact,76260,56710,3316,0,593,29262,79,61970,86428,47201,11361,220876,183,183,178,178,830,211,54333,31653,14968,84465,0,0,921,387.3937166104827,17.720949505712426

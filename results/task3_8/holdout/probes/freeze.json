@@ -1,0 +1,51 @@
+{
+  "primary": {
+    "mix": 90,
+    "load": 3,
+    "cpu": 6,
+    "policy": "staged",
+    "control": "share",
+    "strict_goal_pct": 20
+  },
+  "holdout_sha256": "0ba4c0b6b2bb84cad1b099b9d66b12deebe71e13f5dbcfef942583aac57aa2d7",
+  "modules": {
+    "task3_8_matrix": "3ff0111e7f2f60ac07799d997bc2f6bffd6fa4b3763e653cc0232687f0f54dd2",
+    "task3_8_run": "cd0ba5a5eb7a8cce937ec7a60b8a028a5465350c35c74266a24d61ab9f67d61f",
+    "task3_8_plan": "78a0309104b163c8016dbe3f1ca05ecb375f534bb21baed4e0c1bd9434c1c8e8",
+    "task2_9_simulate": "799e9ecfc7fc488ea30de99eb3cf4370032d5b37a7d13002c1b5a806341f6244",
+    "task3_8_validation": "afca6649fd3656c1694a5144c6914fec3984a51e8c007b684fbd01d24870e4e5",
+    "task3_8_holdout": "f4d2657e90eee86b7a1582b8e65097e95fbafc08ec1be8e6236ebb03eb9bb7b0",
+    "task3_2_allocate": "dd7ac43bbbbe4054f2b47e3ecdd4eec541b1236c0e4ca0d899ff3457482afb2f"
+  },
+  "oracle": {
+    "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+    "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+    "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+    "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+    "query_sha256": "d7881bbc41c6c83aaacefcb27ba0ad5835eeff60f29add65df2c226f55f60f37",
+    "trace_hashes": {
+      "philly": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+      "helios": "4fa14ca2552d45e8d2c6d14dc43a815d9c1628b835f0f0319c1cc48e4a7eda47",
+      "pai": "32cbcfaf01ebbc68aae25b84a06b8a43b5f7db99fe415f3944e3224eadeff6a6"
+    },
+    "gpu_rates_sha256": "2dc07a9858eb618a8e48cbb08e7ca1b94341a6258c3bbdbf13cade1151f5a481",
+    "models": 37,
+    "entries": 771,
+    "old_models": 35,
+    "old_entries": 760,
+    "added_models": [
+      "wide_resnet_2B_1024",
+      "wide_resnet_4B_1024"
+    ]
+  },
+  "main_sha256": "b9403975c58841299c82a4e8e98644bdd2ce6ef402b7988dcbf2e9606638ef89",
+  "cells": 80,
+  "policies": [
+    "staged",
+    "staged_cpu",
+    "joint",
+    "shared",
+    "gpu"
+  ],
+  "protocol_sha256": "255e0811c72c8dcf9981d5e5e3eb2047d02713a1e5d1fb725d6efc0b742050d2"
+}

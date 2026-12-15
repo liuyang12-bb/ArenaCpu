@@ -1,0 +1,22 @@
+{
+  "jobs": 160,
+  "mean_jct_s": 11325.0,
+  "p95_jct_s": 19500,
+  "mean_queue_s": 438.75,
+  "makespan_s": 23400,
+  "queued": 43,
+  "changes": 1302,
+  "stop_reason": "drained",
+  "rounds": 78,
+  "submitted": 160,
+  "completed": 160,
+  "charge_s": 22370,
+  "gpu_rounds_by_lookup": {
+    "native_fallback": 1696,
+    "exact": 7606
+  },
+  "schedule_total_wall_s": 3.0631166999810375,
+  "schedule_mean_wall_s": 0.039270726922833815,
+  "p95_queue_s": 2400,
+  "max_queue_s": 2700
+}

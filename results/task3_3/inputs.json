@@ -1,0 +1,158 @@
+{
+  "excluded_philly_jobs": 986,
+  "traces": {
+    "philly": {
+      "file": "simulate_trace_philly.csv",
+      "sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+      "first_round": 2000,
+      "end_exclusive": 5716,
+      "origin_s": 2545645,
+      "local_middle": [
+        929,
+        2787
+      ],
+      "cohorts": {
+        "warmup": 100,
+        "middle": 550,
+        "background": 302
+      },
+      "jobs": 952,
+      "first_alias": "job_0987",
+      "last_alias": "job_1938",
+      "raw_id_set_sha256": "1c76e07eaa55c0ed97deada1d596c82de17b0ce49045a778abec0b889ce59a6e",
+      "inversions": 0,
+      "jobs_delayed_by_reader": 0,
+      "max_delay_rounds": 0,
+      "iteration_range": [
+        119,
+        3053729
+      ],
+      "median_reference_seconds": 87180.93,
+      "template_model_families": {
+        "moe": 597,
+        "wide_resnet": 127,
+        "bert": 228
+      },
+      "requested_gpus": {
+        "4": 334,
+        "2": 133,
+        "8": 335,
+        "16": 100,
+        "1": 50
+      },
+      "requested_types": {
+        "a40": 386,
+        "a100": 183,
+        "a10": 231,
+        "v100": 152
+      },
+      "direct_references": 920,
+      "native_fallback_references": 32
+    },
+    "helios": {
+      "file": "simulate_trace_venus.csv",
+      "sha256": "4fa14ca2552d45e8d2c6d14dc43a815d9c1628b835f0f0319c1cc48e4a7eda47",
+      "first_round": 0,
+      "end_exclusive": 282,
+      "origin_s": 1591029055,
+      "local_middle": [
+        70,
+        212
+      ],
+      "cohorts": {
+        "warmup": 59,
+        "middle": 238,
+        "background": 141
+      },
+      "jobs": 438,
+      "first_alias": "job_001",
+      "last_alias": "job_438",
+      "raw_id_set_sha256": "76c180945b28d5983a3bc9b605ad93939a8bac48037e689327e4c597e24ee219",
+      "inversions": 0,
+      "jobs_delayed_by_reader": 0,
+      "max_delay_rounds": 0,
+      "iteration_range": [
+        405,
+        1997
+      ],
+      "median_reference_seconds": 9030.9475,
+      "template_model_families": {
+        "wide_resnet": 74,
+        "bert": 85,
+        "moe": 279
+      },
+      "requested_gpus": {
+        "16": 47,
+        "2": 73,
+        "8": 135,
+        "4": 170,
+        "1": 13
+      },
+      "requested_types": {
+        "a40": 188,
+        "v100": 78,
+        "a100": 78,
+        "a10": 94
+      },
+      "direct_references": 422,
+      "native_fallback_references": 16
+    },
+    "pai": {
+      "file": "simulate_trace_pai.csv",
+      "sha256": "32cbcfaf01ebbc68aae25b84a06b8a43b5f7db99fe415f3944e3224eadeff6a6",
+      "first_round": 0,
+      "end_exclusive": 327,
+      "origin_s": 1750472,
+      "local_middle": [
+        81,
+        246
+      ],
+      "cohorts": {
+        "warmup": 15,
+        "middle": 106,
+        "background": 4
+      },
+      "jobs": 125,
+      "first_alias": "job_001",
+      "last_alias": "job_125",
+      "raw_id_set_sha256": "56225e6d9bfcb75a51d98789ef2e01d3aa10f5ef3c3acaab0506870caf367827",
+      "inversions": 9,
+      "jobs_delayed_by_reader": 6,
+      "max_delay_rounds": 2,
+      "iteration_range": [
+        215,
+        999
+      ],
+      "median_reference_seconds": 4743.7390000000005,
+      "template_model_families": {
+        "wide_resnet": 21,
+        "moe": 81,
+        "bert": 23
+      },
+      "requested_gpus": {
+        "2": 19,
+        "4": 56,
+        "8": 28,
+        "16": 14,
+        "1": 8
+      },
+      "requested_types": {
+        "a10": 34,
+        "v100": 25,
+        "a100": 20,
+        "a40": 46
+      },
+      "direct_references": 119,
+      "native_fallback_references": 6
+    }
+  },
+  "held_out_jobs": 1515,
+  "shared_ids": {
+    "excluded_philly_prefix/philly": 0,
+    "excluded_philly_prefix/helios": 0,
+    "excluded_philly_prefix/pai": 0,
+    "philly/helios": 0,
+    "philly/pai": 0,
+    "helios/pai": 0
+  }
+}

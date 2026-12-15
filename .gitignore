@@ -8,4 +8,5 @@ results/task2_9/runs/
 results/task3_[0-3]/**/runs/
 results/task3_0/analysis/**/scores.jsonl.gz
 results/task3_0/failed/
+results/task3_0/controls/*/*.log
 results/task3_4/**/transitions.jsonl.gz

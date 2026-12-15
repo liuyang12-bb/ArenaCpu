@@ -1,0 +1,2786 @@
+{
+  "method": "One observation per applied upgrade step that changed beneficiary vs Arena on that same state. Count consecutive 300 s execution intervals with identical node aliases and GPU counts per node, starting from the final snapshot of the decision round. Zero means overridden before execution. Physical GPU slots, host shares and speed changes are not compared. Repeated decisions can involve the same job. Scope uses the decision round, without truncating follow-up. Busy is the subset of submission rounds in [960,1440). Counts are descriptive, not independent.",
+  "skipped_incomplete": [],
+  "runs": [
+    {
+      "run": "r1440_c3_s2901_gpu_norm",
+      "policy": "gpu_norm",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 803,
+          "zero": 123,
+          "at_least_1": 680,
+          "at_least_5": 626,
+          "at_least_20": 503,
+          "median_rounds": 45,
+          "end_reasons": {
+            "finished": 279,
+            "overwritten": 123,
+            "relocated_or_resized": 401
+          }
+        },
+        "submission": {
+          "changed_steps": 492,
+          "zero": 97,
+          "at_least_1": 395,
+          "at_least_5": 345,
+          "at_least_20": 243,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 130,
+            "overwritten": 97,
+            "relocated_or_resized": 265
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 70,
+          "zero": 3,
+          "at_least_1": 67,
+          "at_least_5": 56,
+          "at_least_20": 30,
+          "median_rounds": 15.0,
+          "end_reasons": {
+            "finished": 8,
+            "overwritten": 3,
+            "relocated_or_resized": 59
+          }
+        },
+        "drain": {
+          "changed_steps": 311,
+          "zero": 26,
+          "at_least_1": 285,
+          "at_least_5": 281,
+          "at_least_20": 260,
+          "median_rounds": 257,
+          "end_reasons": {
+            "finished": 149,
+            "overwritten": 26,
+            "relocated_or_resized": 136
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2901_gpu_rank",
+      "policy": "gpu_rank",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 841,
+          "zero": 116,
+          "at_least_1": 725,
+          "at_least_5": 654,
+          "at_least_20": 531,
+          "median_rounds": 44,
+          "end_reasons": {
+            "finished": 280,
+            "overwritten": 116,
+            "relocated_or_resized": 445
+          }
+        },
+        "submission": {
+          "changed_steps": 526,
+          "zero": 92,
+          "at_least_1": 434,
+          "at_least_5": 373,
+          "at_least_20": 270,
+          "median_rounds": 21.0,
+          "end_reasons": {
+            "finished": 137,
+            "overwritten": 92,
+            "relocated_or_resized": 297
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 55,
+          "zero": 6,
+          "at_least_1": 49,
+          "at_least_5": 36,
+          "at_least_20": 22,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 2,
+            "overwritten": 6,
+            "relocated_or_resized": 47
+          }
+        },
+        "drain": {
+          "changed_steps": 315,
+          "zero": 24,
+          "at_least_1": 291,
+          "at_least_5": 281,
+          "at_least_20": 261,
+          "median_rounds": 286,
+          "end_reasons": {
+            "finished": 143,
+            "overwritten": 24,
+            "relocated_or_resized": 148
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2901_host_aware",
+      "policy": "host_aware",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 829,
+          "zero": 219,
+          "at_least_1": 610,
+          "at_least_5": 546,
+          "at_least_20": 426,
+          "median_rounds": 21,
+          "end_reasons": {
+            "finished": 317,
+            "overwritten": 219,
+            "relocated_or_resized": 293
+          }
+        },
+        "submission": {
+          "changed_steps": 595,
+          "zero": 192,
+          "at_least_1": 403,
+          "at_least_5": 346,
+          "at_least_20": 244,
+          "median_rounds": 10,
+          "end_reasons": {
+            "finished": 175,
+            "overwritten": 192,
+            "relocated_or_resized": 228
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 76,
+          "zero": 5,
+          "at_least_1": 71,
+          "at_least_5": 58,
+          "at_least_20": 34,
+          "median_rounds": 15.5,
+          "end_reasons": {
+            "finished": 7,
+            "overwritten": 5,
+            "relocated_or_resized": 64
+          }
+        },
+        "drain": {
+          "changed_steps": 234,
+          "zero": 27,
+          "at_least_1": 207,
+          "at_least_5": 200,
+          "at_least_20": 182,
+          "median_rounds": 172.5,
+          "end_reasons": {
+            "finished": 142,
+            "overwritten": 27,
+            "relocated_or_resized": 65
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2901_host_rank",
+      "policy": "host_rank",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 1020,
+          "zero": 145,
+          "at_least_1": 875,
+          "at_least_5": 757,
+          "at_least_20": 565,
+          "median_rounds": 31.0,
+          "end_reasons": {
+            "finished": 361,
+            "overwritten": 145,
+            "relocated_or_resized": 514
+          }
+        },
+        "submission": {
+          "changed_steps": 681,
+          "zero": 122,
+          "at_least_1": 559,
+          "at_least_5": 455,
+          "at_least_20": 300,
+          "median_rounds": 14,
+          "end_reasons": {
+            "finished": 193,
+            "overwritten": 122,
+            "relocated_or_resized": 366
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 78,
+          "zero": 7,
+          "at_least_1": 71,
+          "at_least_5": 48,
+          "at_least_20": 27,
+          "median_rounds": 9.0,
+          "end_reasons": {
+            "finished": 6,
+            "overwritten": 7,
+            "relocated_or_resized": 65
+          }
+        },
+        "drain": {
+          "changed_steps": 339,
+          "zero": 23,
+          "at_least_1": 316,
+          "at_least_5": 302,
+          "at_least_20": 265,
+          "median_rounds": 176,
+          "end_reasons": {
+            "finished": 168,
+            "overwritten": 23,
+            "relocated_or_resized": 148
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2901_host_upgrade",
+      "policy": "host_upgrade",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 945,
+          "zero": 219,
+          "at_least_1": 726,
+          "at_least_5": 644,
+          "at_least_20": 487,
+          "median_rounds": 22,
+          "end_reasons": {
+            "finished": 362,
+            "overwritten": 219,
+            "relocated_or_resized": 364
+          }
+        },
+        "submission": {
+          "changed_steps": 728,
+          "zero": 200,
+          "at_least_1": 528,
+          "at_least_5": 453,
+          "at_least_20": 319,
+          "median_rounds": 12.0,
+          "end_reasons": {
+            "finished": 231,
+            "overwritten": 200,
+            "relocated_or_resized": 297
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 78,
+          "zero": 11,
+          "at_least_1": 67,
+          "at_least_5": 50,
+          "at_least_20": 32,
+          "median_rounds": 11.0,
+          "end_reasons": {
+            "finished": 7,
+            "overwritten": 11,
+            "relocated_or_resized": 60
+          }
+        },
+        "drain": {
+          "changed_steps": 217,
+          "zero": 19,
+          "at_least_1": 198,
+          "at_least_5": 191,
+          "at_least_20": 168,
+          "median_rounds": 175,
+          "end_reasons": {
+            "finished": 131,
+            "overwritten": 19,
+            "relocated_or_resized": 67
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2901_idle",
+      "policy": "idle",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 137,
+          "zero": 100,
+          "at_least_1": 37,
+          "at_least_5": 33,
+          "at_least_20": 18,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 100,
+            "relocated_or_resized": 36
+          }
+        },
+        "submission": {
+          "changed_steps": 104,
+          "zero": 75,
+          "at_least_1": 29,
+          "at_least_5": 26,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 75,
+            "relocated_or_resized": 28
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 13,
+          "zero": 10,
+          "at_least_1": 3,
+          "at_least_5": 2,
+          "at_least_20": 1,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 3
+          }
+        },
+        "drain": {
+          "changed_steps": 33,
+          "zero": 25,
+          "at_least_1": 8,
+          "at_least_5": 7,
+          "at_least_20": 6,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 25,
+            "relocated_or_resized": 8
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2902_host_aware",
+      "policy": "host_aware",
+      "cpu": 3,
+      "seed": 2902,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 883,
+          "zero": 207,
+          "at_least_1": 676,
+          "at_least_5": 566,
+          "at_least_20": 430,
+          "median_rounds": 18,
+          "end_reasons": {
+            "finished": 308,
+            "overwritten": 207,
+            "relocated_or_resized": 368
+          }
+        },
+        "submission": {
+          "changed_steps": 745,
+          "zero": 192,
+          "at_least_1": 553,
+          "at_least_5": 451,
+          "at_least_20": 323,
+          "median_rounds": 11,
+          "end_reasons": {
+            "finished": 226,
+            "overwritten": 192,
+            "relocated_or_resized": 327
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 97,
+          "zero": 9,
+          "at_least_1": 88,
+          "at_least_5": 66,
+          "at_least_20": 37,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 14,
+            "overwritten": 9,
+            "relocated_or_resized": 74
+          }
+        },
+        "drain": {
+          "changed_steps": 138,
+          "zero": 15,
+          "at_least_1": 123,
+          "at_least_5": 115,
+          "at_least_20": 107,
+          "median_rounds": 300.5,
+          "end_reasons": {
+            "finished": 82,
+            "overwritten": 15,
+            "relocated_or_resized": 41
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2902_host_rank",
+      "policy": "host_rank",
+      "cpu": 3,
+      "seed": 2902,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 1039,
+          "zero": 167,
+          "at_least_1": 872,
+          "at_least_5": 770,
+          "at_least_20": 586,
+          "median_rounds": 32,
+          "end_reasons": {
+            "finished": 372,
+            "overwritten": 167,
+            "relocated_or_resized": 500
+          }
+        },
+        "submission": {
+          "changed_steps": 674,
+          "zero": 131,
+          "at_least_1": 543,
+          "at_least_5": 458,
+          "at_least_20": 310,
+          "median_rounds": 15.0,
+          "end_reasons": {
+            "finished": 200,
+            "overwritten": 131,
+            "relocated_or_resized": 343
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 109,
+          "zero": 10,
+          "at_least_1": 99,
+          "at_least_5": 82,
+          "at_least_20": 45,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 17,
+            "overwritten": 10,
+            "relocated_or_resized": 82
+          }
+        },
+        "drain": {
+          "changed_steps": 365,
+          "zero": 36,
+          "at_least_1": 329,
+          "at_least_5": 312,
+          "at_least_20": 276,
+          "median_rounds": 164,
+          "end_reasons": {
+            "finished": 172,
+            "overwritten": 36,
+            "relocated_or_resized": 157
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2903_host_aware",
+      "policy": "host_aware",
+      "cpu": 3,
+      "seed": 2903,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 938,
+          "zero": 230,
+          "at_least_1": 708,
+          "at_least_5": 631,
+          "at_least_20": 468,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 350,
+            "overwritten": 230,
+            "relocated_or_resized": 358
+          }
+        },
+        "submission": {
+          "changed_steps": 743,
+          "zero": 201,
+          "at_least_1": 542,
+          "at_least_5": 472,
+          "at_least_20": 326,
+          "median_rounds": 14,
+          "end_reasons": {
+            "finished": 232,
+            "overwritten": 201,
+            "relocated_or_resized": 310
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 110,
+          "zero": 10,
+          "at_least_1": 100,
+          "at_least_5": 81,
+          "at_least_20": 42,
+          "median_rounds": 11.0,
+          "end_reasons": {
+            "finished": 12,
+            "overwritten": 10,
+            "relocated_or_resized": 88
+          }
+        },
+        "drain": {
+          "changed_steps": 195,
+          "zero": 29,
+          "at_least_1": 166,
+          "at_least_5": 159,
+          "at_least_20": 142,
+          "median_rounds": 164,
+          "end_reasons": {
+            "finished": 118,
+            "overwritten": 29,
+            "relocated_or_resized": 48
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c3_s2903_host_rank",
+      "policy": "host_rank",
+      "cpu": 3,
+      "seed": 2903,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 1078,
+          "zero": 178,
+          "at_least_1": 900,
+          "at_least_5": 807,
+          "at_least_20": 618,
+          "median_rounds": 31.0,
+          "end_reasons": {
+            "finished": 379,
+            "overwritten": 178,
+            "relocated_or_resized": 521
+          }
+        },
+        "submission": {
+          "changed_steps": 716,
+          "zero": 130,
+          "at_least_1": 586,
+          "at_least_5": 498,
+          "at_least_20": 337,
+          "median_rounds": 16.0,
+          "end_reasons": {
+            "finished": 208,
+            "overwritten": 130,
+            "relocated_or_resized": 378
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 122,
+          "zero": 10,
+          "at_least_1": 112,
+          "at_least_5": 94,
+          "at_least_20": 52,
+          "median_rounds": 14.5,
+          "end_reasons": {
+            "finished": 18,
+            "overwritten": 10,
+            "relocated_or_resized": 94
+          }
+        },
+        "drain": {
+          "changed_steps": 362,
+          "zero": 48,
+          "at_least_1": 314,
+          "at_least_5": 309,
+          "at_least_20": 281,
+          "median_rounds": 164.5,
+          "end_reasons": {
+            "finished": 171,
+            "overwritten": 48,
+            "relocated_or_resized": 143
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_gpu_norm",
+      "policy": "gpu_norm",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 816,
+          "zero": 117,
+          "at_least_1": 699,
+          "at_least_5": 619,
+          "at_least_20": 465,
+          "median_rounds": 34.0,
+          "end_reasons": {
+            "finished": 286,
+            "overwritten": 117,
+            "relocated_or_resized": 413
+          }
+        },
+        "submission": {
+          "changed_steps": 547,
+          "zero": 105,
+          "at_least_1": 442,
+          "at_least_5": 372,
+          "at_least_20": 242,
+          "median_rounds": 14,
+          "end_reasons": {
+            "finished": 150,
+            "overwritten": 105,
+            "relocated_or_resized": 292
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 119,
+          "zero": 10,
+          "at_least_1": 109,
+          "at_least_5": 85,
+          "at_least_20": 49,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 18,
+            "overwritten": 10,
+            "relocated_or_resized": 91
+          }
+        },
+        "drain": {
+          "changed_steps": 269,
+          "zero": 12,
+          "at_least_1": 257,
+          "at_least_5": 247,
+          "at_least_20": 223,
+          "median_rounds": 297,
+          "end_reasons": {
+            "finished": 136,
+            "overwritten": 12,
+            "relocated_or_resized": 121
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_gpu_rank",
+      "policy": "gpu_rank",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 821,
+          "zero": 125,
+          "at_least_1": 696,
+          "at_least_5": 589,
+          "at_least_20": 458,
+          "median_rounds": 28,
+          "end_reasons": {
+            "finished": 277,
+            "overwritten": 125,
+            "relocated_or_resized": 419
+          }
+        },
+        "submission": {
+          "changed_steps": 536,
+          "zero": 107,
+          "at_least_1": 429,
+          "at_least_5": 348,
+          "at_least_20": 244,
+          "median_rounds": 14.0,
+          "end_reasons": {
+            "finished": 149,
+            "overwritten": 107,
+            "relocated_or_resized": 280
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 110,
+          "zero": 9,
+          "at_least_1": 101,
+          "at_least_5": 74,
+          "at_least_20": 43,
+          "median_rounds": 10.5,
+          "end_reasons": {
+            "finished": 15,
+            "overwritten": 9,
+            "relocated_or_resized": 86
+          }
+        },
+        "drain": {
+          "changed_steps": 285,
+          "zero": 18,
+          "at_least_1": 267,
+          "at_least_5": 241,
+          "at_least_20": 214,
+          "median_rounds": 168,
+          "end_reasons": {
+            "finished": 128,
+            "overwritten": 18,
+            "relocated_or_resized": 139
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_host_aware",
+      "policy": "host_aware",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 1,
+      "scopes": {
+        "all": {
+          "changed_steps": 1090,
+          "zero": 259,
+          "at_least_1": 831,
+          "at_least_5": 715,
+          "at_least_20": 524,
+          "median_rounds": 17.0,
+          "end_reasons": {
+            "finished": 428,
+            "overwritten": 259,
+            "pending": 1,
+            "relocated_or_resized": 402
+          }
+        },
+        "submission": {
+          "changed_steps": 840,
+          "zero": 235,
+          "at_least_1": 605,
+          "at_least_5": 506,
+          "at_least_20": 342,
+          "median_rounds": 11.0,
+          "end_reasons": {
+            "finished": 274,
+            "overwritten": 235,
+            "pending": 1,
+            "relocated_or_resized": 330
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 161,
+          "zero": 22,
+          "at_least_1": 139,
+          "at_least_5": 108,
+          "at_least_20": 69,
+          "median_rounds": 15,
+          "end_reasons": {
+            "finished": 35,
+            "overwritten": 22,
+            "pending": 1,
+            "relocated_or_resized": 103
+          }
+        },
+        "drain": {
+          "changed_steps": 250,
+          "zero": 24,
+          "at_least_1": 226,
+          "at_least_5": 209,
+          "at_least_20": 182,
+          "median_rounds": 135.0,
+          "end_reasons": {
+            "finished": 154,
+            "overwritten": 24,
+            "relocated_or_resized": 72
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_host_rank",
+      "policy": "host_rank",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 998,
+          "zero": 172,
+          "at_least_1": 826,
+          "at_least_5": 708,
+          "at_least_20": 538,
+          "median_rounds": 26.0,
+          "end_reasons": {
+            "finished": 356,
+            "overwritten": 172,
+            "relocated_or_resized": 470
+          }
+        },
+        "submission": {
+          "changed_steps": 691,
+          "zero": 145,
+          "at_least_1": 546,
+          "at_least_5": 446,
+          "at_least_20": 312,
+          "median_rounds": 14,
+          "end_reasons": {
+            "finished": 205,
+            "overwritten": 145,
+            "relocated_or_resized": 341
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 137,
+          "zero": 10,
+          "at_least_1": 127,
+          "at_least_5": 98,
+          "at_least_20": 64,
+          "median_rounds": 16,
+          "end_reasons": {
+            "finished": 26,
+            "overwritten": 10,
+            "relocated_or_resized": 101
+          }
+        },
+        "drain": {
+          "changed_steps": 307,
+          "zero": 27,
+          "at_least_1": 280,
+          "at_least_5": 262,
+          "at_least_20": 226,
+          "median_rounds": 140,
+          "end_reasons": {
+            "finished": 151,
+            "overwritten": 27,
+            "relocated_or_resized": 129
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_host_upgrade",
+      "policy": "host_upgrade",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 1096,
+          "zero": 248,
+          "at_least_1": 848,
+          "at_least_5": 721,
+          "at_least_20": 542,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 432,
+            "overwritten": 248,
+            "relocated_or_resized": 416
+          }
+        },
+        "submission": {
+          "changed_steps": 822,
+          "zero": 231,
+          "at_least_1": 591,
+          "at_least_5": 486,
+          "at_least_20": 335,
+          "median_rounds": 9.0,
+          "end_reasons": {
+            "finished": 268,
+            "overwritten": 231,
+            "relocated_or_resized": 323
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 143,
+          "zero": 13,
+          "at_least_1": 130,
+          "at_least_5": 97,
+          "at_least_20": 50,
+          "median_rounds": 8,
+          "end_reasons": {
+            "finished": 26,
+            "overwritten": 13,
+            "relocated_or_resized": 104
+          }
+        },
+        "drain": {
+          "changed_steps": 274,
+          "zero": 17,
+          "at_least_1": 257,
+          "at_least_5": 235,
+          "at_least_20": 207,
+          "median_rounds": 146.0,
+          "end_reasons": {
+            "finished": 164,
+            "overwritten": 17,
+            "relocated_or_resized": 93
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2901_idle",
+      "policy": "idle",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 157,
+          "zero": 104,
+          "at_least_1": 53,
+          "at_least_5": 41,
+          "at_least_20": 28,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 4,
+            "overwritten": 104,
+            "relocated_or_resized": 49
+          }
+        },
+        "submission": {
+          "changed_steps": 116,
+          "zero": 83,
+          "at_least_1": 33,
+          "at_least_5": 23,
+          "at_least_20": 13,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 3,
+            "overwritten": 83,
+            "relocated_or_resized": 30
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 33,
+          "zero": 23,
+          "at_least_1": 10,
+          "at_least_5": 8,
+          "at_least_20": 7,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 23,
+            "relocated_or_resized": 9
+          }
+        },
+        "drain": {
+          "changed_steps": 41,
+          "zero": 21,
+          "at_least_1": 20,
+          "at_least_5": 18,
+          "at_least_20": 15,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 21,
+            "relocated_or_resized": 19
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2902_host_aware",
+      "policy": "host_aware",
+      "cpu": 6,
+      "seed": 2902,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 1095,
+          "zero": 275,
+          "at_least_1": 820,
+          "at_least_5": 709,
+          "at_least_20": 523,
+          "median_rounds": 17,
+          "end_reasons": {
+            "finished": 432,
+            "overwritten": 275,
+            "relocated_or_resized": 388
+          }
+        },
+        "submission": {
+          "changed_steps": 852,
+          "zero": 258,
+          "at_least_1": 594,
+          "at_least_5": 495,
+          "at_least_20": 338,
+          "median_rounds": 9.0,
+          "end_reasons": {
+            "finished": 280,
+            "overwritten": 258,
+            "relocated_or_resized": 314
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 162,
+          "zero": 13,
+          "at_least_1": 149,
+          "at_least_5": 122,
+          "at_least_20": 73,
+          "median_rounds": 16.0,
+          "end_reasons": {
+            "finished": 36,
+            "overwritten": 13,
+            "relocated_or_resized": 113
+          }
+        },
+        "drain": {
+          "changed_steps": 243,
+          "zero": 17,
+          "at_least_1": 226,
+          "at_least_5": 214,
+          "at_least_20": 185,
+          "median_rounds": 175,
+          "end_reasons": {
+            "finished": 152,
+            "overwritten": 17,
+            "relocated_or_resized": 74
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2902_host_rank",
+      "policy": "host_rank",
+      "cpu": 6,
+      "seed": 2902,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 998,
+          "zero": 165,
+          "at_least_1": 833,
+          "at_least_5": 706,
+          "at_least_20": 529,
+          "median_rounds": 25.0,
+          "end_reasons": {
+            "finished": 389,
+            "overwritten": 165,
+            "relocated_or_resized": 444
+          }
+        },
+        "submission": {
+          "changed_steps": 687,
+          "zero": 146,
+          "at_least_1": 541,
+          "at_least_5": 437,
+          "at_least_20": 295,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 223,
+            "overwritten": 146,
+            "relocated_or_resized": 318
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 149,
+          "zero": 9,
+          "at_least_1": 140,
+          "at_least_5": 111,
+          "at_least_20": 69,
+          "median_rounds": 15,
+          "end_reasons": {
+            "finished": 32,
+            "overwritten": 9,
+            "relocated_or_resized": 108
+          }
+        },
+        "drain": {
+          "changed_steps": 311,
+          "zero": 19,
+          "at_least_1": 292,
+          "at_least_5": 269,
+          "at_least_20": 234,
+          "median_rounds": 197,
+          "end_reasons": {
+            "finished": 166,
+            "overwritten": 19,
+            "relocated_or_resized": 126
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2903_host_aware",
+      "policy": "host_aware",
+      "cpu": 6,
+      "seed": 2903,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 1092,
+          "zero": 263,
+          "at_least_1": 829,
+          "at_least_5": 724,
+          "at_least_20": 533,
+          "median_rounds": 18.0,
+          "end_reasons": {
+            "finished": 433,
+            "overwritten": 263,
+            "relocated_or_resized": 396
+          }
+        },
+        "submission": {
+          "changed_steps": 850,
+          "zero": 250,
+          "at_least_1": 600,
+          "at_least_5": 505,
+          "at_least_20": 349,
+          "median_rounds": 11.0,
+          "end_reasons": {
+            "finished": 283,
+            "overwritten": 250,
+            "relocated_or_resized": 317
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 158,
+          "zero": 20,
+          "at_least_1": 138,
+          "at_least_5": 114,
+          "at_least_20": 75,
+          "median_rounds": 16.0,
+          "end_reasons": {
+            "finished": 33,
+            "overwritten": 20,
+            "relocated_or_resized": 105
+          }
+        },
+        "drain": {
+          "changed_steps": 242,
+          "zero": 13,
+          "at_least_1": 229,
+          "at_least_5": 219,
+          "at_least_20": 184,
+          "median_rounds": 197.0,
+          "end_reasons": {
+            "finished": 150,
+            "overwritten": 13,
+            "relocated_or_resized": 79
+          }
+        }
+      }
+    },
+    {
+      "run": "r1440_c6_s2903_host_rank",
+      "policy": "host_rank",
+      "cpu": 6,
+      "seed": 2903,
+      "submission_rounds": 1440,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 986,
+          "zero": 164,
+          "at_least_1": 822,
+          "at_least_5": 696,
+          "at_least_20": 524,
+          "median_rounds": 24.0,
+          "end_reasons": {
+            "finished": 385,
+            "overwritten": 164,
+            "relocated_or_resized": 437
+          }
+        },
+        "submission": {
+          "changed_steps": 694,
+          "zero": 144,
+          "at_least_1": 550,
+          "at_least_5": 442,
+          "at_least_20": 303,
+          "median_rounds": 12.5,
+          "end_reasons": {
+            "finished": 229,
+            "overwritten": 144,
+            "relocated_or_resized": 321
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 159,
+          "zero": 15,
+          "at_least_1": 144,
+          "at_least_5": 117,
+          "at_least_20": 76,
+          "median_rounds": 16,
+          "end_reasons": {
+            "finished": 39,
+            "overwritten": 15,
+            "relocated_or_resized": 105
+          }
+        },
+        "drain": {
+          "changed_steps": 292,
+          "zero": 20,
+          "at_least_1": 272,
+          "at_least_5": 254,
+          "at_least_20": 221,
+          "median_rounds": 207.5,
+          "end_reasons": {
+            "finished": 156,
+            "overwritten": 20,
+            "relocated_or_resized": 116
+          }
+        }
+      }
+    },
+    {
+      "run": "r240_c3_s2901_gpu_norm",
+      "policy": "gpu_norm",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 34,
+          "zero": 22,
+          "at_least_1": 12,
+          "at_least_5": 12,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 11,
+            "overwritten": 22,
+            "relocated_or_resized": 1
+          }
+        },
+        "submission": {
+          "changed_steps": 34,
+          "zero": 22,
+          "at_least_1": 12,
+          "at_least_5": 12,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 11,
+            "overwritten": 22,
+            "relocated_or_resized": 1
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c3_s2901_host_aware",
+      "policy": "host_aware",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 47,
+          "zero": 33,
+          "at_least_1": 14,
+          "at_least_5": 14,
+          "at_least_20": 14,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 14,
+            "overwritten": 33
+          }
+        },
+        "submission": {
+          "changed_steps": 47,
+          "zero": 33,
+          "at_least_1": 14,
+          "at_least_5": 14,
+          "at_least_20": 14,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 14,
+            "overwritten": 33
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c3_s2901_host_rank",
+      "policy": "host_rank",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 56,
+          "zero": 32,
+          "at_least_1": 24,
+          "at_least_5": 23,
+          "at_least_20": 23,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 21,
+            "overwritten": 32,
+            "relocated_or_resized": 3
+          }
+        },
+        "submission": {
+          "changed_steps": 55,
+          "zero": 32,
+          "at_least_1": 23,
+          "at_least_5": 22,
+          "at_least_20": 22,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 3
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 1,
+          "zero": 0,
+          "at_least_1": 1,
+          "at_least_5": 1,
+          "at_least_20": 1,
+          "median_rounds": 262,
+          "end_reasons": {
+            "finished": 1
+          }
+        }
+      }
+    },
+    {
+      "run": "r240_c3_s2901_idle",
+      "policy": "idle",
+      "cpu": 3,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 12,
+          "zero": 10,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 12,
+          "zero": 10,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c6_s2901_gpu_norm",
+      "policy": "gpu_norm",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 31,
+          "zero": 22,
+          "at_least_1": 9,
+          "at_least_5": 9,
+          "at_least_20": 9,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 9,
+            "overwritten": 22
+          }
+        },
+        "submission": {
+          "changed_steps": 31,
+          "zero": 22,
+          "at_least_1": 9,
+          "at_least_5": 9,
+          "at_least_20": 9,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 9,
+            "overwritten": 22
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c6_s2901_host_aware",
+      "policy": "host_aware",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 85,
+          "zero": 52,
+          "at_least_1": 33,
+          "at_least_5": 32,
+          "at_least_20": 30,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 32,
+            "overwritten": 52,
+            "relocated_or_resized": 1
+          }
+        },
+        "submission": {
+          "changed_steps": 85,
+          "zero": 52,
+          "at_least_1": 33,
+          "at_least_5": 32,
+          "at_least_20": 30,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 32,
+            "overwritten": 52,
+            "relocated_or_resized": 1
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c6_s2901_host_rank",
+      "policy": "host_rank",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 54,
+          "zero": 32,
+          "at_least_1": 22,
+          "at_least_5": 21,
+          "at_least_20": 21,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 54,
+          "zero": 32,
+          "at_least_1": 22,
+          "at_least_5": 21,
+          "at_least_20": 21,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "run": "r240_c6_s2901_idle",
+      "policy": "idle",
+      "cpu": 6,
+      "seed": 2901,
+      "submission_rounds": 240,
+      "swap_exceptions": 0,
+      "scopes": {
+        "all": {
+          "changed_steps": 11,
+          "zero": 9,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 9,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 11,
+          "zero": 9,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 9,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    }
+  ],
+  "pooled_steps": [
+    {
+      "submission_rounds": 240,
+      "policy": "gpu_norm",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 34,
+          "zero": 22,
+          "at_least_1": 12,
+          "at_least_5": 12,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 11,
+            "overwritten": 22,
+            "relocated_or_resized": 1
+          }
+        },
+        "submission": {
+          "changed_steps": 34,
+          "zero": 22,
+          "at_least_1": 12,
+          "at_least_5": 12,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 11,
+            "overwritten": 22,
+            "relocated_or_resized": 1
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "gpu_norm",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 31,
+          "zero": 22,
+          "at_least_1": 9,
+          "at_least_5": 9,
+          "at_least_20": 9,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 9,
+            "overwritten": 22
+          }
+        },
+        "submission": {
+          "changed_steps": 31,
+          "zero": 22,
+          "at_least_1": 9,
+          "at_least_5": 9,
+          "at_least_20": 9,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 9,
+            "overwritten": 22
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "host_aware",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 47,
+          "zero": 33,
+          "at_least_1": 14,
+          "at_least_5": 14,
+          "at_least_20": 14,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 14,
+            "overwritten": 33
+          }
+        },
+        "submission": {
+          "changed_steps": 47,
+          "zero": 33,
+          "at_least_1": 14,
+          "at_least_5": 14,
+          "at_least_20": 14,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 14,
+            "overwritten": 33
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "host_aware",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 85,
+          "zero": 52,
+          "at_least_1": 33,
+          "at_least_5": 32,
+          "at_least_20": 30,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 32,
+            "overwritten": 52,
+            "relocated_or_resized": 1
+          }
+        },
+        "submission": {
+          "changed_steps": 85,
+          "zero": 52,
+          "at_least_1": 33,
+          "at_least_5": 32,
+          "at_least_20": 30,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 32,
+            "overwritten": 52,
+            "relocated_or_resized": 1
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "host_rank",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 56,
+          "zero": 32,
+          "at_least_1": 24,
+          "at_least_5": 23,
+          "at_least_20": 23,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 21,
+            "overwritten": 32,
+            "relocated_or_resized": 3
+          }
+        },
+        "submission": {
+          "changed_steps": 55,
+          "zero": 32,
+          "at_least_1": 23,
+          "at_least_5": 22,
+          "at_least_20": 22,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 3
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 1,
+          "zero": 0,
+          "at_least_1": 1,
+          "at_least_5": 1,
+          "at_least_20": 1,
+          "median_rounds": 262,
+          "end_reasons": {
+            "finished": 1
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "host_rank",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 54,
+          "zero": 32,
+          "at_least_1": 22,
+          "at_least_5": 21,
+          "at_least_20": 21,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 54,
+          "zero": 32,
+          "at_least_1": 22,
+          "at_least_5": 21,
+          "at_least_20": 21,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 20,
+            "overwritten": 32,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "idle",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 12,
+          "zero": 10,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 12,
+          "zero": 10,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 240,
+      "policy": "idle",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 11,
+          "zero": 9,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 9,
+            "relocated_or_resized": 2
+          }
+        },
+        "submission": {
+          "changed_steps": 11,
+          "zero": 9,
+          "at_least_1": 2,
+          "at_least_5": 1,
+          "at_least_20": 0,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 9,
+            "relocated_or_resized": 2
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        },
+        "drain": {
+          "changed_steps": 0,
+          "zero": 0,
+          "at_least_1": 0,
+          "at_least_5": 0,
+          "at_least_20": 0,
+          "median_rounds": null,
+          "end_reasons": {}
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "gpu_norm",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 803,
+          "zero": 123,
+          "at_least_1": 680,
+          "at_least_5": 626,
+          "at_least_20": 503,
+          "median_rounds": 45,
+          "end_reasons": {
+            "finished": 279,
+            "overwritten": 123,
+            "relocated_or_resized": 401
+          }
+        },
+        "submission": {
+          "changed_steps": 492,
+          "zero": 97,
+          "at_least_1": 395,
+          "at_least_5": 345,
+          "at_least_20": 243,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 130,
+            "overwritten": 97,
+            "relocated_or_resized": 265
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 70,
+          "zero": 3,
+          "at_least_1": 67,
+          "at_least_5": 56,
+          "at_least_20": 30,
+          "median_rounds": 15.0,
+          "end_reasons": {
+            "finished": 8,
+            "overwritten": 3,
+            "relocated_or_resized": 59
+          }
+        },
+        "drain": {
+          "changed_steps": 311,
+          "zero": 26,
+          "at_least_1": 285,
+          "at_least_5": 281,
+          "at_least_20": 260,
+          "median_rounds": 257,
+          "end_reasons": {
+            "finished": 149,
+            "overwritten": 26,
+            "relocated_or_resized": 136
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "gpu_norm",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 816,
+          "zero": 117,
+          "at_least_1": 699,
+          "at_least_5": 619,
+          "at_least_20": 465,
+          "median_rounds": 34.0,
+          "end_reasons": {
+            "finished": 286,
+            "overwritten": 117,
+            "relocated_or_resized": 413
+          }
+        },
+        "submission": {
+          "changed_steps": 547,
+          "zero": 105,
+          "at_least_1": 442,
+          "at_least_5": 372,
+          "at_least_20": 242,
+          "median_rounds": 14,
+          "end_reasons": {
+            "finished": 150,
+            "overwritten": 105,
+            "relocated_or_resized": 292
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 119,
+          "zero": 10,
+          "at_least_1": 109,
+          "at_least_5": 85,
+          "at_least_20": 49,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 18,
+            "overwritten": 10,
+            "relocated_or_resized": 91
+          }
+        },
+        "drain": {
+          "changed_steps": 269,
+          "zero": 12,
+          "at_least_1": 257,
+          "at_least_5": 247,
+          "at_least_20": 223,
+          "median_rounds": 297,
+          "end_reasons": {
+            "finished": 136,
+            "overwritten": 12,
+            "relocated_or_resized": 121
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "gpu_rank",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 841,
+          "zero": 116,
+          "at_least_1": 725,
+          "at_least_5": 654,
+          "at_least_20": 531,
+          "median_rounds": 44,
+          "end_reasons": {
+            "finished": 280,
+            "overwritten": 116,
+            "relocated_or_resized": 445
+          }
+        },
+        "submission": {
+          "changed_steps": 526,
+          "zero": 92,
+          "at_least_1": 434,
+          "at_least_5": 373,
+          "at_least_20": 270,
+          "median_rounds": 21.0,
+          "end_reasons": {
+            "finished": 137,
+            "overwritten": 92,
+            "relocated_or_resized": 297
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 55,
+          "zero": 6,
+          "at_least_1": 49,
+          "at_least_5": 36,
+          "at_least_20": 22,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 2,
+            "overwritten": 6,
+            "relocated_or_resized": 47
+          }
+        },
+        "drain": {
+          "changed_steps": 315,
+          "zero": 24,
+          "at_least_1": 291,
+          "at_least_5": 281,
+          "at_least_20": 261,
+          "median_rounds": 286,
+          "end_reasons": {
+            "finished": 143,
+            "overwritten": 24,
+            "relocated_or_resized": 148
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "gpu_rank",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 821,
+          "zero": 125,
+          "at_least_1": 696,
+          "at_least_5": 589,
+          "at_least_20": 458,
+          "median_rounds": 28,
+          "end_reasons": {
+            "finished": 277,
+            "overwritten": 125,
+            "relocated_or_resized": 419
+          }
+        },
+        "submission": {
+          "changed_steps": 536,
+          "zero": 107,
+          "at_least_1": 429,
+          "at_least_5": 348,
+          "at_least_20": 244,
+          "median_rounds": 14.0,
+          "end_reasons": {
+            "finished": 149,
+            "overwritten": 107,
+            "relocated_or_resized": 280
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 110,
+          "zero": 9,
+          "at_least_1": 101,
+          "at_least_5": 74,
+          "at_least_20": 43,
+          "median_rounds": 10.5,
+          "end_reasons": {
+            "finished": 15,
+            "overwritten": 9,
+            "relocated_or_resized": 86
+          }
+        },
+        "drain": {
+          "changed_steps": 285,
+          "zero": 18,
+          "at_least_1": 267,
+          "at_least_5": 241,
+          "at_least_20": 214,
+          "median_rounds": 168,
+          "end_reasons": {
+            "finished": 128,
+            "overwritten": 18,
+            "relocated_or_resized": 139
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_aware",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 2650,
+          "zero": 656,
+          "at_least_1": 1994,
+          "at_least_5": 1743,
+          "at_least_20": 1324,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 975,
+            "overwritten": 656,
+            "relocated_or_resized": 1019
+          }
+        },
+        "submission": {
+          "changed_steps": 2083,
+          "zero": 585,
+          "at_least_1": 1498,
+          "at_least_5": 1269,
+          "at_least_20": 893,
+          "median_rounds": 11,
+          "end_reasons": {
+            "finished": 633,
+            "overwritten": 585,
+            "relocated_or_resized": 865
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 283,
+          "zero": 24,
+          "at_least_1": 259,
+          "at_least_5": 205,
+          "at_least_20": 113,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 33,
+            "overwritten": 24,
+            "relocated_or_resized": 226
+          }
+        },
+        "drain": {
+          "changed_steps": 567,
+          "zero": 71,
+          "at_least_1": 496,
+          "at_least_5": 474,
+          "at_least_20": 431,
+          "median_rounds": 199,
+          "end_reasons": {
+            "finished": 342,
+            "overwritten": 71,
+            "relocated_or_resized": 154
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_aware",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 3277,
+          "zero": 797,
+          "at_least_1": 2480,
+          "at_least_5": 2148,
+          "at_least_20": 1580,
+          "median_rounds": 17,
+          "end_reasons": {
+            "finished": 1293,
+            "overwritten": 797,
+            "pending": 1,
+            "relocated_or_resized": 1186
+          }
+        },
+        "submission": {
+          "changed_steps": 2542,
+          "zero": 743,
+          "at_least_1": 1799,
+          "at_least_5": 1506,
+          "at_least_20": 1029,
+          "median_rounds": 10.0,
+          "end_reasons": {
+            "finished": 837,
+            "overwritten": 743,
+            "pending": 1,
+            "relocated_or_resized": 961
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 481,
+          "zero": 55,
+          "at_least_1": 426,
+          "at_least_5": 344,
+          "at_least_20": 217,
+          "median_rounds": 15,
+          "end_reasons": {
+            "finished": 104,
+            "overwritten": 55,
+            "pending": 1,
+            "relocated_or_resized": 321
+          }
+        },
+        "drain": {
+          "changed_steps": 735,
+          "zero": 54,
+          "at_least_1": 681,
+          "at_least_5": 642,
+          "at_least_20": 551,
+          "median_rounds": 168,
+          "end_reasons": {
+            "finished": 456,
+            "overwritten": 54,
+            "relocated_or_resized": 225
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_rank",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 3137,
+          "zero": 490,
+          "at_least_1": 2647,
+          "at_least_5": 2334,
+          "at_least_20": 1769,
+          "median_rounds": 32,
+          "end_reasons": {
+            "finished": 1112,
+            "overwritten": 490,
+            "relocated_or_resized": 1535
+          }
+        },
+        "submission": {
+          "changed_steps": 2071,
+          "zero": 383,
+          "at_least_1": 1688,
+          "at_least_5": 1411,
+          "at_least_20": 947,
+          "median_rounds": 15,
+          "end_reasons": {
+            "finished": 601,
+            "overwritten": 383,
+            "relocated_or_resized": 1087
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 309,
+          "zero": 27,
+          "at_least_1": 282,
+          "at_least_5": 224,
+          "at_least_20": 124,
+          "median_rounds": 12,
+          "end_reasons": {
+            "finished": 41,
+            "overwritten": 27,
+            "relocated_or_resized": 241
+          }
+        },
+        "drain": {
+          "changed_steps": 1066,
+          "zero": 107,
+          "at_least_1": 959,
+          "at_least_5": 923,
+          "at_least_20": 822,
+          "median_rounds": 167.5,
+          "end_reasons": {
+            "finished": 511,
+            "overwritten": 107,
+            "relocated_or_resized": 448
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_rank",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 2982,
+          "zero": 501,
+          "at_least_1": 2481,
+          "at_least_5": 2110,
+          "at_least_20": 1591,
+          "median_rounds": 25.0,
+          "end_reasons": {
+            "finished": 1130,
+            "overwritten": 501,
+            "relocated_or_resized": 1351
+          }
+        },
+        "submission": {
+          "changed_steps": 2072,
+          "zero": 435,
+          "at_least_1": 1637,
+          "at_least_5": 1325,
+          "at_least_20": 910,
+          "median_rounds": 13.0,
+          "end_reasons": {
+            "finished": 657,
+            "overwritten": 435,
+            "relocated_or_resized": 980
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 445,
+          "zero": 34,
+          "at_least_1": 411,
+          "at_least_5": 326,
+          "at_least_20": 209,
+          "median_rounds": 16,
+          "end_reasons": {
+            "finished": 97,
+            "overwritten": 34,
+            "relocated_or_resized": 314
+          }
+        },
+        "drain": {
+          "changed_steps": 910,
+          "zero": 66,
+          "at_least_1": 844,
+          "at_least_5": 785,
+          "at_least_20": 681,
+          "median_rounds": 179.5,
+          "end_reasons": {
+            "finished": 473,
+            "overwritten": 66,
+            "relocated_or_resized": 371
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_upgrade",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 945,
+          "zero": 219,
+          "at_least_1": 726,
+          "at_least_5": 644,
+          "at_least_20": 487,
+          "median_rounds": 22,
+          "end_reasons": {
+            "finished": 362,
+            "overwritten": 219,
+            "relocated_or_resized": 364
+          }
+        },
+        "submission": {
+          "changed_steps": 728,
+          "zero": 200,
+          "at_least_1": 528,
+          "at_least_5": 453,
+          "at_least_20": 319,
+          "median_rounds": 12.0,
+          "end_reasons": {
+            "finished": 231,
+            "overwritten": 200,
+            "relocated_or_resized": 297
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 78,
+          "zero": 11,
+          "at_least_1": 67,
+          "at_least_5": 50,
+          "at_least_20": 32,
+          "median_rounds": 11.0,
+          "end_reasons": {
+            "finished": 7,
+            "overwritten": 11,
+            "relocated_or_resized": 60
+          }
+        },
+        "drain": {
+          "changed_steps": 217,
+          "zero": 19,
+          "at_least_1": 198,
+          "at_least_5": 191,
+          "at_least_20": 168,
+          "median_rounds": 175,
+          "end_reasons": {
+            "finished": 131,
+            "overwritten": 19,
+            "relocated_or_resized": 67
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "host_upgrade",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 1096,
+          "zero": 248,
+          "at_least_1": 848,
+          "at_least_5": 721,
+          "at_least_20": 542,
+          "median_rounds": 19.0,
+          "end_reasons": {
+            "finished": 432,
+            "overwritten": 248,
+            "relocated_or_resized": 416
+          }
+        },
+        "submission": {
+          "changed_steps": 822,
+          "zero": 231,
+          "at_least_1": 591,
+          "at_least_5": 486,
+          "at_least_20": 335,
+          "median_rounds": 9.0,
+          "end_reasons": {
+            "finished": 268,
+            "overwritten": 231,
+            "relocated_or_resized": 323
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 143,
+          "zero": 13,
+          "at_least_1": 130,
+          "at_least_5": 97,
+          "at_least_20": 50,
+          "median_rounds": 8,
+          "end_reasons": {
+            "finished": 26,
+            "overwritten": 13,
+            "relocated_or_resized": 104
+          }
+        },
+        "drain": {
+          "changed_steps": 274,
+          "zero": 17,
+          "at_least_1": 257,
+          "at_least_5": 235,
+          "at_least_20": 207,
+          "median_rounds": 146.0,
+          "end_reasons": {
+            "finished": 164,
+            "overwritten": 17,
+            "relocated_or_resized": 93
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "idle",
+      "cpu": 3,
+      "scopes": {
+        "all": {
+          "changed_steps": 137,
+          "zero": 100,
+          "at_least_1": 37,
+          "at_least_5": 33,
+          "at_least_20": 18,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 100,
+            "relocated_or_resized": 36
+          }
+        },
+        "submission": {
+          "changed_steps": 104,
+          "zero": 75,
+          "at_least_1": 29,
+          "at_least_5": 26,
+          "at_least_20": 12,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 75,
+            "relocated_or_resized": 28
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 13,
+          "zero": 10,
+          "at_least_1": 3,
+          "at_least_5": 2,
+          "at_least_20": 1,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 10,
+            "relocated_or_resized": 3
+          }
+        },
+        "drain": {
+          "changed_steps": 33,
+          "zero": 25,
+          "at_least_1": 8,
+          "at_least_5": 7,
+          "at_least_20": 6,
+          "median_rounds": 0,
+          "end_reasons": {
+            "overwritten": 25,
+            "relocated_or_resized": 8
+          }
+        }
+      }
+    },
+    {
+      "submission_rounds": 1440,
+      "policy": "idle",
+      "cpu": 6,
+      "scopes": {
+        "all": {
+          "changed_steps": 157,
+          "zero": 104,
+          "at_least_1": 53,
+          "at_least_5": 41,
+          "at_least_20": 28,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 4,
+            "overwritten": 104,
+            "relocated_or_resized": 49
+          }
+        },
+        "submission": {
+          "changed_steps": 116,
+          "zero": 83,
+          "at_least_1": 33,
+          "at_least_5": 23,
+          "at_least_20": 13,
+          "median_rounds": 0.0,
+          "end_reasons": {
+            "finished": 3,
+            "overwritten": 83,
+            "relocated_or_resized": 30
+          }
+        },
+        "busy_960_1439": {
+          "changed_steps": 33,
+          "zero": 23,
+          "at_least_1": 10,
+          "at_least_5": 8,
+          "at_least_20": 7,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 23,
+            "relocated_or_resized": 9
+          }
+        },
+        "drain": {
+          "changed_steps": 41,
+          "zero": 21,
+          "at_least_1": 20,
+          "at_least_5": 18,
+          "at_least_20": 15,
+          "median_rounds": 0,
+          "end_reasons": {
+            "finished": 1,
+            "overwritten": 21,
+            "relocated_or_resized": 19
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "versions": {
+    "task35_sha256": "cf52872e37faff5f6c633938574fbe8e0ded896ca0c4076e9204e3974ff442de",
+    "policy35_sha256": "28d5b2a4e5a453b4c69104b9b3385057ccfb1ab20409a5ba31fe0b1f14d6dd84",
+    "preview35_sha256": "486152fc5b29f2c532d95733c0bb0943e072fea886bac29582825615038f072c",
+    "task34_sha256": "b83ad307c90e418acca9eb3982e04e1e93efd9c8346c70392f9ecdf6534a9495",
+    "intervention_sha256": "e04ceeb35a14c2ac5904b1350a0d00dd2aac4aba664eeb754a9a098eb7f3d146"
+  },
+  "timing_files": {
+    "philly_c6_s2901_preview": "ccf87ea1f784e422ec724d11dc72aae01f077660f7b89920c6f7897f3aea2321",
+    "philly_c6_s2901_protect": "c5688ca6297db369d6758ec721a9bafd336c513a7acb898a4e1f4f10ece23282",
+    "philly_c6_s2901_cpu_first": "fe7ec357293679a3f1ade6238b688fb3053276d8c9df0d6a7c9e51d424c13947",
+    "philly_c6_s2901_combined": "58a95a1ce0d8ee3e9ce0c6da9a6981b8be1bf7688467d682eed4e1833428ffb8",
+    "philly_c6_s2901_fixed_ram": "12800beab627322c565538d3040c667b88634884e9d23e850cfe87cc4b317158"
+  },
+  "stage": "dev",
+  "cells": 5,
+  "execution_audit_sha256": "bf933f87589c3dfce53df277facf5b62d4819b48a0de7dc28b55515c87e2439f",
+  "trials_audit_sha256": "02fd7078b228d396c12e9149a598ccd8edff5cd4ff17fe0ae2dac2fdd6320840",
+  "clocks": "Original scheduler calls including dual scoring, diagnostic logging and guard. Post-commit forecast checks and allocation in snapshot excluded. P95 is nearest rank.",
+  "analysis": "Last scored selection per running job and decision round vs actual speed. Stable layout holds the node identities, card counts and GPU model fixed. Committed uses the final GPU table just before the executor assigns quotas. Counts summed, MAPE weighted by observations, timings averaged across seeds.",
+  "parity": {
+    "jobs": 794,
+    "rounds": 44322,
+    "changed_jobs": 0,
+    "uncompressed_sha256": {
+      "rounds.jsonl.gz": "20777bb03bc6788a2e4216a16b4a96cd2c1210f794c2f3c069f711a459c6c2ed",
+      "decisions.jsonl.gz": "429e214be465cb6fac6eb67ce92d37fd3875e9b1d9fb3cb02c335b9488eb928e",
+      "admissions.jsonl": "5655647ac0632d3ac369baea3d3ced71a9afad324c715bcdc9c4a5c18500491d",
+      "rejections.json": "76848f5bb6e6e945a19a14d878489848ad31254ff4cddfb4ae623b97c124edbf"
+    },
+    "telemetry": {
+      "run": "philly_c6_s2901_reference",
+      "cpu": 6,
+      "seed": 2901,
+      "policy": "reference",
+      "trials": 2106,
+      "arrival": 455,
+      "upgrade": 1651,
+      "preview_changes": 126,
+      "guard_changes": 0,
+      "cpu_changes": 0,
+      "expansions": 21554,
+      "cpu_lift": 1354,
+      "cpu_dominated": 10,
+      "filtered": 0,
+      "filtered_live": 0,
+      "filtered_contract_kept": 0,
+      "filtered_faster": 0,
+      "option": 2609,
+      "protected_bonus": 0,
+      "selected_not_running": 0,
+      "rounds": 44322,
+      "decisions": 919,
+      "p95_s": 0.0004131999739911407,
+      "decision_p95_s": 0.823123400012264,
+      "solve_requests": 68133,
+      "solve_requests_p95": 408,
+      "solves": 5283,
+      "solves_p95": 38,
+      "solver_wall_s": 1.3171152016730048,
+      "solver_wall_s_p95": 0.008156899944879115,
+      "evaluation_wall_s": 15.247296902205562,
+      "evaluation_wall_s_p95": 0.07704590022331104,
+      "candidates": 55631,
+      "candidates_p95": 307,
+      "scoring_s": 38.01149710151367,
+      "scoring_s_p95": 0.19219740043627098,
+      "shared_s": 14.043491299817106,
+      "shared_s_p95": 0.07154440035810694,
+      "preview_s": 15.411967400083086,
+      "preview_s_p95": 0.07785460006562062,
+      "p95_ms": 0.4131999739911407,
+      "decision_p95_ms": 823.123400012264,
+      "solves_per_decision": 5.7486398258977145,
+      "requests_per_decision": 74.13819368879217,
+      "shared_us_per_candidate": 252.44002983619035,
+      "preview_us_per_candidate": 277.03919397607604,
+      "committed": 122941,
+      "committed_dp_errors": 0,
+      "committed_dp_mape_pct": 0.0,
+      "committed_shared_errors": 7155,
+      "committed_shared_mape_pct": 0.9322162313253067,
+      "selected": 1655,
+      "selected_dp_errors": 26,
+      "selected_dp_mape_pct": 0.9202237443694992,
+      "selected_shared_errors": 76,
+      "selected_shared_mape_pct": 1.3781336609375876,
+      "stable_layout": 1632,
+      "stable_layout_dp_errors": 9,
+      "stable_layout_dp_mape_pct": 0.28115603579474974,
+      "stable_layout_shared_errors": 59,
+      "stable_layout_shared_mape_pct": 0.7455193396674142
+    }
+  },
+  "main_seeds": [
+    3301,
+    3302,
+    3303,
+    3304,
+    3305
+  ],
+  "cpu": [
+    6,
+    3
+  ],
+  "policies": [
+    "preview",
+    "protect",
+    "cpu_first",
+    "combined",
+    "fixed_ram"
+  ],
+  "window": [
+    2000,
+    5716
+  ],
+  "controls": [
+    "recover",
+    "joint_retry",
+    "share"
+  ]
+}

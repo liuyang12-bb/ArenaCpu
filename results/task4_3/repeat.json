@@ -1,0 +1,22 @@
+{
+  "cell": {
+    "mix": 30,
+    "load": 3,
+    "cpu": 6,
+    "seed": 4601,
+    "policy": "release"
+  },
+  "freeze_sha256": "9f2b48a1ed333df00b5f7607c91a5c002fd188016f7f0a185fafb8ebaa1232a2",
+  "script_sha256": "0ea67e3e63da673132e98f67b79c4fa01e4aa14d45410a0cbcfdfeee79c1cf40",
+  "matching_uncompressed_sha256": {
+    "jobs.json": "99d9d2b815321e3b91715879f8e38fa3dcf3294176dd672caa613ec7987547b5",
+    "rounds": "9d9e78b64ceab18efbb505c280c7d691523e7c33258040b6db1b39f882ddbd98",
+    "slots": "e72f4f7634e466dbb3d5e4bd145edc0bf3a9c276031033882faf223e2e3aeaf7",
+    "targets": "85f44a165e5e983d4998fc5cdc7edde437ec2a2b6e9dc0e0d0bc65f3931d699e"
+  },
+  "matched": {
+    "moves": 115,
+    "orders": 56,
+    "releases": 0
+  }
+}

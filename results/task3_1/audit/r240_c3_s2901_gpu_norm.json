@@ -1,0 +1,41 @@
+{
+  "run": "r240_c3_s2901_gpu_norm",
+  "rounds": 27904,
+  "jobs": 86,
+  "active_job_rounds": 109210,
+  "queued_job_rounds": 0,
+  "changes": 108,
+  "cards_by_lookup": {
+    "exact": 781028,
+    "native_fallback": 286464
+  },
+  "gpu_rounds": {
+    "early": 108596,
+    "drain": 958896
+  },
+  "full_rounds": {
+    "early": 0,
+    "drain": 0
+  },
+  "peak_queue": {
+    "early": 0,
+    "drain": 0
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "drain": 0
+  },
+  "swap_exceptions": 0,
+  "stderr_bytes": 0,
+  "decisions": {
+    "earlier": {
+      "upgrade_with_options": 182,
+      "upgrade_candidates": 491,
+      "upgrade_stopped": 4,
+      "upgrade_changed_target": 34,
+      "arrival_multiple": 8,
+      "arrival_changed": 7
+    }
+  },
+  "sources_match": true
+}

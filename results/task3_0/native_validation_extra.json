@@ -1,0 +1,10 @@
+{
+  "policy": "native_crius",
+  "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+  "fast_sha256": "64f6e590ab684eac132061135ed2a8ebca075019dc4258e63296125e9493f741",
+  "reference": "results/task2_7/crius_2000_instrumented",
+  "rounds_compared": 1440,
+  "mismatched_node_job_card_allocations": 0,
+  "mismatched_running_alias_sets": 0,
+  "fast_extra_sha256": "2238e66c9eb9a5f1f96a76d02d6190a3a4413d945d6a222b8f89b42a3994abec"
+}

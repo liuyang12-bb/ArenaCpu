@@ -1,0 +1,2170 @@
+{
+  "expected": 42,
+  "runs": [
+    {
+      "run": "r1440_c3_s2901_share",
+      "rounds": 76696,
+      "jobs": 794,
+      "active_job_rounds": 863790,
+      "queued_job_rounds": 887,
+      "changes": 2497,
+      "cards_by_lookup": {
+        "exact": 6071495,
+        "native_fallback": 1002596
+      },
+      "gpu_rounds": {
+        "early": 100497,
+        "middle": 755570,
+        "busy": 614400,
+        "drain": 5603624
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 192,
+        "busy": 480,
+        "drain": 881
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 9,
+        "drain": 3
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 14,
+        "busy": 824,
+        "drain": 49
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c6_s2901_share",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 547108,
+      "queued_job_rounds": 242,
+      "changes": 2231,
+      "cards_by_lookup": {
+        "exact": 3968351,
+        "native_fallback": 778736
+      },
+      "gpu_rounds": {
+        "early": 95713,
+        "middle": 650248,
+        "busy": 612692,
+        "drain": 3388434
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 37,
+        "busy": 454,
+        "drain": 177
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 9,
+        "busy": 233,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c3_s2901_prop",
+      "rounds": 76700,
+      "jobs": 794,
+      "active_job_rounds": 856952,
+      "queued_job_rounds": 2449,
+      "changes": 2417,
+      "cards_by_lookup": {
+        "exact": 6056525,
+        "native_fallback": 964372
+      },
+      "gpu_rounds": {
+        "early": 100497,
+        "middle": 749056,
+        "busy": 614400,
+        "drain": 5556944
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 178,
+        "busy": 480,
+        "drain": 1242
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 20,
+        "drain": 15
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 25,
+        "busy": 1864,
+        "drain": 560
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_prop",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 558478,
+      "queued_job_rounds": 207,
+      "changes": 2252,
+      "cards_by_lookup": {
+        "exact": 4013573,
+        "native_fallback": 784860
+      },
+      "gpu_rounds": {
+        "early": 95713,
+        "middle": 651016,
+        "busy": 613720,
+        "drain": 3437984
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 43,
+        "busy": 453,
+        "drain": 506
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 5,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 4,
+        "busy": 203,
+        "drain": 0
+      },
+      "swap_exceptions": 2,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_host_aware",
+      "rounds": 47277,
+      "jobs": 794,
+      "active_job_rounds": 1010511,
+      "queued_job_rounds": 4991,
+      "changes": 1792,
+      "cards_by_lookup": {
+        "exact": 5971611,
+        "native_fallback": 478096
+      },
+      "gpu_rounds": {
+        "early": 71406,
+        "middle": 644343,
+        "busy": 613894,
+        "drain": 5120064
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 69,
+        "busy": 407,
+        "drain": 371
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 4,
+        "busy": 34,
+        "drain": 26
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 38,
+        "busy": 3411,
+        "drain": 1542
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 912,
+          "upgrade_candidates": 70557,
+          "upgrade_stopped": 335,
+          "upgrade_changed_target": 519,
+          "arrival_multiple": 146,
+          "arrival_changed": 20
+        },
+        "busy": {
+          "upgrade_with_options": 124,
+          "upgrade_candidates": 6412,
+          "upgrade_stopped": 30,
+          "upgrade_changed_target": 76,
+          "arrival_multiple": 114,
+          "arrival_changed": 4
+        },
+        "drain": {
+          "upgrade_with_options": 515,
+          "upgrade_candidates": 52296,
+          "upgrade_stopped": 250,
+          "upgrade_changed_target": 234
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_host_aware",
+      "rounds": 44360,
+      "jobs": 794,
+      "active_job_rounds": 573364,
+      "queued_job_rounds": 363,
+      "changes": 1966,
+      "cards_by_lookup": {
+        "exact": 3913802,
+        "native_fallback": 642472
+      },
+      "gpu_rounds": {
+        "early": 77956,
+        "middle": 648750,
+        "busy": 614040,
+        "drain": 3215528
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 105,
+        "busy": 450,
+        "drain": 454
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 8,
+        "busy": 355,
+        "drain": 0
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1151,
+          "upgrade_candidates": 37640,
+          "upgrade_stopped": 297,
+          "upgrade_changed_target": 679,
+          "arrival_multiple": 180,
+          "arrival_changed": 42
+        },
+        "busy": {
+          "upgrade_with_options": 211,
+          "upgrade_candidates": 11868,
+          "upgrade_stopped": 8,
+          "upgrade_changed_target": 161,
+          "arrival_multiple": 189,
+          "arrival_changed": 13
+        },
+        "drain": {
+          "upgrade_with_options": 427,
+          "upgrade_candidates": 24888,
+          "upgrade_stopped": 144,
+          "upgrade_changed_target": 250
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_gpu_norm",
+      "rounds": 76696,
+      "jobs": 794,
+      "active_job_rounds": 933170,
+      "queued_job_rounds": 2430,
+      "changes": 2002,
+      "cards_by_lookup": {
+        "exact": 6076880,
+        "native_fallback": 935748
+      },
+      "gpu_rounds": {
+        "early": 104660,
+        "middle": 756266,
+        "busy": 614400,
+        "drain": 5537302
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 137,
+        "busy": 480,
+        "drain": 608
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 3,
+        "busy": 19,
+        "drain": 18
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 33,
+        "busy": 1731,
+        "drain": 666
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1052,
+          "upgrade_candidates": 24175,
+          "upgrade_stopped": 179,
+          "upgrade_changed_target": 422,
+          "arrival_multiple": 273,
+          "arrival_changed": 75
+        },
+        "busy": {
+          "upgrade_with_options": 105,
+          "upgrade_candidates": 5777,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 70,
+          "arrival_multiple": 149,
+          "arrival_changed": 3
+        },
+        "drain": {
+          "upgrade_with_options": 588,
+          "upgrade_candidates": 25581,
+          "upgrade_stopped": 200,
+          "upgrade_changed_target": 311
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_gpu_norm",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 581454,
+      "queued_job_rounds": 252,
+      "changes": 1952,
+      "cards_by_lookup": {
+        "exact": 3993080,
+        "native_fallback": 736952
+      },
+      "gpu_rounds": {
+        "early": 99340,
+        "middle": 654140,
+        "busy": 614056,
+        "drain": 3362496
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 69,
+        "busy": 463,
+        "drain": 455
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 9,
+        "busy": 243,
+        "drain": 0
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1195,
+          "upgrade_candidates": 20942,
+          "upgrade_stopped": 213,
+          "upgrade_changed_target": 428,
+          "arrival_multiple": 220,
+          "arrival_changed": 56
+        },
+        "busy": {
+          "upgrade_with_options": 191,
+          "upgrade_candidates": 8399,
+          "upgrade_stopped": 7,
+          "upgrade_changed_target": 119,
+          "arrival_multiple": 182,
+          "arrival_changed": 8
+        },
+        "drain": {
+          "upgrade_with_options": 440,
+          "upgrade_candidates": 19864,
+          "upgrade_stopped": 105,
+          "upgrade_changed_target": 269
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_idle",
+      "rounds": 76710,
+      "jobs": 794,
+      "active_job_rounds": 857042,
+      "queued_job_rounds": 2423,
+      "changes": 2814,
+      "cards_by_lookup": {
+        "exact": 6094244,
+        "native_fallback": 993188
+      },
+      "gpu_rounds": {
+        "early": 103048,
+        "middle": 772584,
+        "busy": 614400,
+        "drain": 5597400
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 237,
+        "busy": 480,
+        "drain": 1115
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 5,
+        "busy": 17,
+        "drain": 9
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 29,
+        "busy": 2030,
+        "drain": 364
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1084,
+          "upgrade_candidates": 22891,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 91,
+          "arrival_multiple": 283,
+          "arrival_changed": 75
+        },
+        "busy": {
+          "upgrade_with_options": 156,
+          "upgrade_candidates": 6837,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 13,
+          "arrival_multiple": 125,
+          "arrival_changed": 32
+        },
+        "drain": {
+          "upgrade_with_options": 431,
+          "upgrade_candidates": 21676,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 33
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_idle",
+      "rounds": 44331,
+      "jobs": 794,
+      "active_job_rounds": 544603,
+      "queued_job_rounds": 371,
+      "changes": 2583,
+      "cards_by_lookup": {
+        "exact": 4041502,
+        "native_fallback": 785756
+      },
+      "gpu_rounds": {
+        "early": 96344,
+        "middle": 661010,
+        "busy": 612816,
+        "drain": 3457088
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 45,
+        "busy": 454,
+        "drain": 401
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 2,
+        "busy": 369,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1112,
+          "upgrade_candidates": 16198,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 83,
+          "arrival_multiple": 211,
+          "arrival_changed": 66
+        },
+        "busy": {
+          "upgrade_with_options": 244,
+          "upgrade_candidates": 11407,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 33,
+          "arrival_multiple": 182,
+          "arrival_changed": 36
+        },
+        "drain": {
+          "upgrade_with_options": 410,
+          "upgrade_candidates": 21356,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 41
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_host_upgrade",
+      "rounds": 76696,
+      "jobs": 794,
+      "active_job_rounds": 1036462,
+      "queued_job_rounds": 2961,
+      "changes": 1898,
+      "cards_by_lookup": {
+        "exact": 6208851,
+        "native_fallback": 563632
+      },
+      "gpu_rounds": {
+        "early": 71406,
+        "middle": 706763,
+        "busy": 614246,
+        "drain": 5380068
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 81,
+        "busy": 446,
+        "drain": 516
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 4,
+        "busy": 23,
+        "drain": 15
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 42,
+        "busy": 2093,
+        "drain": 826
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1057,
+          "upgrade_candidates": 69322,
+          "upgrade_stopped": 346,
+          "upgrade_changed_target": 650
+        },
+        "busy": {
+          "upgrade_with_options": 113,
+          "upgrade_candidates": 5801,
+          "upgrade_stopped": 13,
+          "upgrade_changed_target": 78
+        },
+        "drain": {
+          "upgrade_with_options": 454,
+          "upgrade_candidates": 47073,
+          "upgrade_stopped": 220,
+          "upgrade_changed_target": 217
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_host_upgrade",
+      "rounds": 44360,
+      "jobs": 794,
+      "active_job_rounds": 564238,
+      "queued_job_rounds": 207,
+      "changes": 1954,
+      "cards_by_lookup": {
+        "exact": 3935415,
+        "native_fallback": 678844
+      },
+      "gpu_rounds": {
+        "early": 77956,
+        "middle": 640043,
+        "busy": 614336,
+        "drain": 3281924
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 86,
+        "busy": 464,
+        "drain": 457
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 5,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 3,
+        "busy": 204,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1160,
+          "upgrade_candidates": 39064,
+          "upgrade_stopped": 313,
+          "upgrade_changed_target": 679
+        },
+        "busy": {
+          "upgrade_with_options": 202,
+          "upgrade_candidates": 11977,
+          "upgrade_stopped": 1,
+          "upgrade_changed_target": 143
+        },
+        "drain": {
+          "upgrade_with_options": 443,
+          "upgrade_candidates": 26785,
+          "upgrade_stopped": 140,
+          "upgrade_changed_target": 274
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_host_arrival",
+      "rounds": 76696,
+      "jobs": 794,
+      "active_job_rounds": 846889,
+      "queued_job_rounds": 2779,
+      "changes": 2360,
+      "cards_by_lookup": {
+        "exact": 6073945,
+        "native_fallback": 982764
+      },
+      "gpu_rounds": {
+        "early": 104153,
+        "middle": 775420,
+        "busy": 614400,
+        "drain": 5562736
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 229,
+        "busy": 480,
+        "drain": 976
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 3,
+        "busy": 23,
+        "drain": 16
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 22,
+        "busy": 1679,
+        "drain": 1078
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "arrival_multiple": 298,
+          "arrival_changed": 84
+        },
+        "busy": {
+          "arrival_multiple": 140,
+          "arrival_changed": 3
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_host_arrival",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 543304,
+      "queued_job_rounds": 202,
+      "changes": 2291,
+      "cards_by_lookup": {
+        "exact": 4013692,
+        "native_fallback": 779300
+      },
+      "gpu_rounds": {
+        "early": 99353,
+        "middle": 674415,
+        "busy": 614304,
+        "drain": 3404920
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 115,
+        "busy": 474,
+        "drain": 571
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 4,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 10,
+        "busy": 192,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "arrival_multiple": 238,
+          "arrival_changed": 84
+        },
+        "busy": {
+          "arrival_multiple": 190,
+          "arrival_changed": 10
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_host_rank",
+      "rounds": 76706,
+      "jobs": 794,
+      "active_job_rounds": 834263,
+      "queued_job_rounds": 2898,
+      "changes": 2268,
+      "cards_by_lookup": {
+        "exact": 6084338,
+        "native_fallback": 932512
+      },
+      "gpu_rounds": {
+        "early": 104626,
+        "middle": 770920,
+        "busy": 614400,
+        "drain": 5526904
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 276,
+        "busy": 480,
+        "drain": 1435
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 22,
+        "drain": 17
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 15,
+        "busy": 1572,
+        "drain": 1311
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1002,
+          "upgrade_candidates": 19286,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 603,
+          "arrival_multiple": 288,
+          "arrival_changed": 78
+        },
+        "busy": {
+          "upgrade_with_options": 108,
+          "upgrade_candidates": 5193,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 78,
+          "arrival_multiple": 151,
+          "arrival_changed": 0
+        },
+        "drain": {
+          "upgrade_with_options": 417,
+          "upgrade_candidates": 22361,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 339
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_host_rank",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 539930,
+      "queued_job_rounds": 244,
+      "changes": 2063,
+      "cards_by_lookup": {
+        "exact": 4003214,
+        "native_fallback": 738016
+      },
+      "gpu_rounds": {
+        "early": 99280,
+        "middle": 679334,
+        "busy": 614308,
+        "drain": 3348308
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 141,
+        "busy": 470,
+        "drain": 447
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 3,
+        "busy": 241,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1032,
+          "upgrade_candidates": 14873,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 554,
+          "arrival_multiple": 243,
+          "arrival_changed": 86
+        },
+        "busy": {
+          "upgrade_with_options": 196,
+          "upgrade_candidates": 9015,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 137,
+          "arrival_multiple": 187,
+          "arrival_changed": 5
+        },
+        "drain": {
+          "upgrade_with_options": 384,
+          "upgrade_candidates": 17397,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 307
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2901_gpu_rank",
+      "rounds": 76706,
+      "jobs": 794,
+      "active_job_rounds": 852233,
+      "queued_job_rounds": 3507,
+      "changes": 2205,
+      "cards_by_lookup": {
+        "exact": 6119814,
+        "native_fallback": 951232
+      },
+      "gpu_rounds": {
+        "early": 104660,
+        "middle": 774150,
+        "busy": 614400,
+        "drain": 5577836
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 230,
+        "busy": 480,
+        "drain": 909
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 3,
+        "busy": 25,
+        "drain": 19
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 24,
+        "busy": 2280,
+        "drain": 1203
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 992,
+          "upgrade_candidates": 18407,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 471,
+          "arrival_multiple": 301,
+          "arrival_changed": 82
+        },
+        "busy": {
+          "upgrade_with_options": 105,
+          "upgrade_candidates": 3939,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 55,
+          "arrival_multiple": 138,
+          "arrival_changed": 3
+        },
+        "drain": {
+          "upgrade_with_options": 426,
+          "upgrade_candidates": 21767,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 315
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2901_gpu_rank",
+      "rounds": 44360,
+      "jobs": 794,
+      "active_job_rounds": 551216,
+      "queued_job_rounds": 307,
+      "changes": 2091,
+      "cards_by_lookup": {
+        "exact": 4017088,
+        "native_fallback": 773680
+      },
+      "gpu_rounds": {
+        "early": 99340,
+        "middle": 670128,
+        "busy": 614204,
+        "drain": 3407096
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 98,
+        "busy": 473,
+        "drain": 662
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 8,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 8,
+        "busy": 299,
+        "drain": 0
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1027,
+          "upgrade_candidates": 13015,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 426,
+          "arrival_multiple": 235,
+          "arrival_changed": 62
+        },
+        "busy": {
+          "upgrade_with_options": 185,
+          "upgrade_candidates": 7582,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 110,
+          "arrival_multiple": 183,
+          "arrival_changed": 6
+        },
+        "drain": {
+          "upgrade_with_options": 393,
+          "upgrade_candidates": 20072,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 285
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2902_share",
+      "rounds": 76696,
+      "jobs": 794,
+      "active_job_rounds": 818303,
+      "queued_job_rounds": 430,
+      "changes": 2497,
+      "cards_by_lookup": {
+        "exact": 5774983,
+        "native_fallback": 980320
+      },
+      "gpu_rounds": {
+        "early": 102273,
+        "middle": 756246,
+        "busy": 614400,
+        "drain": 5282384
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 198,
+        "busy": 480,
+        "drain": 1145
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 23,
+        "busy": 407,
+        "drain": 0
+      },
+      "swap_exceptions": 2,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c6_s2902_share",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 537323,
+      "queued_job_rounds": 303,
+      "changes": 2245,
+      "cards_by_lookup": {
+        "exact": 3841863,
+        "native_fallback": 793104
+      },
+      "gpu_rounds": {
+        "early": 96425,
+        "middle": 637506,
+        "busy": 613536,
+        "drain": 3287500
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 37,
+        "busy": 463,
+        "drain": 257
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 7,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 4,
+        "busy": 299,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c3_s2902_host_aware",
+      "rounds": 44980,
+      "jobs": 794,
+      "active_job_rounds": 1023876,
+      "queued_job_rounds": 817,
+      "changes": 1840,
+      "cards_by_lookup": {
+        "exact": 5463458,
+        "native_fallback": 638364
+      },
+      "gpu_rounds": {
+        "early": 71026,
+        "middle": 709172,
+        "busy": 614372,
+        "drain": 4707252
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 138,
+        "busy": 465,
+        "drain": 120
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 4,
+        "busy": 12,
+        "drain": 2
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 32,
+        "busy": 753,
+        "drain": 32
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1036,
+          "upgrade_candidates": 61820,
+          "upgrade_stopped": 299,
+          "upgrade_changed_target": 648,
+          "arrival_multiple": 196,
+          "arrival_changed": 28
+        },
+        "busy": {
+          "upgrade_with_options": 135,
+          "upgrade_candidates": 7507,
+          "upgrade_stopped": 6,
+          "upgrade_changed_target": 97,
+          "arrival_multiple": 146,
+          "arrival_changed": 2
+        },
+        "drain": {
+          "upgrade_with_options": 429,
+          "upgrade_candidates": 60356,
+          "upgrade_stopped": 283,
+          "upgrade_changed_target": 138
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2902_host_aware",
+      "rounds": 44360,
+      "jobs": 794,
+      "active_job_rounds": 536112,
+      "queued_job_rounds": 268,
+      "changes": 1871,
+      "cards_by_lookup": {
+        "exact": 3865569,
+        "native_fallback": 679944
+      },
+      "gpu_rounds": {
+        "early": 91588,
+        "middle": 658917,
+        "busy": 614132,
+        "drain": 3180876
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 91,
+        "busy": 461,
+        "drain": 287
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 6,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 6,
+        "busy": 262,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1233,
+          "upgrade_candidates": 28908,
+          "upgrade_stopped": 321,
+          "upgrade_changed_target": 690,
+          "arrival_multiple": 182,
+          "arrival_changed": 53
+        },
+        "busy": {
+          "upgrade_with_options": 228,
+          "upgrade_candidates": 11660,
+          "upgrade_stopped": 8,
+          "upgrade_changed_target": 162,
+          "arrival_multiple": 187,
+          "arrival_changed": 15
+        },
+        "drain": {
+          "upgrade_with_options": 448,
+          "upgrade_candidates": 27987,
+          "upgrade_stopped": 190,
+          "upgrade_changed_target": 243
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2902_host_rank",
+      "rounds": 76705,
+      "jobs": 794,
+      "active_job_rounds": 779287,
+      "queued_job_rounds": 710,
+      "changes": 2199,
+      "cards_by_lookup": {
+        "exact": 5655964,
+        "native_fallback": 1051700
+      },
+      "gpu_rounds": {
+        "early": 106610,
+        "middle": 766694,
+        "busy": 614400,
+        "drain": 5219960
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 244,
+        "busy": 480,
+        "drain": 1177
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 8,
+        "drain": 3
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 13,
+        "busy": 632,
+        "drain": 65
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 999,
+          "upgrade_candidates": 17741,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 565,
+          "arrival_multiple": 283,
+          "arrival_changed": 75
+        },
+        "busy": {
+          "upgrade_with_options": 147,
+          "upgrade_candidates": 7793,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 109,
+          "arrival_multiple": 174,
+          "arrival_changed": 3
+        },
+        "drain": {
+          "upgrade_with_options": 448,
+          "upgrade_candidates": 24912,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 365
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2902_host_rank",
+      "rounds": 44361,
+      "jobs": 794,
+      "active_job_rounds": 506620,
+      "queued_job_rounds": 159,
+      "changes": 2100,
+      "cards_by_lookup": {
+        "exact": 3851056,
+        "native_fallback": 755220
+      },
+      "gpu_rounds": {
+        "early": 99424,
+        "middle": 672452,
+        "busy": 613952,
+        "drain": 3220448
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 131,
+        "busy": 464,
+        "drain": 592
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 5,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 5,
+        "busy": 154,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1069,
+          "upgrade_candidates": 15798,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 538,
+          "arrival_multiple": 237,
+          "arrival_changed": 96
+        },
+        "busy": {
+          "upgrade_with_options": 216,
+          "upgrade_candidates": 11348,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 149,
+          "arrival_multiple": 196,
+          "arrival_changed": 7
+        },
+        "drain": {
+          "upgrade_with_options": 365,
+          "upgrade_candidates": 19091,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 311
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2903_share",
+      "rounds": 37399,
+      "jobs": 794,
+      "active_job_rounds": 804970,
+      "queued_job_rounds": 944,
+      "changes": 2518,
+      "cards_by_lookup": {
+        "exact": 5517941,
+        "native_fallback": 1030052
+      },
+      "gpu_rounds": {
+        "early": 99753,
+        "middle": 748748,
+        "busy": 614288,
+        "drain": 5085204
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 204,
+        "busy": 466,
+        "drain": 820
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 3,
+        "busy": 11,
+        "drain": 3
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 36,
+        "busy": 825,
+        "drain": 83
+      },
+      "swap_exceptions": 2,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c6_s2903_share",
+      "rounds": 32803,
+      "jobs": 794,
+      "active_job_rounds": 526356,
+      "queued_job_rounds": 183,
+      "changes": 2221,
+      "cards_by_lookup": {
+        "exact": 3821125,
+        "native_fallback": 769512
+      },
+      "gpu_rounds": {
+        "early": 95921,
+        "middle": 665856,
+        "busy": 613024,
+        "drain": 3215836
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 45,
+        "busy": 459,
+        "drain": 611
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 2,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 8,
+        "busy": 175,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 1440
+    },
+    {
+      "run": "r1440_c3_s2903_host_aware",
+      "rounds": 32816,
+      "jobs": 794,
+      "active_job_rounds": 1026224,
+      "queued_job_rounds": 409,
+      "changes": 1820,
+      "cards_by_lookup": {
+        "exact": 5536901,
+        "native_fallback": 677580
+      },
+      "gpu_rounds": {
+        "early": 73628,
+        "middle": 708341,
+        "busy": 613518,
+        "drain": 4818994
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 71,
+        "busy": 366,
+        "drain": 86
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 4,
+        "busy": 7,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 32,
+        "busy": 377,
+        "drain": 0
+      },
+      "swap_exceptions": 1,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1046,
+          "upgrade_candidates": 66030,
+          "upgrade_stopped": 337,
+          "upgrade_changed_target": 633,
+          "arrival_multiple": 161,
+          "arrival_changed": 24
+        },
+        "busy": {
+          "upgrade_with_options": 180,
+          "upgrade_candidates": 13439,
+          "upgrade_stopped": 35,
+          "upgrade_changed_target": 110,
+          "arrival_multiple": 180,
+          "arrival_changed": 10
+        },
+        "drain": {
+          "upgrade_with_options": 470,
+          "upgrade_candidates": 60344,
+          "upgrade_stopped": 270,
+          "upgrade_changed_target": 195
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2903_host_aware",
+      "rounds": 32684,
+      "jobs": 794,
+      "active_job_rounds": 556171,
+      "queued_job_rounds": 190,
+      "changes": 1894,
+      "cards_by_lookup": {
+        "exact": 3800710,
+        "native_fallback": 706772
+      },
+      "gpu_rounds": {
+        "early": 93120,
+        "middle": 652840,
+        "busy": 613892,
+        "drain": 3147630
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 80,
+        "busy": 456,
+        "drain": 358
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 5,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 7,
+        "busy": 183,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1227,
+          "upgrade_candidates": 30050,
+          "upgrade_stopped": 312,
+          "upgrade_changed_target": 692,
+          "arrival_multiple": 170,
+          "arrival_changed": 52
+        },
+        "busy": {
+          "upgrade_with_options": 222,
+          "upgrade_candidates": 12273,
+          "upgrade_stopped": 9,
+          "upgrade_changed_target": 158,
+          "arrival_multiple": 187,
+          "arrival_changed": 10
+        },
+        "drain": {
+          "upgrade_with_options": 432,
+          "upgrade_candidates": 26343,
+          "upgrade_stopped": 168,
+          "upgrade_changed_target": 242
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c3_s2903_host_rank",
+      "rounds": 37400,
+      "jobs": 794,
+      "active_job_rounds": 804111,
+      "queued_job_rounds": 585,
+      "changes": 2304,
+      "cards_by_lookup": {
+        "exact": 5507982,
+        "native_fallback": 989608
+      },
+      "gpu_rounds": {
+        "early": 101304,
+        "middle": 752038,
+        "busy": 614392,
+        "drain": 5029856
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 244,
+        "busy": 479,
+        "drain": 981
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 2,
+        "busy": 8,
+        "drain": 2
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 25,
+        "busy": 544,
+        "drain": 16
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1022,
+          "upgrade_candidates": 17900,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 594,
+          "arrival_multiple": 279,
+          "arrival_changed": 66
+        },
+        "busy": {
+          "upgrade_with_options": 165,
+          "upgrade_candidates": 9434,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 122,
+          "arrival_multiple": 184,
+          "arrival_changed": 1
+        },
+        "drain": {
+          "upgrade_with_options": 451,
+          "upgrade_candidates": 24940,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 362
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r1440_c6_s2903_host_rank",
+      "rounds": 32777,
+      "jobs": 794,
+      "active_job_rounds": 511375,
+      "queued_job_rounds": 260,
+      "changes": 2097,
+      "cards_by_lookup": {
+        "exact": 3820631,
+        "native_fallback": 763728
+      },
+      "gpu_rounds": {
+        "early": 97368,
+        "middle": 669103,
+        "busy": 614144,
+        "drain": 3203744
+      },
+      "full_rounds": {
+        "early": 0,
+        "middle": 115,
+        "busy": 464,
+        "drain": 719
+      },
+      "peak_queue": {
+        "early": 0,
+        "middle": 1,
+        "busy": 5,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "middle": 9,
+        "busy": 251,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 1063,
+          "upgrade_candidates": 15661,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 535,
+          "arrival_multiple": 232,
+          "arrival_changed": 85
+        },
+        "busy": {
+          "upgrade_with_options": 218,
+          "upgrade_candidates": 9863,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 159,
+          "arrival_multiple": 192,
+          "arrival_changed": 13
+        },
+        "drain": {
+          "upgrade_with_options": 352,
+          "upgrade_candidates": 17023,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 292
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c3_s2901_share",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 110566,
+      "queued_job_rounds": 0,
+      "changes": 120,
+      "cards_by_lookup": {
+        "exact": 770749,
+        "native_fallback": 282908
+      },
+      "gpu_rounds": {
+        "early": 101449,
+        "drain": 952208
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 27904
+    },
+    {
+      "run": "r240_c6_s2901_share",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 72145,
+      "queued_job_rounds": 0,
+      "changes": 114,
+      "cards_by_lookup": {
+        "exact": 490665,
+        "native_fallback": 193032
+      },
+      "gpu_rounds": {
+        "early": 96601,
+        "drain": 587096
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 15951
+    },
+    {
+      "run": "r240_c3_s2901_prop",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 110625,
+      "queued_job_rounds": 0,
+      "changes": 120,
+      "cards_by_lookup": {
+        "exact": 770965,
+        "native_fallback": 283164
+      },
+      "gpu_rounds": {
+        "early": 101457,
+        "drain": 952672
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 27904
+    },
+    {
+      "run": "r240_c6_s2901_prop",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 72150,
+      "queued_job_rounds": 0,
+      "changes": 109,
+      "cards_by_lookup": {
+        "exact": 490869,
+        "native_fallback": 193108
+      },
+      "gpu_rounds": {
+        "early": 96873,
+        "drain": 587104
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {},
+      "sources_match": true,
+      "matched_rounds": 15951
+    },
+    {
+      "run": "r240_c3_s2901_host_aware",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 137064,
+      "queued_job_rounds": 0,
+      "changes": 86,
+      "cards_by_lookup": {
+        "exact": 952752,
+        "native_fallback": 53264
+      },
+      "gpu_rounds": {
+        "early": 73934,
+        "drain": 932082
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 114,
+          "upgrade_candidates": 3790,
+          "upgrade_stopped": 58,
+          "upgrade_changed_target": 47
+        },
+        "drain": {
+          "upgrade_with_options": 68,
+          "upgrade_candidates": 2024,
+          "upgrade_stopped": 68,
+          "upgrade_changed_target": 0
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c6_s2901_host_aware",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 81423,
+      "queued_job_rounds": 0,
+      "changes": 91,
+      "cards_by_lookup": {
+        "exact": 561528,
+        "native_fallback": 100756
+      },
+      "gpu_rounds": {
+        "early": 79432,
+        "drain": 582852
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 170,
+          "upgrade_candidates": 3063,
+          "upgrade_stopped": 63,
+          "upgrade_changed_target": 85
+        },
+        "drain": {
+          "upgrade_with_options": 61,
+          "upgrade_candidates": 1048,
+          "upgrade_stopped": 61,
+          "upgrade_changed_target": 0
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c3_s2901_gpu_norm",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 109210,
+      "queued_job_rounds": 0,
+      "changes": 108,
+      "cards_by_lookup": {
+        "exact": 781028,
+        "native_fallback": 286464
+      },
+      "gpu_rounds": {
+        "early": 108596,
+        "drain": 958896
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 182,
+          "upgrade_candidates": 491,
+          "upgrade_stopped": 4,
+          "upgrade_changed_target": 34,
+          "arrival_multiple": 8,
+          "arrival_changed": 7
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c6_s2901_gpu_norm",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 71993,
+      "queued_job_rounds": 0,
+      "changes": 104,
+      "cards_by_lookup": {
+        "exact": 490972,
+        "native_fallback": 198304
+      },
+      "gpu_rounds": {
+        "early": 100012,
+        "drain": 589264
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 175,
+          "upgrade_candidates": 477,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 31,
+          "arrival_multiple": 5,
+          "arrival_changed": 5
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c3_s2901_idle",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 110390,
+      "queued_job_rounds": 0,
+      "changes": 117,
+      "cards_by_lookup": {
+        "exact": 771644,
+        "native_fallback": 283332
+      },
+      "gpu_rounds": {
+        "early": 104016,
+        "drain": 950960
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 172,
+          "upgrade_candidates": 580,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 12,
+          "arrival_multiple": 7,
+          "arrival_changed": 4
+        },
+        "drain": {
+          "upgrade_with_options": 5,
+          "upgrade_candidates": 15,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 0
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c6_s2901_idle",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 72479,
+      "queued_job_rounds": 0,
+      "changes": 113,
+      "cards_by_lookup": {
+        "exact": 490900,
+        "native_fallback": 195380
+      },
+      "gpu_rounds": {
+        "early": 97264,
+        "drain": 589016
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 172,
+          "upgrade_candidates": 556,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 11,
+          "arrival_multiple": 5,
+          "arrival_changed": 3
+        },
+        "drain": {
+          "upgrade_with_options": 1,
+          "upgrade_candidates": 1,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 0
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c3_s2901_host_rank",
+      "rounds": 27904,
+      "jobs": 86,
+      "active_job_rounds": 110263,
+      "queued_job_rounds": 0,
+      "changes": 108,
+      "cards_by_lookup": {
+        "exact": 778830,
+        "native_fallback": 283584
+      },
+      "gpu_rounds": {
+        "early": 105942,
+        "drain": 956472
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 172,
+          "upgrade_candidates": 510,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 55,
+          "arrival_multiple": 7,
+          "arrival_changed": 5
+        },
+        "drain": {
+          "upgrade_with_options": 2,
+          "upgrade_candidates": 3,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 1
+        }
+      },
+      "sources_match": true
+    },
+    {
+      "run": "r240_c6_s2901_host_rank",
+      "rounds": 15951,
+      "jobs": 86,
+      "active_job_rounds": 71953,
+      "queued_job_rounds": 0,
+      "changes": 103,
+      "cards_by_lookup": {
+        "exact": 490756,
+        "native_fallback": 197892
+      },
+      "gpu_rounds": {
+        "early": 99656,
+        "drain": 588992
+      },
+      "full_rounds": {
+        "early": 0,
+        "drain": 0
+      },
+      "peak_queue": {
+        "early": 0,
+        "drain": 0
+      },
+      "queue_job_rounds_by_phase": {
+        "early": 0,
+        "drain": 0
+      },
+      "swap_exceptions": 0,
+      "stderr_bytes": 0,
+      "decisions": {
+        "earlier": {
+          "upgrade_with_options": 174,
+          "upgrade_candidates": 501,
+          "upgrade_stopped": 0,
+          "upgrade_changed_target": 54,
+          "arrival_multiple": 5,
+          "arrival_changed": 4
+        }
+      },
+      "sources_match": true
+    }
+  ],
+  "jobs": 24852,
+  "rounds": 1860571,
+  "matched_rounds": 96350
+}

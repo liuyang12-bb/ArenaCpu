@@ -1,0 +1,274 @@
+{
+  "runs": 42,
+  "groups": [
+    {
+      "rounds": 240,
+      "cpu": 3,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2901,
+      "present": [
+        "gpu_norm",
+        "host_aware",
+        "host_rank",
+        "idle",
+        "prop",
+        "share"
+      ],
+      "missing_main": []
+    },
+    {
+      "rounds": 240,
+      "cpu": 6,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2901,
+      "present": [
+        "gpu_norm",
+        "host_aware",
+        "host_rank",
+        "idle",
+        "prop",
+        "share"
+      ],
+      "missing_main": []
+    },
+    {
+      "rounds": 1440,
+      "cpu": 3,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2901,
+      "present": [
+        "gpu_norm",
+        "gpu_rank",
+        "host_arrival",
+        "host_aware",
+        "host_rank",
+        "host_upgrade",
+        "idle",
+        "prop",
+        "share"
+      ],
+      "missing_main": []
+    },
+    {
+      "rounds": 1440,
+      "cpu": 3,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2902,
+      "present": [
+        "host_aware",
+        "host_rank",
+        "share"
+      ],
+      "missing_main": [
+        "gpu_norm",
+        "idle",
+        "prop"
+      ]
+    },
+    {
+      "rounds": 1440,
+      "cpu": 3,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2903,
+      "present": [
+        "host_aware",
+        "host_rank",
+        "share"
+      ],
+      "missing_main": [
+        "gpu_norm",
+        "idle",
+        "prop"
+      ]
+    },
+    {
+      "rounds": 1440,
+      "cpu": 6,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2901,
+      "present": [
+        "gpu_norm",
+        "gpu_rank",
+        "host_arrival",
+        "host_aware",
+        "host_rank",
+        "host_upgrade",
+        "idle",
+        "prop",
+        "share"
+      ],
+      "missing_main": []
+    },
+    {
+      "rounds": 1440,
+      "cpu": 6,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2902,
+      "present": [
+        "host_aware",
+        "host_rank",
+        "share"
+      ],
+      "missing_main": [
+        "gpu_norm",
+        "idle",
+        "prop"
+      ]
+    },
+    {
+      "rounds": 1440,
+      "cpu": 6,
+      "ram": 62.5,
+      "percent": 50,
+      "supply": 1.1,
+      "skip_rounds": 0,
+      "input_map": "cards",
+      "overhead": "arena",
+      "seed": 2903,
+      "present": [
+        "host_aware",
+        "host_rank",
+        "share"
+      ],
+      "missing_main": [
+        "gpu_norm",
+        "idle",
+        "prop"
+      ]
+    }
+  ],
+  "sources": {
+    "arena_commit": "87b09e9109158e351803a940ef089b75d581485a",
+    "arena_db_sha256": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+    "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b",
+    "executor_sha256": "799e9ecfc7fc488ea30de99eb3cf4370032d5b37a7d13002c1b5a806341f6244",
+    "topology_sha256": "4ba03097d4d3613dd01f842246b50cadd0e58b59e413f2cc44feaa89a46c76ac",
+    "trace_sha256": "2a11843d629c9438ba3eedaa81b16d4ec240c0e42870accb7c8fb1ec308dbb55",
+    "fast_sha256": "64f6e590ab684eac132061135ed2a8ebca075019dc4258e63296125e9493f741",
+    "fast_extra_sha256": "2238e66c9eb9a5f1f96a76d02d6190a3a4413d945d6a222b8f89b42a3994abec",
+    "guard_sha256": "e1301bb573a66c6a66c127aefc2bbe86f0299bea07918ca73370df6e6e728866"
+  },
+  "versions": {
+    "launcher_sha256": {
+      "865f75586990f86070a6588e33e1c23afc3e6b4d4669fd94e5207bb06dbfd10d": [
+        "r1440_c3_s2901_gpu_norm",
+        "r1440_c3_s2901_gpu_rank",
+        "r1440_c3_s2901_host_arrival",
+        "r1440_c3_s2901_host_aware",
+        "r1440_c3_s2901_host_rank",
+        "r1440_c3_s2901_host_upgrade",
+        "r1440_c3_s2901_idle",
+        "r1440_c3_s2901_prop",
+        "r1440_c3_s2901_share",
+        "r1440_c3_s2902_host_aware",
+        "r1440_c3_s2902_host_rank",
+        "r1440_c3_s2902_share",
+        "r1440_c3_s2903_host_aware",
+        "r1440_c3_s2903_host_rank",
+        "r1440_c3_s2903_share",
+        "r1440_c6_s2901_gpu_norm",
+        "r1440_c6_s2901_gpu_rank",
+        "r1440_c6_s2901_host_arrival",
+        "r1440_c6_s2901_host_aware",
+        "r1440_c6_s2901_host_rank",
+        "r1440_c6_s2901_host_upgrade",
+        "r1440_c6_s2901_idle",
+        "r1440_c6_s2901_prop",
+        "r1440_c6_s2901_share",
+        "r1440_c6_s2902_host_aware",
+        "r1440_c6_s2902_host_rank",
+        "r1440_c6_s2902_share",
+        "r1440_c6_s2903_host_aware",
+        "r1440_c6_s2903_host_rank",
+        "r1440_c6_s2903_share",
+        "r240_c3_s2901_gpu_norm",
+        "r240_c3_s2901_host_aware",
+        "r240_c3_s2901_host_rank",
+        "r240_c3_s2901_idle",
+        "r240_c3_s2901_prop",
+        "r240_c3_s2901_share",
+        "r240_c6_s2901_gpu_norm",
+        "r240_c6_s2901_host_aware",
+        "r240_c6_s2901_host_rank",
+        "r240_c6_s2901_idle",
+        "r240_c6_s2901_prop",
+        "r240_c6_s2901_share"
+      ]
+    },
+    "policy_sha256": {
+      "a4551427f0c65ce6c506111e1080973bb973f63aabce977d2e9207a0d04af57d": [
+        "r1440_c3_s2901_gpu_norm",
+        "r1440_c3_s2901_gpu_rank",
+        "r1440_c3_s2901_host_arrival",
+        "r1440_c3_s2901_host_aware",
+        "r1440_c3_s2901_host_rank",
+        "r1440_c3_s2901_host_upgrade",
+        "r1440_c3_s2901_idle",
+        "r1440_c3_s2902_host_aware",
+        "r1440_c3_s2902_host_rank",
+        "r1440_c3_s2903_host_aware",
+        "r1440_c3_s2903_host_rank",
+        "r1440_c6_s2901_gpu_norm",
+        "r1440_c6_s2901_gpu_rank",
+        "r1440_c6_s2901_host_arrival",
+        "r1440_c6_s2901_host_aware",
+        "r1440_c6_s2901_host_rank",
+        "r1440_c6_s2901_host_upgrade",
+        "r1440_c6_s2901_idle",
+        "r1440_c6_s2902_host_aware",
+        "r1440_c6_s2902_host_rank",
+        "r1440_c6_s2903_host_aware",
+        "r1440_c6_s2903_host_rank",
+        "r240_c3_s2901_gpu_norm",
+        "r240_c3_s2901_host_aware",
+        "r240_c3_s2901_host_rank",
+        "r240_c3_s2901_idle",
+        "r240_c6_s2901_gpu_norm",
+        "r240_c6_s2901_host_aware",
+        "r240_c6_s2901_host_rank",
+        "r240_c6_s2901_idle"
+      ]
+    }
+  },
+  "mixed_versions": [],
+  "checks": "Drained, same job identities, reconstructed submission clock, inputs and sources.",
+  "aggregation": "Equal weight for each paired seed within a scenario. The trace is shared.",
+  "scopes": "Follow each cohort through completion. Early [0,240), busy [960,1440). Sensitive combines cpu_sensitive and cpu_cache_sensitive. Cohorts overlap.",
+  "slowdown": "Pairs list counts. Summary gives the mean across seeds of affected job percentages.",
+  "gain": "100 * (control - policy) / control. Blank if control is zero. Positive favors policy."
+}

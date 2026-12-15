@@ -1,0 +1,661 @@
+{
+  "sample": "recheck",
+  "runs": 64,
+  "checked_jobs": 10240,
+  "analysis_sha256": "81a95205c49b96a16ae6c49f338663c60a3165459a1e27e206d8a169a6b6c1d0",
+  "source_sha256": "4f1d288e63e63b9cfab22e74a099192399597ffbfc2289918379e8d10ac8ae72",
+  "definition": "Pool jobs through drain including zero waits. Nearest-rank P95. Run time includes charged placement intervals. Delta is policy minus Share. Maxima break ties by earliest seed then job alias.",
+  "primary": {
+    "mix": 90,
+    "policy": "native",
+    "control": "share",
+    "jobs": 1280,
+    "levels": {
+      "mean_initial_wait_s": 199.6875,
+      "mean_resume_wait_s": 0.0,
+      "mean_queue_s": 199.6875,
+      "mean_run_s": 10462.734375,
+      "mean_jct_s": 10662.421875,
+      "p95_initial_wait_s": 1200,
+      "max_initial_wait_s": 7200,
+      "p95_resume_wait_s": 0,
+      "max_resume_wait_s": 0,
+      "p95_queue_s": 1200,
+      "max_queue_s": 7200
+    },
+    "share": {
+      "mean_initial_wait_s": 164.296875,
+      "mean_resume_wait_s": 0.234375,
+      "mean_queue_s": 164.53125,
+      "mean_run_s": 11430.0,
+      "mean_jct_s": 11594.53125,
+      "p95_initial_wait_s": 900,
+      "max_initial_wait_s": 8100,
+      "p95_resume_wait_s": 0,
+      "max_resume_wait_s": 300,
+      "p95_queue_s": 900,
+      "max_queue_s": 8100
+    },
+    "faster": 805,
+    "equal": 148,
+    "slower": 327,
+    "worst_ratio": {
+      "seed": 3803,
+      "job": "job_002",
+      "family": "moe",
+      "requested_gpus": 1,
+      "template": "low_sensitivity",
+      "jct_ratio": 6.857142857142857,
+      "policy": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 14400,
+        "jct_s": 14400
+      },
+      "share": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 2100,
+        "jct_s": 2100
+      },
+      "delta": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 12300,
+        "jct_s": 12300
+      }
+    },
+    "worst_delta": {
+      "seed": 3802,
+      "job": "job_021",
+      "family": "moe",
+      "requested_gpus": 1,
+      "template": "low_sensitivity",
+      "jct_ratio": 2.3943661971830985,
+      "policy": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 102000,
+        "jct_s": 102000
+      },
+      "share": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 42600,
+        "jct_s": 42600
+      },
+      "delta": {
+        "initial_wait_s": 0,
+        "resume_wait_s": 0,
+        "queue_s": 0,
+        "run_s": 59400,
+        "jct_s": 59400
+      }
+    }
+  },
+  "comparisons": [
+    {
+      "mix": 90,
+      "policy": "native",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 199.6875,
+        "mean_resume_wait_s": 0.0,
+        "mean_queue_s": 199.6875,
+        "mean_run_s": 10462.734375,
+        "mean_jct_s": 10662.421875,
+        "p95_initial_wait_s": 1200,
+        "max_initial_wait_s": 7200,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 0,
+        "p95_queue_s": 1200,
+        "max_queue_s": 7200
+      },
+      "share": {
+        "mean_initial_wait_s": 164.296875,
+        "mean_resume_wait_s": 0.234375,
+        "mean_queue_s": 164.53125,
+        "mean_run_s": 11430.0,
+        "mean_jct_s": 11594.53125,
+        "p95_initial_wait_s": 900,
+        "max_initial_wait_s": 8100,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 300,
+        "p95_queue_s": 900,
+        "max_queue_s": 8100
+      },
+      "faster": 805,
+      "equal": 148,
+      "slower": 327,
+      "worst_ratio": {
+        "seed": 3803,
+        "job": "job_002",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "low_sensitivity",
+        "jct_ratio": 6.857142857142857,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 14400,
+          "jct_s": 14400
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 2100,
+          "jct_s": 2100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 12300,
+          "jct_s": 12300
+        }
+      },
+      "worst_delta": {
+        "seed": 3802,
+        "job": "job_021",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "low_sensitivity",
+        "jct_ratio": 2.3943661971830985,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 102000,
+          "jct_s": 102000
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 42600,
+          "jct_s": 42600
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 59400,
+          "jct_s": 59400
+        }
+      }
+    },
+    {
+      "mix": 90,
+      "policy": "target",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 177.890625,
+        "mean_resume_wait_s": 0.0,
+        "mean_queue_s": 177.890625,
+        "mean_run_s": 10020.46875,
+        "mean_jct_s": 10198.359375,
+        "p95_initial_wait_s": 1200,
+        "max_initial_wait_s": 4800,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 0,
+        "p95_queue_s": 1200,
+        "max_queue_s": 4800
+      },
+      "share": {
+        "mean_initial_wait_s": 164.296875,
+        "mean_resume_wait_s": 0.234375,
+        "mean_queue_s": 164.53125,
+        "mean_run_s": 11430.0,
+        "mean_jct_s": 11594.53125,
+        "p95_initial_wait_s": 900,
+        "max_initial_wait_s": 8100,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 300,
+        "p95_queue_s": 900,
+        "max_queue_s": 8100
+      },
+      "faster": 871,
+      "equal": 133,
+      "slower": 276,
+      "worst_ratio": {
+        "seed": 3804,
+        "job": "job_011",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "cpu_sensitive",
+        "jct_ratio": 7.0,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 14700,
+          "jct_s": 14700
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 2100,
+          "jct_s": 2100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 12600,
+          "jct_s": 12600
+        }
+      },
+      "worst_delta": {
+        "seed": 3807,
+        "job": "job_009",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "low_sensitivity",
+        "jct_ratio": 4.481481481481482,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 36300,
+          "jct_s": 36300
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8100,
+          "jct_s": 8100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 28200,
+          "jct_s": 28200
+        }
+      }
+    },
+    {
+      "mix": 90,
+      "policy": "free",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 8.90625,
+        "mean_resume_wait_s": 76.40625,
+        "mean_queue_s": 85.3125,
+        "mean_run_s": 8995.78125,
+        "mean_jct_s": 9081.09375,
+        "p95_initial_wait_s": 0,
+        "max_initial_wait_s": 3000,
+        "p95_resume_wait_s": 300,
+        "max_resume_wait_s": 4500,
+        "p95_queue_s": 300,
+        "max_queue_s": 5400
+      },
+      "share": {
+        "mean_initial_wait_s": 164.296875,
+        "mean_resume_wait_s": 0.234375,
+        "mean_queue_s": 164.53125,
+        "mean_run_s": 11430.0,
+        "mean_jct_s": 11594.53125,
+        "p95_initial_wait_s": 900,
+        "max_initial_wait_s": 8100,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 300,
+        "p95_queue_s": 900,
+        "max_queue_s": 8100
+      },
+      "faster": 1084,
+      "equal": 43,
+      "slower": 153,
+      "worst_ratio": {
+        "seed": 3803,
+        "job": "job_002",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "low_sensitivity",
+        "jct_ratio": 5.857142857142857,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 12300,
+          "jct_s": 12300
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 2100,
+          "jct_s": 2100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 10200,
+          "jct_s": 10200
+        }
+      },
+      "worst_delta": {
+        "seed": 3807,
+        "job": "job_009",
+        "family": "moe",
+        "requested_gpus": 1,
+        "template": "low_sensitivity",
+        "jct_ratio": 4.444444444444445,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 36000,
+          "jct_s": 36000
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8100,
+          "jct_s": 8100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 27900,
+          "jct_s": 27900
+        }
+      }
+    },
+    {
+      "mix": 30,
+      "policy": "native",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 203.4375,
+        "mean_resume_wait_s": 5.625,
+        "mean_queue_s": 209.0625,
+        "mean_run_s": 10746.5625,
+        "mean_jct_s": 10955.625,
+        "p95_initial_wait_s": 1200,
+        "max_initial_wait_s": 6000,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 2400,
+        "p95_queue_s": 1200,
+        "max_queue_s": 6000
+      },
+      "share": {
+        "mean_initial_wait_s": 394.921875,
+        "mean_resume_wait_s": 1.875,
+        "mean_queue_s": 396.796875,
+        "mean_run_s": 12363.515625,
+        "mean_jct_s": 12760.3125,
+        "p95_initial_wait_s": 3900,
+        "max_initial_wait_s": 13200,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 1200,
+        "p95_queue_s": 3900,
+        "max_queue_s": 13200
+      },
+      "faster": 869,
+      "equal": 147,
+      "slower": 264,
+      "worst_ratio": {
+        "seed": 3806,
+        "job": "job_008",
+        "family": "moe",
+        "requested_gpus": 2,
+        "template": "low_sensitivity",
+        "jct_ratio": 5.6,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8400,
+          "jct_s": 8400
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 1500,
+          "jct_s": 1500
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 6900,
+          "jct_s": 6900
+        }
+      },
+      "worst_delta": {
+        "seed": 3807,
+        "job": "job_009",
+        "family": "moe",
+        "requested_gpus": 4,
+        "template": "low_sensitivity",
+        "jct_ratio": 4.275862068965517,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 37200,
+          "jct_s": 37200
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8700,
+          "jct_s": 8700
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 28500,
+          "jct_s": 28500
+        }
+      }
+    },
+    {
+      "mix": 30,
+      "policy": "target",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 197.109375,
+        "mean_resume_wait_s": 1.640625,
+        "mean_queue_s": 198.75,
+        "mean_run_s": 10702.265625,
+        "mean_jct_s": 10901.015625,
+        "p95_initial_wait_s": 1200,
+        "max_initial_wait_s": 6300,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 600,
+        "p95_queue_s": 1200,
+        "max_queue_s": 6300
+      },
+      "share": {
+        "mean_initial_wait_s": 394.921875,
+        "mean_resume_wait_s": 1.875,
+        "mean_queue_s": 396.796875,
+        "mean_run_s": 12363.515625,
+        "mean_jct_s": 12760.3125,
+        "p95_initial_wait_s": 3900,
+        "max_initial_wait_s": 13200,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 1200,
+        "p95_queue_s": 3900,
+        "max_queue_s": 13200
+      },
+      "faster": 897,
+      "equal": 130,
+      "slower": 253,
+      "worst_ratio": {
+        "seed": 3806,
+        "job": "job_023",
+        "family": "moe",
+        "requested_gpus": 2,
+        "template": "cpu_cache_sensitive",
+        "jct_ratio": 7.166666666666667,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 12900,
+          "jct_s": 12900
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 1800,
+          "jct_s": 1800
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 11100,
+          "jct_s": 11100
+        }
+      },
+      "worst_delta": {
+        "seed": 3807,
+        "job": "job_009",
+        "family": "moe",
+        "requested_gpus": 4,
+        "template": "low_sensitivity",
+        "jct_ratio": 4.206896551724138,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 36600,
+          "jct_s": 36600
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8700,
+          "jct_s": 8700
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 27900,
+          "jct_s": 27900
+        }
+      }
+    },
+    {
+      "mix": 30,
+      "policy": "free",
+      "control": "share",
+      "jobs": 1280,
+      "levels": {
+        "mean_initial_wait_s": 2.578125,
+        "mean_resume_wait_s": 60.703125,
+        "mean_queue_s": 63.28125,
+        "mean_run_s": 9440.625,
+        "mean_jct_s": 9503.90625,
+        "p95_initial_wait_s": 0,
+        "max_initial_wait_s": 900,
+        "p95_resume_wait_s": 300,
+        "max_resume_wait_s": 4200,
+        "p95_queue_s": 300,
+        "max_queue_s": 4200
+      },
+      "share": {
+        "mean_initial_wait_s": 394.921875,
+        "mean_resume_wait_s": 1.875,
+        "mean_queue_s": 396.796875,
+        "mean_run_s": 12363.515625,
+        "mean_jct_s": 12760.3125,
+        "p95_initial_wait_s": 3900,
+        "max_initial_wait_s": 13200,
+        "p95_resume_wait_s": 0,
+        "max_resume_wait_s": 1200,
+        "p95_queue_s": 3900,
+        "max_queue_s": 13200
+      },
+      "faster": 1084,
+      "equal": 54,
+      "slower": 142,
+      "worst_ratio": {
+        "seed": 3803,
+        "job": "job_021",
+        "family": "moe",
+        "requested_gpus": 4,
+        "template": "low_sensitivity",
+        "jct_ratio": 5.0,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 10500,
+          "jct_s": 10500
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 2100,
+          "jct_s": 2100
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8400,
+          "jct_s": 8400
+        }
+      },
+      "worst_delta": {
+        "seed": 3807,
+        "job": "job_009",
+        "family": "moe",
+        "requested_gpus": 4,
+        "template": "low_sensitivity",
+        "jct_ratio": 4.068965517241379,
+        "policy": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 35400,
+          "jct_s": 35400
+        },
+        "share": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 8700,
+          "jct_s": 8700
+        },
+        "delta": {
+          "initial_wait_s": 0,
+          "resume_wait_s": 0,
+          "queue_s": 0,
+          "run_s": 26700,
+          "jct_s": 26700
+        }
+      }
+    }
+  ]
+}

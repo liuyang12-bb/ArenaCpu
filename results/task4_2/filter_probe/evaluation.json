@@ -1,0 +1,112 @@
+{
+  "post_hoc": true,
+  "audit_sha256": "38d8e906aa868ae73c39f729d3b821e8abb6fbc0422f4886b129fc3d6cc9e769",
+  "files": {
+    "m30_l3_c6_s4201_balance": {
+      "jobs.json": "e81d40ebc073993568acd166c81d3db4d2d720748a4bcc0a11c86a2dbcad50a0",
+      "run.json": "d3968199bedcddb805643709b16e8fe355c5304a512691069d8322883743283a",
+      "metrics.json": "9c3c510c788232924332e854b02e024a9ddd780139dcde1b2dcb4cbaf2bcedef",
+      "rounds.jsonl.gz": "73a2a5fbfb7f4c8aa7eb512bf2e73cdb02602db3fdfe64f7b19913356380db0f"
+    },
+    "m30_l3_c6_s4202_balance": {
+      "jobs.json": "2ab7f11d37fd559974cc2cb6196e6084f0b2763a4864e82ba5db5b417f211e46",
+      "run.json": "ec588dac91df5cc425fea59410e15d0d44cb5f27db85fef0023944dae2f99706",
+      "metrics.json": "7d21d157e41b468ae5ba95ace3b837c15a0b2c907adc20744105fb5e970d083c",
+      "rounds.jsonl.gz": "0d0ad5d66adb69fff300917f951ae844e783564db4e8b30c56837ca7ea740fb7"
+    },
+    "m30_l3_c6_s4203_balance": {
+      "jobs.json": "be1df6c40651a0010ac814318d51fc6ca2a247d9f37a65da090e328ea3573dfe",
+      "run.json": "8fede278e570d0145956d43b0b8b7e4a44b7c1da3e15981969841ec36a6e70ad",
+      "metrics.json": "7f2a2956600897e66356d67e8a3af22b5e2ad971f0ac4fd52ae2807e20e473a5",
+      "rounds.jsonl.gz": "2bf954327cdd051520d8d1b905254adc60c610df67cc1cf6cd931ef614c4f6f4"
+    },
+    "m30_l3_c6_s4204_balance": {
+      "jobs.json": "82560e58ef1a8c5446fbf755efc6ca9f6a37ab16c05719ffbcbdad09e7cdc05d",
+      "run.json": "3df9dc2fa9bac3f6213579eaa01ccc78ff145547e7e8f5045bbe014a8d5b2098",
+      "metrics.json": "f64033d74c404c8228f9d773ee2a0e88939e53aa9f0affc8310e1c1f68b2d0fd",
+      "rounds.jsonl.gz": "5559369799327de98e74657eb1030035ed48397025e9624382fd47359437939f"
+    },
+    "m30_l3_c6_s4205_balance": {
+      "jobs.json": "21cfde29d19135282d1b1c0896bde845df906792004647388e8a559872e939e0",
+      "run.json": "b8f7908929bb08fb5d1374dae67638d4c68474adc0ce75757b75c4ab16a00b7d",
+      "metrics.json": "380c29be45e9fe57468b4d1a60b5b017bcaadcd5786af536535149c9c738bee6",
+      "rounds.jsonl.gz": "d8dec5e27f34f2b6d28e9b087a375c7152e1a8c2f805c4d109e509d335c27be2"
+    },
+    "m30_l3_c6_s4206_balance": {
+      "jobs.json": "05c457cf4c58e60c2b4e3cd4a45925a6833bd35f4a45aae2094680eb0994c2c0",
+      "run.json": "a04c0d8be6c82419bbd615449d007bdd5c41a2312a4442eaeddf94be1739d144",
+      "metrics.json": "1e0ae52fcb64795d44b2ebb73d8f466f99ac6301878419fa273e07b9a5f11a09",
+      "rounds.jsonl.gz": "2fd262b578a6f809ead914efce4d6c62af9afdef882a047a1e860b5090c17eb6"
+    },
+    "m30_l3_c6_s4207_balance": {
+      "jobs.json": "70c8bda7012f6421ee9416c7cbc667d0d59b27cc7ea4f0804ba7a32e5a8bc79e",
+      "run.json": "19c8dd1790b7e8e16e1f358432420fd4f29e823caf57785433998ff64455374c",
+      "metrics.json": "3c017c221fb1badbfe2317b3bc190a4d00dafa299dc9ca3bc85c89c1bc5c24c5",
+      "rounds.jsonl.gz": "c298bd4e1858f115f7dac757ae204175dc969ab3504ea1a3aa2706bb703c88ba"
+    },
+    "m30_l3_c6_s4208_balance": {
+      "jobs.json": "82dc84c10f7143c630c1d48179a4939f5a9855ae3af266b477d5e223c7189104",
+      "run.json": "3ec8ecf365bbf5e397daaabd67384ca4e2446b0bfd946f4a702576b1979223f6",
+      "metrics.json": "d4b607be604063d6883a8ddef73ac66a6f588a087fe478d8874622a625b51a2b",
+      "rounds.jsonl.gz": "91aa09a630c400309d6c6aacda87ba66b572498d532eaa4ada1d1bf4eb9b965f"
+    }
+  },
+  "recheck_freeze_sha256": "1bafc2398d747223e0b52a128a6882716c9135a318588584e1dbad92293b4a1e",
+  "comparisons": [
+    {
+      "policy": "balance",
+      "control": "unfiltered",
+      "windows": 8,
+      "jobs": 1280,
+      "gain_pct": -0.2675747993188926,
+      "lo95": -1.2502201091741494,
+      "hi95": 0.7500118298395919,
+      "wins": 3,
+      "mean_jct_s": 8694.84375,
+      "p95_jct_s": 22200,
+      "mean_queue_s": 79.453125,
+      "control_mean_jct_s": 8671.640625,
+      "control_p95_jct_s": 21900,
+      "control_mean_queue_s": 60.0,
+      "saved_s": -23.203125
+    },
+    {
+      "policy": "balance",
+      "control": "share",
+      "windows": 8,
+      "jobs": 1280,
+      "gain_pct": 21.747384407694902,
+      "lo95": 19.445148213833296,
+      "hi95": 23.223619966683895,
+      "wins": 8,
+      "mean_jct_s": 8694.84375,
+      "p95_jct_s": 22200,
+      "mean_queue_s": 79.453125,
+      "control_mean_jct_s": 11111.25,
+      "control_p95_jct_s": 27600,
+      "control_mean_queue_s": 219.375,
+      "saved_s": 2416.40625
+    }
+  ],
+  "time_rejected": 412,
+  "unfiltered_would_fail": 91,
+  "balance_totals": {
+    "pair_trials": 1780,
+    "pair_commits": 447,
+    "pair_cards": 1092,
+    "pair_grow": 271,
+    "pair_htc": 25,
+    "pair_swap": 151,
+    "pair_rounds": 267,
+    "pair_gain_sum": 25.166129382732713,
+    "pair_budget_spent": 140,
+    "pair_saved_s": 258582.37611376497,
+    "pair_commit_searches": 598,
+    "peak_upgrade_steps": 10
+  },
+  "output_sha256": {
+    "filter_pairs.csv": "48f230c2218e52c89c024c6da72c0aa7bb1ae42a0b54cd5ac2ac45f661e502ce",
+    "filter_summary.csv": "a0b500578373f27250d717b5ce4bd779549d24d1de6386e8d74fe82368d197ae"
+  },
+  "method": "Positive means lower pooled mean JCT for Balance. 5000 paired whole-window draws, seed 3301. Differences include subsequent closed-loop effects on the same historical jobs."
+}

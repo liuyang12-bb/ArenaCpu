@@ -1,0 +1,20 @@
+{
+  "stage": "dev",
+  "post_hoc": true,
+  "output_sha256": {
+    "widths.csv": "c70de8b4fa11a115fbbcf95cbfe9c9bd8ee06ca316851263fd413cbcfa49dae8",
+    "actions.csv": "41bc54c63fa4a59a7a4afdbd217be06ac504ad0d93bea66966fc194e715335c9",
+    "moves.csv": "11e0d6fa05462ec80970d448fbb01e05b617cc6a61461d693cbd90cdd866f40b",
+    "move_windows.csv": "4c8c90a5de290640e672ba4075f0ab3a82de38f603895e2d58c4e3e5d4d38e62",
+    "move_detail.csv": "3423376684ade288ea984200f726171a85ea4343af332290b448f2684bf0d038",
+    "increments.csv": "882610cd64c8f588a0530e1f0d7c33a08aa60c2f1af737790fe0e188d5e4bc45"
+  },
+  "analysis_sha256": "ebadf6e94bb204dc23e66275ff0deddb1ecd0bd323db890ec96e032c786ce406",
+  "source_sha256": "cdc8e5ee243a7848baf7a0182002cd314ed289239ea4a3582c6bcb397a242d7e",
+  "inherited_sha256": "f610fff8d502ca18c256aaa7336b1b185881f0509d532884eeba93dc28fa5251",
+  "increments": "Adjacent available variants with exploratory whole-window paired intervals.",
+  "sizes": "Within-window quartiles of predicted initial single-card time. Positive means saved.",
+  "widths": "Active job-rounds grouped by requested and assigned cards. First grants count each job once.",
+  "phase_pairs": "Winner versus each control. Submission uses rounds before the frozen cutoff. Residence savings and contributions are normalized by all jobs and control JCT.",
+  "moves": "Committed pairs only. Each event uses the final slot owners in its own round. Donor intent is target type with cards remaining. Receiver intent is target type with twice cards for grow or cards for htc. Later ordinary upgrades may change either intent. Percentages divide by pair count. Empty samples are blank. Gain is a forecast, not JCT."
+}

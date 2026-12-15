@@ -1,0 +1,174 @@
+{
+  "design": "post-hoc paired 2^3 and six one-at-a-time ablations",
+  "freeze_sha256": "16b392b0e289d538286154e7a805febc800dfc73e0db9b05137c55c5ad398ec7",
+  "addendum_sha256": "9a839ab8fb38ac0208a8c8468e2004bfb09821703c65e473d5fecc26233b4121",
+  "audit_sha256": "741a3492b841ec8d10b702005b338727034039783a91a8888597e8ec03d454f3",
+  "output_sha256": {
+    "runs.csv": "af962900f96e82f94414544f72d726b45a9ed5143ad1e88dbe9928816164a100",
+    "actions.csv": "331538b448901deea4eeeba25f1e6b69d2978a5230e42a44b13d3223435857a7",
+    "summary.csv": "3d297b406bcf234571ba9a447436551b7ba688fc7e35447e37471834b2526757",
+    "pairs.csv": "3bf068a08297f908b4ba2cf864d28581a3aa0f4ff7c52388e520e98d69bb84dc",
+    "shapley.csv": "9e2093271a7817a86e2c53c3850ed7a548a3377775de2e0a8cc523c4793195b5",
+    "arms.csv": "0dd25622930aff0720e62adb542387bf4bca328833f3f517843f4f066d03b31d",
+    "effects.csv": "36e717e106967f4482a39d4b3a500a4757f20949e37ba887baf0db37e06c167b"
+  },
+  "comparisons": [
+    [
+      "order_only",
+      "share"
+    ],
+    [
+      "arrival",
+      "share"
+    ],
+    [
+      "both",
+      "share"
+    ],
+    [
+      "resource",
+      "share"
+    ],
+    [
+      "resource_restart",
+      "share"
+    ],
+    [
+      "resource_arrival",
+      "share"
+    ],
+    [
+      "priority",
+      "share"
+    ],
+    [
+      "no_cpu",
+      "share"
+    ],
+    [
+      "no_cache",
+      "share"
+    ],
+    [
+      "no_host",
+      "share"
+    ],
+    [
+      "no_preview",
+      "share"
+    ],
+    [
+      "no_cross",
+      "share"
+    ],
+    [
+      "no_transfer",
+      "share"
+    ],
+    [
+      "resource_restart",
+      "order_only"
+    ],
+    [
+      "resource_arrival",
+      "arrival"
+    ],
+    [
+      "priority",
+      "both"
+    ],
+    [
+      "both",
+      "order_only"
+    ],
+    [
+      "resource_arrival",
+      "resource"
+    ],
+    [
+      "priority",
+      "resource_restart"
+    ],
+    [
+      "both",
+      "arrival"
+    ],
+    [
+      "resource_restart",
+      "resource"
+    ],
+    [
+      "priority",
+      "resource_arrival"
+    ],
+    [
+      "priority",
+      "no_cpu"
+    ],
+    [
+      "priority",
+      "no_cache"
+    ],
+    [
+      "priority",
+      "no_host"
+    ],
+    [
+      "priority",
+      "no_preview"
+    ],
+    [
+      "priority",
+      "no_cross"
+    ],
+    [
+      "priority",
+      "no_transfer"
+    ],
+    [
+      "priority",
+      "resource"
+    ],
+    [
+      "priority",
+      "order_only"
+    ],
+    [
+      "priority",
+      "arrival"
+    ],
+    [
+      "no_cache",
+      "no_host"
+    ],
+    [
+      "no_cpu",
+      "no_host"
+    ],
+    [
+      "no_host",
+      "both"
+    ]
+  ],
+  "modules": {
+    "task4_4_analysis": "5f4ba9e4b640c828d4cc1666a72a070cca02a95d22864afa9be3d7d48d045f2c",
+    "task4_3_analysis": "6d74445576ed3b643530cdac717e058eea71900b81efb10fd2d53c9d821cb623",
+    "task3_1_analysis": "e359cc2b590769d9db7807e80b4714a9b44d32d0ba8372ae7eb574cc9bbaa423",
+    "task3_6_analysis": "c665774665340513915ff3ee13fc2bdb06b0b01ba8165b3f5295e27d4a86f2bd",
+    "task3_3_analysis": "44c2f2ec93ea269a91f3575d0719afbf3e81f0cfaad4db4c73843d30a3a17fe1"
+  },
+  "seeds": [
+    4601,
+    4602,
+    4603,
+    4604,
+    4605,
+    4606,
+    4607,
+    4608
+  ],
+  "draws": 5000,
+  "random_seed": 3301,
+  "gain": "100*(control-policy)/control with all jobs included until drain",
+  "contribution": "Shapley using all six orders, in seconds or percentage points against Share. Only the three factorial effects sum to the total. B marginal contrasts are nonadditive."
+}

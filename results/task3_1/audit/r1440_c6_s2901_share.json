@@ -1,0 +1,41 @@
+{
+  "run": "r1440_c6_s2901_share",
+  "rounds": 44361,
+  "jobs": 794,
+  "active_job_rounds": 547108,
+  "queued_job_rounds": 242,
+  "changes": 2231,
+  "cards_by_lookup": {
+    "exact": 3968351,
+    "native_fallback": 778736
+  },
+  "gpu_rounds": {
+    "early": 95713,
+    "middle": 650248,
+    "busy": 612692,
+    "drain": 3388434
+  },
+  "full_rounds": {
+    "early": 0,
+    "middle": 37,
+    "busy": 454,
+    "drain": 177
+  },
+  "peak_queue": {
+    "early": 0,
+    "middle": 2,
+    "busy": 6,
+    "drain": 0
+  },
+  "queue_job_rounds_by_phase": {
+    "early": 0,
+    "middle": 9,
+    "busy": 233,
+    "drain": 0
+  },
+  "swap_exceptions": 0,
+  "stderr_bytes": 0,
+  "decisions": {},
+  "sources_match": true,
+  "matched_rounds": 1440
+}

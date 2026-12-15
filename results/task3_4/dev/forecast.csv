@@ -1,0 +1,6 @@
+cpu,policy,action,observations,started_or_recovered,restart_retry_after_veto,median_predicted_delay_s,median_observed_delay_s,recovered_by_estimate,mean_finish_error_s,median_finish_error_s,median_abs_finish_error_s
+6,admit,veto,21,21,4,2100.0,900.0,,-85387.22538033396,-57527.380000000005,109014.6176
+6,combined,veto,21,21,5,2100.0,1200.0,,-73929.61694891777,-67573.36800000002,79427.38
+6,joint_retry,accept,26,16,,77700.0,225450.0,1,-61754.88207423307,-45909.578164987965,52948.0152723808
+6,recover,accept,29,22,,102600.0,89250.0,11,-43478.07572832911,-7746.10235844156,30569.207000000002
+6,retry_only,accept,27,20,,89700.0,211350.0,1,-76776.81932296816,-56793.37318507495,97955.13399999996

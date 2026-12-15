@@ -1,0 +1,15 @@
+{
+  "audit_sha256": "94951780d3f7b5b22c011874483f1889bc10e310a8d476d9cdda85057977323c",
+  "seeds": [
+    3311,
+    3312,
+    3313,
+    3314,
+    3315
+  ],
+  "jobs": 256,
+  "submission_rounds": 35,
+  "differences": "Policy minus control in simulated seconds. Positive means longer. Mean deltas use one row per job and label. Counts and cumulative seconds sum across seeds. No new arrivals in drain.",
+  "partitions": "Initial + resume and submission + drain each equal total wait. Fifth 1 covers rounds 0-6 and fifth 5 covers 28-34. By-job lists follow ascending seed order. Net shares can be negative or exceed 100 percent when savings offset losses. Gross shares ignore savings.",
+  "ranking": "Zero-based rounds. Pre ends before first Host-Rank pending snapshot. Queued period spans that snapshot through round 34. Arrivals log multi-option choices. Upgrades log steps with candidates. The logged Arena alternative uses the current Host-Rank state. Predicted gains use seconds of reference service over one round. First divergent placements report GPU type and count after the full round in changed-job order. A single decision's causal effect is unknown."
+}

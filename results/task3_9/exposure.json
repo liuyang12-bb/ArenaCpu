@@ -1,0 +1,62 @@
+{
+  "analysis_sha256": "c143ae1e81656dbc6a146b2ebcd7e82c524487e2fe32d8f5ab81432f47f20efb",
+  "code": "cc3893d9f6a31b76bb809ad2f42ad6de77e626be78219cf4ed0860fccb95582a",
+  "notes": "90% Native vs Share. harm = JCT > 1.1 times Share. Descriptive, conditioned on actual placements.",
+  "upgrade": {
+    "share": {
+      "upgrade_passes": 605,
+      "ten_steps": 80,
+      "zero_steps": 83
+    },
+    "native": {
+      "upgrade_passes": 576,
+      "ten_steps": 134,
+      "zero_steps": 77
+    }
+  },
+  "all": {
+    "jobs": 1280,
+    "slower_10": 230,
+    "slower_50": 85,
+    "slower_100": 37,
+    "fewer_mean_cards": 413,
+    "no_extra_wait": 1262,
+    "any_fallback": 691,
+    "avg_charge_delta_s": -0.03125,
+    "avg_jct_delta_s": -1578.046875
+  },
+  "affected": {
+    "jobs": 230,
+    "slower_10": 230,
+    "slower_50": 85,
+    "slower_100": 37,
+    "fewer_mean_cards": 196,
+    "no_extra_wait": 224,
+    "any_fallback": 176,
+    "avg_charge_delta_s": -16.652173913043477,
+    "avg_jct_delta_s": 3640.4347826086955
+  },
+  "both_exact": {
+    "jobs": 589,
+    "slower_10": 54,
+    "slower_50": 11,
+    "slower_100": 0,
+    "fewer_mean_cards": 89,
+    "no_extra_wait": 574,
+    "any_fallback": 0,
+    "avg_charge_delta_s": 12.02037351443124,
+    "avg_jct_delta_s": -1591.6808149405772
+  },
+  "moe_affected": {
+    "jobs": 197,
+    "slower_10": 197,
+    "slower_50": 78,
+    "slower_100": 35,
+    "fewer_mean_cards": 171,
+    "no_extra_wait": 193,
+    "any_fallback": 161,
+    "avg_charge_delta_s": -19.13705583756345,
+    "avg_jct_delta_s": 3854.3147208121827
+  },
+  "csv_sha256": "7852bad0dfedba6e53bf41c396a64729788a1e783ec66371b463de27e6fafd95"
+}

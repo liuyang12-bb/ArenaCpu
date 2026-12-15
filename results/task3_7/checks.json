@@ -1,0 +1,21 @@
+{
+  "pairs": 16,
+  "previews": 96,
+  "source_sha256": "cbd2fa62c2b1cc3a89b67e26a5ec775b360ccf3cc26cdf97d5ae269b5fcefc05",
+  "files": {
+    "audit.csv": "614143754b03b3389a1d1d43b778f1ffb003091725cf7bc91f5fdd470ffd8893",
+    "budgets.csv": "0c62050fd45e53c67e02bff5751123caa4062f309d0bdde87cc3fd7c40ae2ba5",
+    "cohorts.csv": "7ce6e7d56492f048298e5be93bdef2433dd92dca314540f51a262b7b2fd28997",
+    "fixed_single.csv": "ee030a70bfaf1050c43a7c7f205dc698a5a25a28563079b48bb32634dffde7f6",
+    "headroom_intervals.csv": "bed6154eee1d38b5bc4e6660c1861bd95b206fc4fd82f2f86a734f5738ced3c7",
+    "headroom_runs.csv": "387e2aa1ae2fd8bbca86c2f717cd6d046e9081593123e9ad04cce1391fbb5e6d",
+    "headroom_summary.csv": "71574714acfb533c87878277a98ebf10f3382c04eea65dd6690571316daaf8ce",
+    "pairs.csv": "ea01244094189ddf6517ce9fe68a08fa9be2d07084ecaa1d70ddb83bb4865c06",
+    "runs.csv": "a72de209266c9cdf920e5d28212784a15cbfc4f4f40295e5baf14ff788aa39d0",
+    "scaling.csv": "52fed53225b92491c2205fbb3f2cd28dfb0c89d4ef652441a273579a53a072ff",
+    "summary.csv": "96e2dbdcfd6d35191dfd33ac1a55e90005c37ad5f12228bea4acc615b20465b9",
+    "widths.csv": "5c937b5d4bcf57677c30bae909805b7d062d2246c09fc4c9468b2c5226faaeb0",
+    "witness_jobs.csv": "283b08ecaa6322e072d24cc30760405eab2158c5699aec1bc181737de071ca42"
+  },
+  "scope": "Original jobs and clocks, cumulative waits and tail rank, fixed 30% single-card cohort, host and schedule statistics, whole-window intervals for service ratios. Exploratory only."
+}
