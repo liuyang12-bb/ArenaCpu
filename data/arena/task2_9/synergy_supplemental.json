@@ -1,0 +1,550 @@
+{
+  "synergy_commit": "1bb2bed6edc9c5f953d0b7f0a40e4fdad053489c",
+  "single_gpu_cpu": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    9,
+    12,
+    24
+  ],
+  "single_gpu_ram_gb": [
+    62.5,
+    125,
+    187.5,
+    250
+  ],
+  "artifact_tables": {
+    "alexnet_1": {
+      "path": "simulator/models/alexnet_1.py",
+      "sha256": "5be97bbbabda711e43903c29eb914c4b45dec3b7997e3ea60f7aceab99943635",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.6,
+      "peak_table_multiplier": 2.94,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.10204081632653061,
+          0.10204081632653061,
+          0.10204081632653061,
+          0.10204081632653061
+        ],
+        [
+          0.22448979591836737,
+          0.22448979591836737,
+          0.22448979591836737,
+          0.22448979591836737
+        ],
+        [
+          0.3401360544217687,
+          0.3401360544217687,
+          0.3401360544217687,
+          0.3401360544217687
+        ],
+        [
+          0.4251700680272109,
+          0.4251700680272109,
+          0.4251700680272109,
+          0.4251700680272109
+        ],
+        [
+          0.5204081632653061,
+          0.5204081632653061,
+          0.5204081632653061,
+          0.5204081632653061
+        ],
+        [
+          0.5952380952380952,
+          0.5952380952380952,
+          0.5952380952380952,
+          0.5952380952380952
+        ],
+        [
+          0.6802721088435374,
+          0.6802721088435374,
+          0.6802721088435374,
+          0.6802721088435374
+        ],
+        [
+          0.6802721088435374,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.6802721088435374,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "mobilenet_1": {
+      "path": "simulator/models/mobilenet_1.py",
+      "sha256": "8f6da649f3a05309a90df11c8047665be5ccb53e2dcbdd2d26f990fa4e4a8b7b",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.71,
+      "peak_table_multiplier": 1.55,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.23870967741935484,
+          0.23870967741935484,
+          0.23870967741935484,
+          0.23870967741935484
+        ],
+        [
+          0.46451612903225803,
+          0.46451612903225803,
+          0.46451612903225803,
+          0.46451612903225803
+        ],
+        [
+          0.6451612903225806,
+          0.6451612903225806,
+          0.6451612903225806,
+          0.6451612903225806
+        ],
+        [
+          0.8387096774193549,
+          0.8387096774193549,
+          0.8387096774193549,
+          0.8387096774193549
+        ],
+        [
+          0.9612903225806452,
+          0.9612903225806452,
+          0.9612903225806452,
+          0.9612903225806452
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "deepspeech_1": {
+      "path": "simulator/models/deepspeech_1.py",
+      "sha256": "cb64753cab8aa32325588b3e56f0d677379bbd0423678d5404b03295ca381443",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 20,
+      "iteration_time_metadata_s": 0.757,
+      "peak_table_multiplier": 1,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        [
+          0.66,
+          0.66,
+          0.66,
+          0.66
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "res18_1": {
+      "path": "simulator/models/res18_1.py",
+      "sha256": "4f6421a904476472db0a2d62f9130b16ca776f3a8d677283c40c3de457c7ac42",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.64,
+      "peak_table_multiplier": 2.4,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.15416666666666667,
+          0.15416666666666667,
+          0.15416666666666667,
+          0.15416666666666667
+        ],
+        [
+          0.3,
+          0.3,
+          0.3,
+          0.3
+        ],
+        [
+          0.4166666666666667,
+          0.4166666666666667,
+          0.4166666666666667,
+          0.4166666666666667
+        ],
+        [
+          0.5416666666666667,
+          0.5416666666666667,
+          0.5416666666666667,
+          0.5416666666666667
+        ],
+        [
+          0.6375000000000001,
+          0.6375000000000001,
+          0.6375000000000001,
+          0.6375000000000001
+        ],
+        [
+          0.7291666666666667,
+          0.7291666666666667,
+          0.7291666666666667,
+          0.7291666666666667
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "res18_2": {
+      "path": "simulator/models/res18_2.py",
+      "sha256": "6690f45c7b46fbd08c5171809f98f726d4c594ee8add2d8b8297d40733cf6d45",
+      "gpu_count_in_artifact": 2,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.64,
+      "peak_table_multiplier": 2.4,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 8,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    },
+    "res18_4": {
+      "path": "simulator/models/res18_4.py",
+      "sha256": "7676c88e34b06917c2916f6e62f0a8faf01911b383af91ced6f6d69fb1fd2b07",
+      "gpu_count_in_artifact": 4,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.64,
+      "peak_table_multiplier": 1.75,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 12,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    },
+    "res50_1": {
+      "path": "simulator/models/res50_1.py",
+      "sha256": "699ade948408057199b50e6f34b98d71a37bc16638e12fe2ea144df11d53fd4d",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.78,
+      "peak_table_multiplier": 1.15,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.3478260869565218,
+          0.3478260869565218,
+          0.3478260869565218,
+          0.3478260869565218
+        ],
+        [
+          0.6434782608695653,
+          0.6434782608695653,
+          0.6434782608695653,
+          0.6434782608695653
+        ],
+        [
+          0.8695652173913044,
+          0.8695652173913044,
+          0.8695652173913044,
+          0.8695652173913044
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "res50_2": {
+      "path": "simulator/models/res50_2.py",
+      "sha256": "33a121064771103b2f7d0d51aecdc4773d537af7ec788851869d229a468f4aa6",
+      "gpu_count_in_artifact": 2,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.78,
+      "peak_table_multiplier": 1,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 8,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    },
+    "res50_4": {
+      "path": "simulator/models/res50_4.py",
+      "sha256": "0930f5a125e935e9cf325e437f675e70df3b2639684b8f2c82e992d10b7b1d9b",
+      "gpu_count_in_artifact": 4,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.78,
+      "peak_table_multiplier": 1,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 12,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    },
+    "shufflenet_1": {
+      "path": "simulator/models/shufflenet_1.py",
+      "sha256": "851ddd387c59f51bf50fcb1f701a7d7d07e1c5ccff5b9b37a9e8ae1426332948",
+      "gpu_count_in_artifact": 1,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.615,
+      "peak_table_multiplier": 2.89,
+      "matrix_shape": [
+        9,
+        [
+          5
+        ]
+      ],
+      "zero_entries": 0,
+      "fractions": [
+        [
+          0.10380622837370242,
+          0.10380622837370242,
+          0.10380622837370242,
+          0.10380622837370242
+        ],
+        [
+          0.22837370242214533,
+          0.22837370242214533,
+          0.22837370242214533,
+          0.22837370242214533
+        ],
+        [
+          0.3460207612456747,
+          0.3460207612456747,
+          0.3460207612456747,
+          0.3460207612456747
+        ],
+        [
+          0.4325259515570934,
+          0.4325259515570934,
+          0.4325259515570934,
+          0.4325259515570934
+        ],
+        [
+          0.5294117647058824,
+          0.5294117647058824,
+          0.5294117647058824,
+          0.5294117647058824
+        ],
+        [
+          0.6055363321799307,
+          0.6055363321799307,
+          0.6055363321799307,
+          0.6055363321799307
+        ],
+        [
+          0.6920415224913494,
+          0.6920415224913494,
+          0.6920415224913494,
+          0.6920415224913494
+        ],
+        [
+          0.6920415224913494,
+          1.0,
+          1.0,
+          1.0
+        ],
+        [
+          0.6920415224913494,
+          1.0,
+          1.0,
+          1.0
+        ]
+      ],
+      "scope": "single-GPU artifact shape; excluded from the primary simulated workloads"
+    },
+    "shufflenet_2": {
+      "path": "simulator/models/shufflenet_2.py",
+      "sha256": "5928a71620f999fb8e2c657aaee7ffdac052ac6b5e922b05d5ed4ee293ecad46",
+      "gpu_count_in_artifact": 2,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.615,
+      "peak_table_multiplier": 2.33,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 8,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    },
+    "shufflenet_4": {
+      "path": "simulator/models/shufflenet_4.py",
+      "sha256": "0786761b6f46b0e5ec4fefbabcfeac7af174eec6785e4d915c08f6de8f06bb08",
+      "gpu_count_in_artifact": 4,
+      "batch_metadata": 512,
+      "iteration_time_metadata_s": 0.615,
+      "peak_table_multiplier": 1.75,
+      "matrix_shape": [
+        9,
+        [
+          4
+        ]
+      ],
+      "zero_entries": 12,
+      "scope": "multi-GPU source metadata only; no 1-GPU axis transfer or zero-value imputation"
+    }
+  }
+}

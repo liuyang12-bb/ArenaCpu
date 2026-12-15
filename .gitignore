@@ -1,3 +1,11 @@
 .venv-arena/
 .matplotlib/
 __pycache__/
+.venv-cpu-benchmark/
+
+# Per-run archives are published separately from the repository summaries.
+results/task2_9/runs/
+results/task3_[0-3]/**/runs/
+results/task3_0/analysis/**/scores.jsonl.gz
+results/task3_0/failed/
+results/task3_4/**/transitions.jsonl.gz

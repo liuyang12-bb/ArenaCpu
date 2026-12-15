@@ -1,3 +1,15 @@
 data/arena/task2_8/** text eol=lf
 tools/task2_8_*.py text eol=lf
 tools/task2_7_observer.py text eol=lf
+
+# The frozen experiment manifests compare exact SHA-256 values across platforms.
+tools/task2_9*.py text eol=lf
+tools/task[34]_*.py text eol=lf
+benchmark/tests/test_task2_9*.py text eol=lf
+benchmark/tests/test_task[34]_*.py text eol=lf
+docs/task2_9*.md text eol=lf
+docs/task[34]_*.md text eol=lf
+data/arena/task2_9/** -text
+results/task2_9/** -text
+results/task[34]_*/** -text
+reports/** -text

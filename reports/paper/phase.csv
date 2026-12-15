@@ -1,0 +1,10 @@
+﻿scenario,policy,submission_min_per_job,drain_min_per_job,JCT_min_per_job,source
+balanced,share_fifo,89.603515625,264.119140625,353.72265625,results/task4_5/runs/balanced_s{4601..4608}_share_fifo/jobs.json + run.json
+balanced,joint_fifo,83.294921875,205.8515625,289.146484375,results/task4_5/runs/balanced_s{4601..4608}_joint_fifo/jobs.json + run.json
+balanced,joint_short,82.69921875,186.48046875,269.1796875,results/task4_5/runs/balanced_s{4601..4608}_joint_short/jobs.json + run.json
+ordinary,share_fifo,89.337890625,266.150390625,355.48828125,results/task4_5/runs/ordinary_s{4601..4608}_share_fifo/jobs.json + run.json
+ordinary,joint_fifo,82.703125,206.064453125,288.767578125,results/task4_5/runs/ordinary_s{4601..4608}_joint_fifo/jobs.json + run.json
+ordinary,joint_short,82.572265625,187.181640625,269.75390625,results/task4_5/runs/ordinary_s{4601..4608}_joint_short/jobs.json + run.json
+high,share_fifo,89.23828125,265.880859375,355.119140625,results/task4_5/runs/high_s{4601..4608}_share_fifo/jobs.json + run.json
+high,joint_fifo,83.333984375,206.615234375,289.94921875,results/task4_5/runs/high_s{4601..4608}_joint_fifo/jobs.json + run.json
+high,joint_short,82.6953125,185.5,268.1953125,results/task4_5/runs/high_s{4601..4608}_joint_short/jobs.json + run.json

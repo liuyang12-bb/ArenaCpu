@@ -1,0 +1,271 @@
+{
+  "gpu_database": [
+    {
+      "model_key": "moe_690M_256",
+      "model_name": "moe",
+      "param_num": "690M",
+      "batch_size": "256",
+      "device_key": "1_a100_1_n_1_d",
+      "device_name": "1_a100",
+      "gpu_type": "a100",
+      "num_hosts": "1",
+      "gpus_per_host": "1",
+      "num_gpus": "1",
+      "source": "optimal",
+      "parallel_degrees": "",
+      "iteration_time_s": "3.768958330154419",
+      "throughput_samples_per_s": "67.92327682474307",
+      "status": "ok"
+    },
+    {
+      "model_key": "moe_690M_256",
+      "model_name": "moe",
+      "param_num": "690M",
+      "batch_size": "256",
+      "device_key": "1_a10_1_n_1_d",
+      "device_name": "1_a10",
+      "gpu_type": "a10",
+      "num_hosts": "1",
+      "gpus_per_host": "1",
+      "num_gpus": "1",
+      "source": "optimal",
+      "parallel_degrees": "",
+      "iteration_time_s": "10.337428092956543",
+      "throughput_samples_per_s": "24.76438024022889",
+      "status": "ok"
+    },
+    {
+      "model_key": "moe_690M_256",
+      "model_name": "moe",
+      "param_num": "690M",
+      "batch_size": "256",
+      "device_key": "1_a10_1_n_2_d",
+      "device_name": "1_a10",
+      "gpu_type": "a10",
+      "num_hosts": "1",
+      "gpus_per_host": "2",
+      "num_gpus": "2",
+      "source": "optimal",
+      "parallel_degrees": "",
+      "iteration_time_s": "5.997783660888672",
+      "throughput_samples_per_s": "42.68243312431668",
+      "status": "ok"
+    }
+  ],
+  "case": {
+    "17_025": {
+      "node": "node_30",
+      "gpu": "A10",
+      "cpu": 6.0,
+      "cache_gb": 62.5,
+      "gpu_rate": 24.763010253433936,
+      "effective": 24.763010253433936,
+      "supply": 68.0521991300145,
+      "fixed_six_core_rate": 24.763010253433936,
+      "template": "low_sensitivity"
+    },
+    "17_046": {
+      "node": "node_30",
+      "gpu": "A10",
+      "cpu": 6.0,
+      "cache_gb": 62.5,
+      "gpu_rate": 24.763010253433936,
+      "effective": 24.763010253433936,
+      "supply": 34.95097430805511,
+      "fixed_six_core_rate": 24.763010253433936,
+      "template": "low_sensitivity"
+    },
+    "17_112": {
+      "node": "node_04",
+      "gpu": "A100",
+      "cpu": 9,
+      "cache_gb": 62.5,
+      "gpu_rate": 67.92252586893075,
+      "effective": 27.23931127877733,
+      "supply": 27.23931127877733,
+      "fixed_six_core_rate": 19.861997807441803,
+      "template": "cpu_sensitive"
+    },
+    "18_025": {
+      "node": "node_03",
+      "gpu": "A100",
+      "cpu": 4,
+      "cache_gb": 62.5,
+      "gpu_rate": 67.92252586893075,
+      "effective": 67.92252586893075,
+      "supply": 68.0521991300145,
+      "fixed_six_core_rate": 67.92252586893075,
+      "template": "low_sensitivity"
+    },
+    "18_046": {
+      "node": "node_30",
+      "gpu": "A10",
+      "cpu": 3,
+      "cache_gb": 62.5,
+      "gpu_rate": 24.763010253433936,
+      "effective": 24.763010253433936,
+      "supply": 30.392151572221838,
+      "fixed_six_core_rate": 24.763010253433936,
+      "template": "low_sensitivity"
+    },
+    "18_112": {
+      "node": "node_30",
+      "gpu": "A10",
+      "cpu": 9,
+      "cache_gb": 62.5,
+      "gpu_rate": 24.763010253433936,
+      "effective": 24.763010253433936,
+      "supply": 27.23931127877733,
+      "fixed_six_core_rate": 19.861997807441803,
+      "template": "cpu_sensitive"
+    }
+  },
+  "move": {
+    "round": 18,
+    "kind": "swap",
+    "donor": "job_112",
+    "receiver": "job_025",
+    "gpu": "a100",
+    "source_gpu": "a10",
+    "cards": 1,
+    "idle": 0,
+    "gain": 0.003100880987547582,
+    "saved_s": 2125.8723075809958,
+    "donor_saved_s": -108.18181818181802,
+    "receiver_saved_s": 2064.0541257628065,
+    "budget_before": 4095,
+    "budget_mid": 4095,
+    "budget_after": 4095,
+    "local_budget": 256,
+    "step": 6
+  },
+  "stats": {
+    "balanced_share_fifo": {
+      "jobs": 2560,
+      "jct": 353.72265625,
+      "queue": 91.0859375,
+      "run": 262.63671875,
+      "p95": 720.0,
+      "reduction_pct": 0
+    },
+    "balanced_joint_fifo": {
+      "jobs": 2560,
+      "jct": 289.146484375,
+      "queue": 64.92578125,
+      "run": 224.220703125,
+      "p95": 605.0,
+      "reduction_pct": 18.25615937627688
+    },
+    "balanced_joint_short": {
+      "jobs": 2560,
+      "jct": 269.1796875,
+      "queue": 53.013671875,
+      "run": 216.166015625,
+      "p95": 595.0,
+      "reduction_pct": 23.900919903261077
+    },
+    "balanced_share_short": {
+      "jobs": 2560,
+      "jct": 327.1171875,
+      "queue": 71.140625,
+      "run": 255.9765625,
+      "p95": 730.0,
+      "reduction_pct": 7.521561958190226
+    },
+    "balanced_joint_backfill": {
+      "jobs": 2560,
+      "jct": 287.033203125,
+      "queue": 63.041015625,
+      "run": 223.9921875,
+      "p95": 605.0,
+      "reduction_pct": 18.853599549435142
+    },
+    "ordinary_share_fifo": {
+      "jobs": 2560,
+      "jct": 355.48828125,
+      "queue": 92.31640625,
+      "run": 263.171875,
+      "p95": 715.0,
+      "reduction_pct": 0
+    },
+    "ordinary_joint_fifo": {
+      "jobs": 2560,
+      "jct": 288.767578125,
+      "queue": 64.84375,
+      "run": 223.923828125,
+      "p95": 600.0,
+      "reduction_pct": 18.768748969836825
+    },
+    "ordinary_joint_short": {
+      "jobs": 2560,
+      "jct": 269.75390625,
+      "queue": 52.833984375,
+      "run": 216.919921875,
+      "p95": 595.0,
+      "reduction_pct": 24.117356189220374
+    },
+    "ordinary_share_short": {
+      "jobs": 2560,
+      "jct": 327.703125,
+      "queue": 71.138671875,
+      "run": 256.564453125,
+      "p95": 740.0,
+      "reduction_pct": 7.816054062963573
+    },
+    "ordinary_joint_backfill": {
+      "jobs": 2560,
+      "jct": 286.11328125,
+      "queue": 62.802734375,
+      "run": 223.310546875,
+      "p95": 595.0,
+      "reduction_pct": 19.5154112411406
+    },
+    "high_share_fifo": {
+      "jobs": 2560,
+      "jct": 355.119140625,
+      "queue": 91.62890625,
+      "run": 263.490234375,
+      "p95": 715.0,
+      "reduction_pct": 0
+    },
+    "high_joint_fifo": {
+      "jobs": 2560,
+      "jct": 289.94921875,
+      "queue": 66.421875,
+      "run": 223.52734375,
+      "p95": 605.0,
+      "reduction_pct": 18.351565550733962
+    },
+    "high_joint_short": {
+      "jobs": 2560,
+      "jct": 268.1953125,
+      "queue": 52.076171875,
+      "run": 216.119140625,
+      "p95": 605.0,
+      "reduction_pct": 24.477370600755687
+    },
+    "high_share_short": {
+      "jobs": 2560,
+      "jct": 325.13671875,
+      "queue": 69.8671875,
+      "run": 255.26953125,
+      "p95": 735.0,
+      "reduction_pct": 8.442919134753414
+    },
+    "high_joint_backfill": {
+      "jobs": 2560,
+      "jct": 287.916015625,
+      "queue": 65.1953125,
+      "run": 222.720703125,
+      "p95": 600.0,
+      "reduction_pct": 18.92410667634652
+    }
+  },
+  "units": "Job times in minutes; training and supply rates in samples/s",
+  "provenance": [
+    "data/arena/optimal_records.csv",
+    "data/arena/task2_9/host_profiles.json",
+    "results/task4_5/runs/balanced_s4601_joint_short/bridge.json + rounds.jsonl.gz",
+    "results/task4_5/runs/{scenario}_s{4601..4608}_{policy}/jobs.json"
+  ]
+}
