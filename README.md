@@ -4,6 +4,8 @@
 
 **[研究汇报 PDF](reports/paper/arena_resource_aware_report.pdf)** · [在线阅读全文](reports/paper/arena_resource_aware_report.md) · [算法流程对照](reports/paper/assets/comparison.png) · [复算说明](reports/paper/reproduction.md) · [统计数据](reports/paper/arena_resource_aware_results.csv)
 
+[下载完整汇报包](https://github.com/liuyang12-bb/ArenaCpu/raw/refs/heads/main/reports/arena_host_aware_scheduling.zip) · [归档范围与数据核验](archives/README.md)
+
 ## 最新实验
 
 在 128 张异构 GPU、8 个窗口共 2,560 个半合成作业上，以相同三级启动队列、相同执行模型和重配计费进行对照。60 分钟晋级时，三种优先级配比下的平均作业完成时间降幅如下。
