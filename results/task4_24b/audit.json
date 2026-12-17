@@ -1,0 +1,14 @@
+{
+  "measure_receipt": "1af3c8fe70e0245584cecbdfebd1d14bb71d566d7e3813c9395b8b969395266c",
+  "analysis": "2ea4513ba08526eaea28bc2f6a0591ca7147de4ed02030688ffc1fc156e71a92",
+  "sha256": {
+    "trial.csv": "53d8571b9c0e09380d6cb2b57cc805f4c7c633508711d7adc09294c7c56b53df",
+    "readers.csv": "947193d455f1fdfbc47349fd0e72f8eb8f0144850064b310e12f06fee4b07ce1",
+    "summary.csv": "6a0a85b3761193c87c9a1e2932e38f2bcf2b071537a9959ba22c56d2939c5166"
+  },
+  "trials": 72,
+  "readers": 288,
+  "samples": 290304,
+  "cpu_seconds": 270.984375,
+  "group_seconds": 313.5351325
+}

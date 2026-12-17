@@ -1,0 +1,44 @@
+{
+  "verified": true,
+  "protocol_sha256": "7c128f1eac707d88e600a52137afc1d35c80895c8423c922c4cf7a89c0053da5",
+  "parity_sha256": "abd961be85fa792022bbac58f8855949d2c5dfd3018270990e92ca2cbf100f63",
+  "parent_audit_sha256": "a2f2a311646a9a90abeb4746564d565b8f3a343e8d987842e735b8cc16e8c52f",
+  "new_runs": 160,
+  "reused_runs": 48,
+  "parity_runs_excluded": 4,
+  "runs": 208,
+  "executions": 66560,
+  "bootstrap": {
+    "draws": 5000,
+    "unit": "paired window",
+    "seed": 3301
+  },
+  "verifier": {
+    "task4_15_audit": "fab1296b477a8288b1622c8ea29108e5274ac86e5dc4c5fa43376932f2a58dd0",
+    "task4_13_verify": "3516ea5cd2743ea1a2dda46d8b7c64b6dfc66bd27db5fecb2324ff852e4fa373",
+    "task4_10_audit": "09650498c39d6a6d3d5e56a1cd3ff109b812f533886f5f7c02a70dd5430f987d",
+    "task4_9_audit": "ac8a21d1dafdf0f4f46e1da0663b7c479e8293fbeef1e68230aa135276323e4b",
+    "task4_11_verify": "f89a881dcb5ef941ce68679978d996ac530662dd0e10a90cdd732dded3f569be"
+  },
+  "analysis": {
+    "task4_15_analysis": "f4caecf8c885358d75b57f289319e2a696987c641c22bb545ada8360bb199a23",
+    "task4_15_stats": "b42c53c32fddc15ce868a748386375cf929a5e4831ca1f1d798df34db15e47c7",
+    "task4_15_validate": "a859a7fd410eff6862c3f7cefae0fe2751cdc00204ea0569af714e2525fd9821",
+    "task4_14_stats": "9b325647f6bdcea0962945c3f146698eebd2520d059f057dc928db03ce15285d",
+    "task4_13_stats": "47fae8e168fecf28078eeb9ec868787fcd7af2f792ffbc2800240f7c24521d97",
+    "task4_4_verify": "a43dbd4aac13775a26deeac0641d4165aca45dfd96789ddd2e5479d77329e58c",
+    "task4_5_verify": "b72aa77a8bab393e52a013278a49b1a553aadbbc7e173878abe485b8414ff09c"
+  },
+  "uncompressed_sha256": {
+    "arms.csv": "4120f07ff9a90084ab88ec0c7b410029cef6a570886e5b4bec716091907fcb35",
+    "comparisons.csv": "1866e637616e84f63be2bbfb370c118af28cd6779d77a551f214bc52c32c9801",
+    "pairs.csv": "f7ef4fd404c5fff3f6412e5ffdffcfddddf97e079a29449deba5c9dccd2b3f55",
+    "contributions.csv": "aff801507acd9eeb219f7fe2cf3025eec087b31576da2282344762737c823b5a",
+    "margins.csv": "e0d60a5081eb0539e57e80fb443f653d54d7e93907a10f5d9d2c4f778fa464e8",
+    "runs.csv": "65480731a54b366c365f11da3ea65027f37c01897e5b484d91dbf51165788eff",
+    "window_contributions.csv": "6f3e79582c7236f167223a0f50aff7232b5e6254bec089f7926fb01b8a3cd0a7",
+    "interactions.csv": "21d0a542b88b0ad7d3d72c613de51a7d806958e49c8a44b306de80889fa87c01",
+    "occupancy.csv": "172cfcb9d843b6acf8b29323fac846651c555e94c9c00e96df27201963737ac3",
+    "jobs.csv.gz": "9b01020af332de1bb15609825aae7f187349c513fb1314ba717ea1a4cee620e4"
+  }
+}

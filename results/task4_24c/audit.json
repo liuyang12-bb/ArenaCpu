@@ -1,0 +1,25 @@
+{
+  "protocol": "88bd7b09fe7a7ee76907dd15fb019b13f10ace1e65b959d991b041bc532f475c",
+  "verified": true,
+  "checkers": {
+    "task4_24c_audit": "68658130eeaf072fd102be277d009f00f8af48da1d3471399030d3610ecb899b",
+    "task4_15_audit": "fab1296b477a8288b1622c8ea29108e5274ac86e5dc4c5fa43376932f2a58dd0",
+    "task4_14_stats": "9b325647f6bdcea0962945c3f146698eebd2520d059f057dc928db03ce15285d",
+    "task4_13_verify": "3516ea5cd2743ea1a2dda46d8b7c64b6dfc66bd27db5fecb2324ff852e4fa373",
+    "task4_11_verify": "f89a881dcb5ef941ce68679978d996ac530662dd0e10a90cdd732dded3f569be",
+    "task4_10_audit": "09650498c39d6a6d3d5e56a1cd3ff109b812f533886f5f7c02a70dd5430f987d",
+    "task4_9_audit": "ac8a21d1dafdf0f4f46e1da0663b7c479e8293fbeef1e68230aa135276323e4b",
+    "task4_5_verify": "b72aa77a8bab393e52a013278a49b1a553aadbbc7e173878abe485b8414ff09c",
+    "task4_5_audit": "3fd972765af9ccf804e3f76f3b6af62edb36043e53a8838726a5eaedc0444593",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0"
+  },
+  "new": 64,
+  "reused": 104,
+  "jobs": 53760,
+  "raw_checks": "all 168 receipts, files, input pairings, clocks; 64 new raw slot, queue, LP, AP and CPU verifications",
+  "previous": "104 audited counters from authenticated parent runs.csv, --full to rebuild",
+  "uncompressed_sha256": {
+    "runs.csv": "b05ad89965552d01cd925163820eeca16e0218a46c440522f51ca871a3fc4767",
+    "jobs.csv.gz": "3b41552bbfa13a7370e8cc2edb5de646b3056778290771309b8431664766d85f"
+  }
+}

@@ -1,0 +1,354 @@
+{
+  "coverage": {
+    "all": {
+      "degree_rows": 2228,
+      "estimate_layout_keys": 549,
+      "estimate_over_optimal_max": 2.7464922453797787,
+      "estimate_over_optimal_median": 1.068293288894258,
+      "estimate_over_optimal_min": 0.30459933382788185,
+      "estimates_above_optimal": 122,
+      "overlap_layouts": 158,
+      "overlap_multi_layouts": 147,
+      "overlap_multi_rows": 922,
+      "overlap_rows": 933,
+      "strict_complete_layouts": 199,
+      "strict_dp_layouts": 238,
+      "strict_layouts": 285,
+      "strict_multi_layouts": 256,
+      "strict_multi_rows": 1505,
+      "strict_multiple_placements": 72,
+      "strict_rows": 1534,
+      "usable_layouts": 358,
+      "usable_multi_layouts": 323,
+      "usable_rows": 2042
+    },
+    "bert_760M_128": {
+      "degree_rows": 55,
+      "estimate_layout_keys": 14,
+      "estimate_over_optimal_max": 1.0946849471974673,
+      "estimate_over_optimal_median": 1.006352514665949,
+      "estimate_over_optimal_min": 0.7833055107183504,
+      "estimates_above_optimal": 5,
+      "overlap_layouts": 9,
+      "overlap_multi_layouts": 7,
+      "overlap_multi_rows": 34,
+      "overlap_rows": 36,
+      "strict_complete_layouts": 11,
+      "strict_dp_layouts": 11,
+      "strict_layouts": 11,
+      "strict_multi_layouts": 9,
+      "strict_multi_rows": 43,
+      "strict_multiple_placements": 3,
+      "strict_rows": 45,
+      "usable_layouts": 12,
+      "usable_multi_layouts": 10,
+      "usable_rows": 54
+    },
+    "moe_690M_256": {
+      "degree_rows": 57,
+      "estimate_layout_keys": 14,
+      "estimate_over_optimal_max": 1.3715675765915096,
+      "estimate_over_optimal_median": 1.0965634767768535,
+      "estimate_over_optimal_min": 0.8226756358422884,
+      "estimates_above_optimal": 9,
+      "overlap_layouts": 10,
+      "overlap_multi_layouts": 7,
+      "overlap_multi_rows": 34,
+      "overlap_rows": 37,
+      "strict_complete_layouts": 12,
+      "strict_dp_layouts": 12,
+      "strict_layouts": 13,
+      "strict_multi_layouts": 10,
+      "strict_multi_rows": 45,
+      "strict_multiple_placements": 3,
+      "strict_rows": 48,
+      "usable_layouts": 14,
+      "usable_multi_layouts": 11,
+      "usable_rows": 57
+    },
+    "task_models": {
+      "degree_rows": 193,
+      "estimate_layout_keys": 42,
+      "estimate_over_optimal_max": 1.3715675765915096,
+      "estimate_over_optimal_median": 1.0332435019499127,
+      "estimate_over_optimal_min": 0.7833055107183504,
+      "estimates_above_optimal": 16,
+      "overlap_layouts": 27,
+      "overlap_multi_layouts": 20,
+      "overlap_multi_rows": 96,
+      "overlap_rows": 103,
+      "strict_complete_layouts": 35,
+      "strict_dp_layouts": 35,
+      "strict_layouts": 36,
+      "strict_multi_layouts": 28,
+      "strict_multi_rows": 131,
+      "strict_multiple_placements": 9,
+      "strict_rows": 139,
+      "usable_layouts": 40,
+      "usable_multi_layouts": 32,
+      "usable_rows": 192
+    },
+    "wide_resnet_500M_256": {
+      "degree_rows": 81,
+      "estimate_layout_keys": 14,
+      "estimate_over_optimal_max": 1.0757190431924923,
+      "estimate_over_optimal_median": 0.9376347042041883,
+      "estimate_over_optimal_min": 0.8695439722418267,
+      "estimates_above_optimal": 2,
+      "overlap_layouts": 8,
+      "overlap_multi_layouts": 6,
+      "overlap_multi_rows": 28,
+      "overlap_rows": 30,
+      "strict_complete_layouts": 12,
+      "strict_dp_layouts": 12,
+      "strict_layouts": 12,
+      "strict_multi_layouts": 9,
+      "strict_multi_rows": 43,
+      "strict_multiple_placements": 3,
+      "strict_rows": 46,
+      "usable_layouts": 14,
+      "usable_multi_layouts": 11,
+      "usable_rows": 81
+    }
+  },
+  "degree_order": [
+    "PP",
+    "DP",
+    "MP"
+  ],
+  "distinct_parallel_degrees": [
+    [
+      1,
+      1,
+      1
+    ],
+    [
+      1,
+      1,
+      2
+    ],
+    [
+      1,
+      1,
+      4
+    ],
+    [
+      1,
+      1,
+      8
+    ],
+    [
+      1,
+      1,
+      16
+    ],
+    [
+      1,
+      2,
+      1
+    ],
+    [
+      1,
+      2,
+      2
+    ],
+    [
+      1,
+      2,
+      4
+    ],
+    [
+      1,
+      2,
+      8
+    ],
+    [
+      1,
+      4,
+      1
+    ],
+    [
+      1,
+      4,
+      2
+    ],
+    [
+      1,
+      4,
+      4
+    ],
+    [
+      1,
+      8,
+      1
+    ],
+    [
+      1,
+      8,
+      2
+    ],
+    [
+      1,
+      16,
+      1
+    ],
+    [
+      2,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      2
+    ],
+    [
+      2,
+      1,
+      4
+    ],
+    [
+      2,
+      1,
+      8
+    ],
+    [
+      2,
+      2,
+      1
+    ],
+    [
+      2,
+      2,
+      2
+    ],
+    [
+      2,
+      2,
+      4
+    ],
+    [
+      2,
+      4,
+      1
+    ],
+    [
+      2,
+      4,
+      2
+    ],
+    [
+      2,
+      8,
+      1
+    ],
+    [
+      4,
+      1,
+      1
+    ],
+    [
+      4,
+      1,
+      2
+    ],
+    [
+      4,
+      1,
+      4
+    ],
+    [
+      4,
+      2,
+      1
+    ],
+    [
+      4,
+      2,
+      2
+    ],
+    [
+      4,
+      4,
+      1
+    ],
+    [
+      8,
+      1,
+      1
+    ],
+    [
+      8,
+      1,
+      2
+    ],
+    [
+      8,
+      2,
+      1
+    ],
+    [
+      16,
+      1,
+      1
+    ]
+  ],
+  "empty_lists": 168,
+  "estimate_model_keys": 54,
+  "exclusion_combinations": {
+    "device_prefix": 91,
+    "device_prefix|inf": 12,
+    "device_prefix|over_interval": 1,
+    "duplicate_degrees": 417,
+    "duplicate_degrees|inf": 28,
+    "duplicate_degrees|over_interval": 3,
+    "inf": 134,
+    "over_interval": 8
+  },
+  "inputs": {
+    "pickle_sha256": {
+      "database/prof_database.pkl": "1fa77d5df09f0d4201d496fd7ced21e28ca9e93bfa0dfa246bd07a0ddf4e3e88",
+      "runtime/jaxpr/prof_log/estimate_all/prof_database_est.pkl": "1ab2b4067b52f246d1afd6b9b139993e02b4bae22362244f5019429a19cd43da",
+      "runtime/jaxpr/prof_log/optimal/prof_database_opt.pkl": "9483b4baa739adca9b1676af6c78482d89c67ef8f6c5bc37d7e594fdb90fbece"
+    },
+    "text_sha256_lf": {
+      "data/arena/arena_estimate_records.csv": "48538d994db4bffd31471d8ab3db241bc93e2ce5e1837bc7689f99e5d2399250",
+      "data/arena/optimal_records.csv": "c6e5936d0a1ec698daa2c121590e1d441ad5d7f9ae8fac243192f159ed771839",
+      "tools/inspect_prof_database.py": "adca25296a81c0bc5019debb3c72d5d1ebab24e4c2238807ee027a5007e3b89b",
+      "tools/task4_8_catalog.py": "0f421d9a17ace841219c90cb89375ae2d1a0d4aec157b60d29fcb6a2f1299b27"
+    }
+  },
+  "interval_s": 300,
+  "layout_key": [
+    "model_key",
+    "device_key"
+  ],
+  "layout_states": {
+    "device_prefix": 27,
+    "duplicate_degrees": 56,
+    "eligible": 285,
+    "empty": 159,
+    "no_usable_latency": 14,
+    "sentinel_only": 8
+  },
+  "optimal_rows": 329,
+  "optimal_usable_rows": 317,
+  "original_status": {
+    "inf": 174,
+    "ok": 2054
+  },
+  "over_interval": 12,
+  "repeated_degree_keys": 180,
+  "sentinel_entries": 120,
+  "table_sha256_lf": {
+    "coverage.csv": "87a38ed1bf627cf01c7ec877bf6d31a1d3abeecc659b546429f2500ca1f699a5",
+    "excluded_candidates.csv": "27e99de6dcc81af97572f9e43d3787ce171dd84ace3368040739d0cc55d14109",
+    "layouts.csv": "472e37936f29febb63ab2a4d88c825bcca92ffe321808096c4305bbc1f0a6609",
+    "strict_candidates.csv": "a99b371585ab16b4f455a83d31bab7c3e58d5862d5a211f537e86a3cf1953e4e"
+  },
+  "task_models": [
+    "bert_760M_128",
+    "moe_690M_256",
+    "wide_resnet_500M_256"
+  ]
+}

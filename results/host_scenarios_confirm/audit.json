@@ -1,0 +1,17 @@
+{
+  "verified": true,
+  "protocol": "854f8212127285695dd19c05201a38a76ec6fe7b41a3a15deeb490af3babf1a4",
+  "new": 16,
+  "archived_reference": 8,
+  "reference_records": 7680,
+  "comparator_sha256": "db4beac0969ed686dbc21569d7bbfe7bbf83758e8ede48ba26d20cefcc2a6461",
+  "native_guard_skips": 0,
+  "uncompressed_sha256": {
+    "runs.csv": "d4138fe4fff389a79b8ec009df1949c0738ee8fa599b14e56ae89a23bff36abd",
+    "jobs.csv.gz": "c09ca4af3f7d4b8b7d980fb2a3a896f3f012d8f44277a4ccd08874c82bce0f73",
+    "comparisons.csv": "50b3ad63cf59ade667a9c7196d5808fc07724d26e395ddf8aa86e86c357a2f07",
+    "windows.csv": "20b497936b144354cf34a427a44b5f5b8ccf0f37107fbba2af9738076d28dd7d",
+    "contrast.csv": "b61427085657c3b2cb05eb75a13bcd4e814bc48175f1b4ad1d6acb6f275dfeee",
+    "activity.csv": "feb22fecb53121e99be0076556c07b4ad92ab4de0a08a42919ab7a58344ca9d9"
+  }
+}

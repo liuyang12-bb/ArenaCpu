@@ -1,4 +1,16 @@
-# ArenaCpu · 异构 GPU 集群的主机资源感知调度
+# ArenaCpu · 异构 GPU 集群的 CPU 供给感知并行调度
+
+**[论文资料入口](paper/README.md)** · [下载精选 ZIP](https://github.com/liuyang12-bb/ArenaCpu/raw/refs/heads/main/paper/ArenaCpu-paper.zip) · [实验总报告](docs/task4_24_report.md) · [方法及源码](paper/METHOD.md) · [数据与限制](paper/EVIDENCE.md) · [复现说明](docs/task4_24_reproduction.md)
+
+本项目研究数据加载能力如何影响异构 GPU 放置、CPU 配额与并行计划的选择。论文版保留冻结的 Joint 策略，主实验中的 Synergy 对照采用 SRTF-Tune 异构适配。GPU 侧使用 Arena 性能表及估计，CPU 数据管线在本地实测，集群 JCT 来自离线模拟。
+
+在 90% 图像作业、全部请求四卡的八个新窗口上，Joint 相对 Arena S0 的平均 JCT 在两档预算下分别下降 **30.67% 和 33.73%**。相对仅固定 GPU 首选并行计划的 Fixed，分别下降 14.53% 和 18.03%。[主实验、消融、实测曲线补测和新窗口的完整结果](results/task4_24/effects.csv)分别列出各项指标和区间。
+
+使用 Python 3.10 或以上版本运行 `python -B -X utf8 paper/verify_results.py`，无需 GPU 即可复算 69 组比较。若只需写作参考，请使用顶部的精选 ZIP。
+
+## 历史资料 · 截至 Task 4.5
+
+以下保留以前已经发布的资料及其原始实验口径。当前稿件请使用上方的论文版。
 
 本项目在 Arena 的异构 GPU 调度模拟器中研究 CPU 数据供给和主机缓存对训练作业完成时间的影响。仓库收录从原版复现、CPU 数据加载测量到 Task 4.5 的调度实现、测试、配置、结果与汇报。
 
@@ -6,7 +18,7 @@
 
 [下载完整汇报包](https://github.com/liuyang12-bb/ArenaCpu/raw/refs/heads/main/reports/arena_host_aware_scheduling.zip) · [归档范围与数据核验](archives/README.md)
 
-## 最新实验
+## Task 4.5 · 早期实验
 
 在 128 张异构 GPU、8 个窗口共 2,560 个半合成作业上，以相同三级启动队列、相同执行模型和重配计费进行对照。60 分钟晋级时，三种优先级配比下的平均作业完成时间降幅如下。
 
@@ -23,7 +35,7 @@
 | [调度实验](tools/task4_5_run.py) · [复现步骤](docs/task4_5_reproduce.md) | 主实验、输入来源、运行方式及核验 |
 | [逐窗结果](results/task4_5/pairs.csv) · [冻结清单](results/task4_5/freeze.json) | 实验条件、对照数据和代码哈希 |
 | [测试](benchmark/tests) · [CPU 测量](docs/task2_benchmark_report.md) | 回归测试、数据管线实测与实验环境 |
-| [历次文档](docs) · [早期汇报](reports/history) | 各阶段实验与历史材料，最新口径以本文顶部的研究汇报为准 |
+| [历次文档](docs) · [早期汇报](reports/history) | 各阶段实验与历史材料，当前论文口径见[论文资料](paper/README.md) |
 
 ## Task 1 · CPU-only 复现与数据库审计
 

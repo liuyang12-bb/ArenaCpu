@@ -1,0 +1,23 @@
+{
+  "verified": true,
+  "protocol": "9668f2a3f4620e10241c2b3c6bc0e758527ba8858be60567f81c357c4d926707",
+  "checkers": {
+    "task4_21c_audit": "261909e04dd91256164d1000b51c225b17b441ea257849c62ceb2bc74c6925be",
+    "task4_15_audit": "fab1296b477a8288b1622c8ea29108e5274ac86e5dc4c5fa43376932f2a58dd0",
+    "task4_14_stats": "9b325647f6bdcea0962945c3f146698eebd2520d059f057dc928db03ce15285d",
+    "task4_13_verify": "3516ea5cd2743ea1a2dda46d8b7c64b6dfc66bd27db5fecb2324ff852e4fa373",
+    "task4_11_verify": "f89a881dcb5ef941ce68679978d996ac530662dd0e10a90cdd732dded3f569be",
+    "task4_10_audit": "09650498c39d6a6d3d5e56a1cd3ff109b812f533886f5f7c02a70dd5430f987d",
+    "task4_9_audit": "ac8a21d1dafdf0f4f46e1da0663b7c479e8293fbeef1e68230aa135276323e4b",
+    "task4_5_verify": "b72aa77a8bab393e52a013278a49b1a553aadbbc7e173878abe485b8414ff09c",
+    "task4_5_audit": "3fd972765af9ccf804e3f76f3b6af62edb36043e53a8838726a5eaedc0444593",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0"
+  },
+  "replays": 240,
+  "executions": 76800,
+  "reused": 48,
+  "uncompressed_sha256": {
+    "jobs.csv.gz": "8f04da05ef9e138bb1a0f9893387a807fe2cc4bccad929971b30de476664e97d",
+    "runs.csv": "fd7ba26f3225b7866146c29c5d5882db061a50987a953378632521e074e51297"
+  }
+}

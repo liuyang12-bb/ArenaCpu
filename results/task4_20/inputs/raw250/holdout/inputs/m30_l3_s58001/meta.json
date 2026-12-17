@@ -1,0 +1,91 @@
+{
+  "seed": 58001,
+  "panel": "datamix",
+  "jobs": 320,
+  "mix": 30,
+  "load": null,
+  "scenario": "m30_l3",
+  "clock": "raw",
+  "source_span_s": 3951,
+  "clock_degenerate": false,
+  "arrival_scale": 1.0,
+  "arrival_scale_num": 1,
+  "arrival_scale_den": 1,
+  "arrival_roundups": 0,
+  "source_duration_s": 130472,
+  "duration_mae_s": 3.236875,
+  "duration_max_abs_error_s": 9.35,
+  "duration_mape_pct": 5.966907000461003,
+  "duration_signed_error_s": -76.0,
+  "minimum_step_clamps": 0,
+  "rounds": 14,
+  "cost_gpu_ms": 130396000,
+  "realized_load": 0.24255208333333333,
+  "raw_sha256": "113e23c67f147d57406cda74aa4c80644089f51622f2b4fad3b11869a705dc79",
+  "reference_fallback": 0,
+  "duration_seed": null,
+  "assignment_seeds": [
+    580010,
+    580011,
+    580012
+  ],
+  "tick_first": 300,
+  "tick_last": 4251,
+  "arrival_counts": [
+    33,
+    5,
+    23,
+    25,
+    25,
+    53,
+    34,
+    31,
+    25,
+    32,
+    0,
+    1,
+    27,
+    6
+  ],
+  "cards": {
+    "1": 320
+  },
+  "models": {
+    "wide_resnet__500M": 192,
+    "moe__690M": 80,
+    "bert__760M": 48
+  },
+  "templates": {
+    "cpu_cache_sensitive": 64,
+    "low_sensitivity": 128,
+    "cpu_sensitive": 128
+  },
+  "requests": {
+    "wide_resnet_500M_256/1_a40_1_n_1_d": 64,
+    "wide_resnet_500M_256/1_a100_1_n_1_d": 64,
+    "wide_resnet_500M_256/1_v100_1_n_1_d": 64,
+    "moe_690M_256/1_a100_1_n_1_d": 20,
+    "moe_690M_256/1_v100_1_n_1_d": 20,
+    "moe_690M_256/1_a10_1_n_1_d": 20,
+    "moe_690M_256/1_a40_1_n_1_d": 20,
+    "bert_760M_128/1_a100_1_n_1_d": 16,
+    "bert_760M_128/1_a40_1_n_1_d": 16,
+    "bert_760M_128/1_v100_1_n_1_d": 16
+  },
+  "calibration_gpu_counts": {
+    "wide_resnet_500M_256/a40": 64,
+    "wide_resnet_500M_256/a100": 64,
+    "wide_resnet_500M_256/v100": 64,
+    "moe_690M_256/a100": 20,
+    "moe_690M_256/v100": 20,
+    "moe_690M_256/a10": 20,
+    "moe_690M_256/a40": 20,
+    "bert_760M_128/a100": 16,
+    "bert_760M_128/a40": 16,
+    "bert_760M_128/v100": 16
+  },
+  "cross_gpu_calibrations": 0,
+  "trace_sha256": "5637fa665adb0a0eaa9cccfbeb432f1f71dd69ba172288e0e0c5cc35cd7a2482",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "95e944d8257a84967d368599c13bc7fd861b659757b44452603d19b1538bf50d"
+}

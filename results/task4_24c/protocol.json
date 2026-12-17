@@ -1,0 +1,1580 @@
+{
+  "stage": "task4_24c",
+  "scenes": {
+    "W1": "w90-quad-250",
+    "W2": "w90-quad-125",
+    "W3": "w60-normal-250"
+  },
+  "arms": {
+    "Joint": "GQHCA",
+    "GQHA": "GQHA",
+    "GQCA": "GQCA",
+    "Fixed": "GQHC",
+    "GHCA": "GHCA",
+    "QCA": "QCA",
+    "GQ": "GQ"
+  },
+  "seeds": [
+    53101,
+    53102,
+    53103,
+    53104,
+    53105,
+    53106,
+    53107,
+    53108
+  ],
+  "cells": [
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "Joint"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQHA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "Fixed"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53101,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53102,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53103,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53104,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53105,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53106,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53107,
+      "GQ"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "Joint"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "GQHA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "GQCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "Fixed"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "GHCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "QCA"
+    ],
+    [
+      "w90-quad-125",
+      "B",
+      53108,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GQ"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "Joint"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GQCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "Fixed"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GQ"
+    ]
+  ],
+  "new": [
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53101,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53102,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53103,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53104,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53105,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53106,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53107,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "QCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQ"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GQHA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "GHCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "GHCA"
+    ],
+    [
+      "w60-normal-250",
+      "B",
+      53108,
+      "QCA"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "QCA"
+    ]
+  ],
+  "archive": {
+    "w90-quad-250_B_53101_Joint": "results/task4_21c/runs/w90-quad-250_B_53101_Joint",
+    "w90-quad-250_B_53101_Fixed": "results/task4_21c/runs/w90-quad-250_B_53101_Fixed",
+    "w90-quad-250_B_53102_Joint": "results/task4_21c/runs/w90-quad-250_B_53102_Joint",
+    "w90-quad-250_B_53102_Fixed": "results/task4_21c/runs/w90-quad-250_B_53102_Fixed",
+    "w90-quad-250_B_53103_Joint": "results/task4_21c/runs/w90-quad-250_B_53103_Joint",
+    "w90-quad-250_B_53103_Fixed": "results/task4_21c/runs/w90-quad-250_B_53103_Fixed",
+    "w90-quad-250_B_53104_Joint": "results/task4_21c/runs/w90-quad-250_B_53104_Joint",
+    "w90-quad-250_B_53104_Fixed": "results/task4_21c/runs/w90-quad-250_B_53104_Fixed",
+    "w90-quad-250_B_53105_Joint": "results/task4_21c/runs/w90-quad-250_B_53105_Joint",
+    "w90-quad-250_B_53105_Fixed": "results/task4_21c/runs/w90-quad-250_B_53105_Fixed",
+    "w90-quad-250_B_53106_Joint": "results/task4_21c/runs/w90-quad-250_B_53106_Joint",
+    "w90-quad-250_B_53106_Fixed": "results/task4_21c/runs/w90-quad-250_B_53106_Fixed",
+    "w90-quad-250_B_53107_Joint": "results/task4_21c/runs/w90-quad-250_B_53107_Joint",
+    "w90-quad-250_B_53107_Fixed": "results/task4_21c/runs/w90-quad-250_B_53107_Fixed",
+    "w90-quad-250_B_53108_Joint": "results/task4_21c/runs/w90-quad-250_B_53108_Joint",
+    "w90-quad-250_B_53108_Fixed": "results/task4_21c/runs/w90-quad-250_B_53108_Fixed",
+    "w90-quad-125_B_53101_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53101_Joint",
+    "w90-quad-125_B_53101_GQHA": "results/task4_15/runs/w90-quad-125_B_53101_GQHA",
+    "w90-quad-125_B_53101_GQCA": "results/task4_15/runs/w90-quad-125_B_53101_GQCA",
+    "w90-quad-125_B_53101_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53101_Fixed",
+    "w90-quad-125_B_53101_GHCA": "results/task4_15/runs/w90-quad-125_B_53101_GHCA",
+    "w90-quad-125_B_53101_QCA": "results/task4_15/runs/w90-quad-125_B_53101_QCA",
+    "w90-quad-125_B_53101_GQ": "results/task4_15/runs/w90-quad-125_B_53101_GQ",
+    "w90-quad-125_B_53102_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53102_Joint",
+    "w90-quad-125_B_53102_GQHA": "results/task4_15/runs/w90-quad-125_B_53102_GQHA",
+    "w90-quad-125_B_53102_GQCA": "results/task4_15/runs/w90-quad-125_B_53102_GQCA",
+    "w90-quad-125_B_53102_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53102_Fixed",
+    "w90-quad-125_B_53102_GHCA": "results/task4_15/runs/w90-quad-125_B_53102_GHCA",
+    "w90-quad-125_B_53102_QCA": "results/task4_15/runs/w90-quad-125_B_53102_QCA",
+    "w90-quad-125_B_53102_GQ": "results/task4_15/runs/w90-quad-125_B_53102_GQ",
+    "w90-quad-125_B_53103_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53103_Joint",
+    "w90-quad-125_B_53103_GQHA": "results/task4_15/runs/w90-quad-125_B_53103_GQHA",
+    "w90-quad-125_B_53103_GQCA": "results/task4_15/runs/w90-quad-125_B_53103_GQCA",
+    "w90-quad-125_B_53103_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53103_Fixed",
+    "w90-quad-125_B_53103_GHCA": "results/task4_15/runs/w90-quad-125_B_53103_GHCA",
+    "w90-quad-125_B_53103_QCA": "results/task4_15/runs/w90-quad-125_B_53103_QCA",
+    "w90-quad-125_B_53103_GQ": "results/task4_15/runs/w90-quad-125_B_53103_GQ",
+    "w90-quad-125_B_53104_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53104_Joint",
+    "w90-quad-125_B_53104_GQHA": "results/task4_15/runs/w90-quad-125_B_53104_GQHA",
+    "w90-quad-125_B_53104_GQCA": "results/task4_15/runs/w90-quad-125_B_53104_GQCA",
+    "w90-quad-125_B_53104_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53104_Fixed",
+    "w90-quad-125_B_53104_GHCA": "results/task4_15/runs/w90-quad-125_B_53104_GHCA",
+    "w90-quad-125_B_53104_QCA": "results/task4_15/runs/w90-quad-125_B_53104_QCA",
+    "w90-quad-125_B_53104_GQ": "results/task4_15/runs/w90-quad-125_B_53104_GQ",
+    "w90-quad-125_B_53105_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53105_Joint",
+    "w90-quad-125_B_53105_GQHA": "results/task4_15/runs/w90-quad-125_B_53105_GQHA",
+    "w90-quad-125_B_53105_GQCA": "results/task4_15/runs/w90-quad-125_B_53105_GQCA",
+    "w90-quad-125_B_53105_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53105_Fixed",
+    "w90-quad-125_B_53105_GHCA": "results/task4_15/runs/w90-quad-125_B_53105_GHCA",
+    "w90-quad-125_B_53105_QCA": "results/task4_15/runs/w90-quad-125_B_53105_QCA",
+    "w90-quad-125_B_53105_GQ": "results/task4_15/runs/w90-quad-125_B_53105_GQ",
+    "w90-quad-125_B_53106_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53106_Joint",
+    "w90-quad-125_B_53106_GQHA": "results/task4_15/runs/w90-quad-125_B_53106_GQHA",
+    "w90-quad-125_B_53106_GQCA": "results/task4_15/runs/w90-quad-125_B_53106_GQCA",
+    "w90-quad-125_B_53106_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53106_Fixed",
+    "w90-quad-125_B_53106_GHCA": "results/task4_15/runs/w90-quad-125_B_53106_GHCA",
+    "w90-quad-125_B_53106_QCA": "results/task4_15/runs/w90-quad-125_B_53106_QCA",
+    "w90-quad-125_B_53106_GQ": "results/task4_15/runs/w90-quad-125_B_53106_GQ",
+    "w90-quad-125_B_53107_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53107_Joint",
+    "w90-quad-125_B_53107_GQHA": "results/task4_15/runs/w90-quad-125_B_53107_GQHA",
+    "w90-quad-125_B_53107_GQCA": "results/task4_15/runs/w90-quad-125_B_53107_GQCA",
+    "w90-quad-125_B_53107_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53107_Fixed",
+    "w90-quad-125_B_53107_GHCA": "results/task4_15/runs/w90-quad-125_B_53107_GHCA",
+    "w90-quad-125_B_53107_QCA": "results/task4_15/runs/w90-quad-125_B_53107_QCA",
+    "w90-quad-125_B_53107_GQ": "results/task4_15/runs/w90-quad-125_B_53107_GQ",
+    "w90-quad-125_B_53108_Joint": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53108_Joint",
+    "w90-quad-125_B_53108_GQHA": "results/task4_15/runs/w90-quad-125_B_53108_GQHA",
+    "w90-quad-125_B_53108_GQCA": "results/task4_15/runs/w90-quad-125_B_53108_GQCA",
+    "w90-quad-125_B_53108_Fixed": "results/task4_13/confirm/w90-quad-125/runs/w90-quad-125_B_53108_Fixed",
+    "w90-quad-125_B_53108_GHCA": "results/task4_15/runs/w90-quad-125_B_53108_GHCA",
+    "w90-quad-125_B_53108_QCA": "results/task4_15/runs/w90-quad-125_B_53108_QCA",
+    "w90-quad-125_B_53108_GQ": "results/task4_15/runs/w90-quad-125_B_53108_GQ",
+    "w60-normal-250_B_53101_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53101_Joint",
+    "w60-normal-250_B_53101_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53101_GQHA",
+    "w60-normal-250_B_53101_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53101_GQCA",
+    "w60-normal-250_B_53101_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53101_Fixed",
+    "w60-normal-250_B_53102_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53102_Joint",
+    "w60-normal-250_B_53102_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53102_GQHA",
+    "w60-normal-250_B_53102_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53102_GQCA",
+    "w60-normal-250_B_53102_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53102_Fixed",
+    "w60-normal-250_B_53103_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53103_Joint",
+    "w60-normal-250_B_53103_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53103_GQHA",
+    "w60-normal-250_B_53103_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53103_GQCA",
+    "w60-normal-250_B_53103_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53103_Fixed",
+    "w60-normal-250_B_53104_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53104_Joint",
+    "w60-normal-250_B_53104_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53104_GQHA",
+    "w60-normal-250_B_53104_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53104_GQCA",
+    "w60-normal-250_B_53104_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53104_Fixed",
+    "w60-normal-250_B_53105_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53105_Joint",
+    "w60-normal-250_B_53105_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53105_GQHA",
+    "w60-normal-250_B_53105_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53105_GQCA",
+    "w60-normal-250_B_53105_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53105_Fixed",
+    "w60-normal-250_B_53106_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53106_Joint",
+    "w60-normal-250_B_53106_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53106_GQHA",
+    "w60-normal-250_B_53106_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53106_GQCA",
+    "w60-normal-250_B_53106_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53106_Fixed",
+    "w60-normal-250_B_53107_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53107_Joint",
+    "w60-normal-250_B_53107_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53107_GQHA",
+    "w60-normal-250_B_53107_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53107_GQCA",
+    "w60-normal-250_B_53107_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53107_Fixed",
+    "w60-normal-250_B_53108_Joint": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53108_Joint",
+    "w60-normal-250_B_53108_GQHA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53108_GQHA",
+    "w60-normal-250_B_53108_GQCA": "results/host_scenarios_confirm/runs/w60-normal-250_B_53108_GQCA",
+    "w60-normal-250_B_53108_Fixed": "results/task4_13/confirm/w60-normal-250/runs/w60-normal-250_B_53108_Fixed"
+  },
+  "frozen": {
+    "w90-quad-250": "fb6f30b2fe3f40ca2b24784ad52f822e29dd0826ff900e75bc3f6c9807a7fe36",
+    "w90-quad-125": "0904b024200a35d1d49ff74ee494889d14e17c3fb96cf5ffa621b67ec7e1c4be",
+    "w60-normal-250": "0ae41e2aa6117dc1d7be29b9d95a7ae1a647e96a3d66b19460e0d7a7b81b8411"
+  },
+  "code": {
+    "task4_24c_run": "46e27612e5c521380a68709d3380cbd2b4c88e3de8c64abc931c96ddd25834d9",
+    "task4_15_policy": "c72f9b232a82829dd916daca6b5778cc655553f04ccf966732bf84290d3f64f0",
+    "task4_15_run": "f5f15f9410607f8b1969209715000078cbb68142712b08692dde16a3ff85431d",
+    "task4_15_fast": "e56d352bb854c0e77d6c7f75aef091cd04ecca82668482f70fe6cb4204c62dd1",
+    "task4_21c_run": "9a72476110d1fe437fd02a1c0f0d8ed1dfa4bdc879562c6bafb33a3a17dd842e"
+  },
+  "route": "ends",
+  "cpu": 6,
+  "cache": 62.5,
+  "parents": {
+    "task4_15": {
+      "audit.json": "db4beac0969ed686dbc21569d7bbfe7bbf83758e8ede48ba26d20cefcc2a6461",
+      "runs.csv": "65480731a54b366c365f11da3ea65027f37c01897e5b484d91dbf51165788eff",
+      "protocol.json": "7c128f1eac707d88e600a52137afc1d35c80895c8423c922c4cf7a89c0053da5"
+    },
+    "task4_21c": {
+      "audit.json": "1b80f006633addf47aef7c408636447a6111c8de18be8f9a51f9468ba351d256",
+      "runs.csv": "fd7ba26f3225b7866146c29c5d5882db061a50987a953378632521e074e51297",
+      "protocol.json": "9668f2a3f4620e10241c2b3c6bc0e758527ba8858be60567f81c357c4d926707"
+    },
+    "host_scenarios_confirm": {
+      "audit.json": "d13e5c233f06d95c2bdb0a547fa009d15c58e269e32cf3d85400b9face2f6039",
+      "runs.csv": "d4138fe4fff389a79b8ec009df1949c0738ee8fa599b14e56ae89a23bff36abd",
+      "protocol.json": "854f8212127285695dd19c05201a38a76ec6fe7b41a3a15deeb490af3babf1a4"
+    }
+  },
+  "group": "B",
+  "jobs": 320,
+  "priority_period": 12,
+  "omissions": {
+    "GQHA": "C",
+    "GQCA": "H",
+    "Fixed": "A",
+    "GHCA": "Q",
+    "QCA": "G+H",
+    "GQ": "H+C+A"
+  },
+  "extra": "GQCA relative to QCA identifies G conditional on H being off",
+  "bootstrap": {
+    "draws": 5000,
+    "seed": 3301,
+    "unit": "paired window",
+    "interval": "percentile"
+  },
+  "primary": "pooled mean JCT; pooled p95 (nearest rank), first and total waiting times"
+}

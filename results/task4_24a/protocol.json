@@ -1,0 +1,246 @@
+{
+  "stage": "task4_24a",
+  "panels": [
+    "w90-quad-250",
+    "w90-quad-125",
+    "w60-normal-250",
+    "raw250",
+    "norm250"
+  ],
+  "policies": [
+    "S0",
+    "SRTF-Tune",
+    "Sia-MIP",
+    "Gavel-TP",
+    "AFS-L",
+    "AFS-Host",
+    "Joint"
+  ],
+  "group": "B",
+  "cells": [
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "Sia-MIP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "Gavel-TP"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "AFS-L"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53101,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53102,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53103,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53104,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53105,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53106,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53107,
+      "AFS-Host"
+    ],
+    [
+      "w90-quad-250",
+      "B",
+      53108,
+      "AFS-Host"
+    ]
+  ],
+  "jobs": 320,
+  "period_s": 300,
+  "route": "ends",
+  "cards": 128,
+  "cpu_per_gpu": 6,
+  "cache_per_gpu": 62.5,
+  "inputs": "fb6f30b2fe3f40ca2b24784ad52f822e29dd0826ff900e75bc3f6c9807a7fe36",
+  "audit_421c": "1b80f006633addf47aef7c408636447a6111c8de18be8f9a51f9468ba351d256",
+  "reference": "49ec7d0ba6856150b36de719b8904a57227ad5b5022bb9895dc4fea3f808a5ae",
+  "python": "3.10.10",
+  "scipy": "1.15.3",
+  "modules": {
+    "task4_14_afs": "631aa58fc4a60417fc32058e5a445fc3660618d70fbda8db0ff26da4e2698dfc",
+    "task4_14_allocate": "ab68981f2b9e5cfad4d85dfd42650d016f2449376092b3528a49658d0cd45ab6",
+    "task4_14_sia": "6c7c017d9e167ffda205172258fdf31f16725ece4ff74a42323f8415e008c097",
+    "task4_14_replay": "c5c3f99fa249ed304c66ccf31170bd2e7bcce418fc7fcea68c7bbfe020bb1889",
+    "task4_14_run": "5d21766d2dc39c3d5826d4f10bf70b4703c8def02aa0ef0e2e7e59dc36a94cfb",
+    "task3_9_slots": "7c452bfdd8588085cf13b20e314cf1e45f0eaeaf154840f4e19cd71d941761e0",
+    "task4_11_verify": "f89a881dcb5ef941ce68679978d996ac530662dd0e10a90cdd732dded3f569be",
+    "task4_13_verify": "3516ea5cd2743ea1a2dda46d8b7c64b6dfc66bd27db5fecb2324ff852e4fa373",
+    "task4_4_verify": "a43dbd4aac13775a26deeac0641d4165aca45dfd96789ddd2e5479d77329e58c",
+    "task4_5_verify": "b72aa77a8bab393e52a013278a49b1a553aadbbc7e173878abe485b8414ff09c",
+    "task4_24a_run": "e8d2da44f1501ecde075866a88756816bfc4e55269d273f46aa9353c23a47742",
+    "task4_22_srtf": "0430eea036f26c5950d35440aec97f6c9e5cf45fefe4df1de86bb523f7b4f494"
+  },
+  "bootstrap": {
+    "unit": "paired window",
+    "draws": 5000,
+    "seed": 3301,
+    "confidence": 0.95
+  },
+  "primary": "Pooled all-job mean JCT vs each control. Positive reduction favors Joint."
+}

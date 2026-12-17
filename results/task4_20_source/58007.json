@@ -1,0 +1,1922 @@
+[
+  {
+    "id": "w58007-000",
+    "arrival": 0,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-001",
+    "arrival": 285,
+    "duration": 364,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-002",
+    "arrival": 435,
+    "duration": 419,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-003",
+    "arrival": 653,
+    "duration": 11189,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-004",
+    "arrival": 987,
+    "duration": 499,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-005",
+    "arrival": 988,
+    "duration": 467,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-006",
+    "arrival": 998,
+    "duration": 508,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-007",
+    "arrival": 1007,
+    "duration": 468,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-008",
+    "arrival": 1008,
+    "duration": 519,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-009",
+    "arrival": 1018,
+    "duration": 454,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-010",
+    "arrival": 1026,
+    "duration": 574,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-011",
+    "arrival": 1026,
+    "duration": 548,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-012",
+    "arrival": 1041,
+    "duration": 584,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-013",
+    "arrival": 1047,
+    "duration": 554,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-014",
+    "arrival": 1049,
+    "duration": 522,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-015",
+    "arrival": 1058,
+    "duration": 512,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-016",
+    "arrival": 1066,
+    "duration": 515,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-017",
+    "arrival": 1069,
+    "duration": 726,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-018",
+    "arrival": 1076,
+    "duration": 663,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-019",
+    "arrival": 1085,
+    "duration": 670,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-020",
+    "arrival": 1089,
+    "duration": 597,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-021",
+    "arrival": 1094,
+    "duration": 548,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-022",
+    "arrival": 1106,
+    "duration": 659,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-023",
+    "arrival": 1107,
+    "duration": 530,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-024",
+    "arrival": 1112,
+    "duration": 610,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-025",
+    "arrival": 1124,
+    "duration": 548,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-026",
+    "arrival": 1126,
+    "duration": 628,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-027",
+    "arrival": 1130,
+    "duration": 561,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-028",
+    "arrival": 1146,
+    "duration": 609,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-029",
+    "arrival": 1150,
+    "duration": 639,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-030",
+    "arrival": 1150,
+    "duration": 626,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-031",
+    "arrival": 1165,
+    "duration": 742,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-032",
+    "arrival": 1185,
+    "duration": 681,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-033",
+    "arrival": 1199,
+    "duration": 81,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-034",
+    "arrival": 1204,
+    "duration": 446,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-035",
+    "arrival": 1208,
+    "duration": 664,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-036",
+    "arrival": 1221,
+    "duration": 615,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-037",
+    "arrival": 1229,
+    "duration": 618,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-038",
+    "arrival": 1240,
+    "duration": 549,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-039",
+    "arrival": 1243,
+    "duration": 598,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-040",
+    "arrival": 1250,
+    "duration": 483,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-041",
+    "arrival": 1259,
+    "duration": 532,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-042",
+    "arrival": 1269,
+    "duration": 460,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-043",
+    "arrival": 1276,
+    "duration": 574,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-044",
+    "arrival": 1294,
+    "duration": 529,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-045",
+    "arrival": 1296,
+    "duration": 647,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-046",
+    "arrival": 1317,
+    "duration": 527,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-047",
+    "arrival": 1318,
+    "duration": 523,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-048",
+    "arrival": 1319,
+    "duration": 573,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-049",
+    "arrival": 1331,
+    "duration": 497,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-050",
+    "arrival": 1337,
+    "duration": 586,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-051",
+    "arrival": 1339,
+    "duration": 573,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-052",
+    "arrival": 1352,
+    "duration": 441,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-053",
+    "arrival": 1362,
+    "duration": 552,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-054",
+    "arrival": 1371,
+    "duration": 555,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-055",
+    "arrival": 1374,
+    "duration": 628,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-056",
+    "arrival": 1382,
+    "duration": 436,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-057",
+    "arrival": 1391,
+    "duration": 497,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-058",
+    "arrival": 1394,
+    "duration": 581,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-059",
+    "arrival": 1406,
+    "duration": 450,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-060",
+    "arrival": 1410,
+    "duration": 537,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-061",
+    "arrival": 1419,
+    "duration": 471,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-062",
+    "arrival": 1422,
+    "duration": 472,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-063",
+    "arrival": 1428,
+    "duration": 595,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-064",
+    "arrival": 1441,
+    "duration": 541,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-065",
+    "arrival": 1442,
+    "duration": 462,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-066",
+    "arrival": 1446,
+    "duration": 435,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-067",
+    "arrival": 1459,
+    "duration": 519,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-068",
+    "arrival": 1464,
+    "duration": 601,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-069",
+    "arrival": 1472,
+    "duration": 750,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-070",
+    "arrival": 1483,
+    "duration": 504,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-071",
+    "arrival": 1486,
+    "duration": 459,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-072",
+    "arrival": 1491,
+    "duration": 540,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-073",
+    "arrival": 1494,
+    "duration": 542,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-074",
+    "arrival": 1503,
+    "duration": 467,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-075",
+    "arrival": 1517,
+    "duration": 567,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-076",
+    "arrival": 1520,
+    "duration": 553,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-077",
+    "arrival": 1530,
+    "duration": 440,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-078",
+    "arrival": 1539,
+    "duration": 553,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-079",
+    "arrival": 1541,
+    "duration": 633,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-080",
+    "arrival": 1542,
+    "duration": 582,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-081",
+    "arrival": 1544,
+    "duration": 551,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-082",
+    "arrival": 1557,
+    "duration": 618,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-083",
+    "arrival": 1565,
+    "duration": 466,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-084",
+    "arrival": 1584,
+    "duration": 525,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-085",
+    "arrival": 1588,
+    "duration": 463,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-086",
+    "arrival": 1603,
+    "duration": 655,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-087",
+    "arrival": 1604,
+    "duration": 543,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-088",
+    "arrival": 1619,
+    "duration": 515,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-089",
+    "arrival": 1623,
+    "duration": 502,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-090",
+    "arrival": 1635,
+    "duration": 545,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-091",
+    "arrival": 1641,
+    "duration": 552,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-092",
+    "arrival": 1656,
+    "duration": 531,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-093",
+    "arrival": 1659,
+    "duration": 590,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-094",
+    "arrival": 1675,
+    "duration": 436,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-095",
+    "arrival": 1691,
+    "duration": 542,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-096",
+    "arrival": 1703,
+    "duration": 530,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-097",
+    "arrival": 1707,
+    "duration": 526,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-098",
+    "arrival": 1719,
+    "duration": 475,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-099",
+    "arrival": 1730,
+    "duration": 594,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-100",
+    "arrival": 1735,
+    "duration": 614,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-101",
+    "arrival": 1737,
+    "duration": 513,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-102",
+    "arrival": 1755,
+    "duration": 544,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-103",
+    "arrival": 1774,
+    "duration": 583,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-104",
+    "arrival": 1779,
+    "duration": 501,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-105",
+    "arrival": 1789,
+    "duration": 1925,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-106",
+    "arrival": 1791,
+    "duration": 1803,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-107",
+    "arrival": 1799,
+    "duration": 71,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-108",
+    "arrival": 1813,
+    "duration": 1544,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-109",
+    "arrival": 1827,
+    "duration": 1758,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-110",
+    "arrival": 1831,
+    "duration": 1892,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-111",
+    "arrival": 1837,
+    "duration": 1996,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-112",
+    "arrival": 1867,
+    "duration": 1786,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-113",
+    "arrival": 1874,
+    "duration": 1802,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-114",
+    "arrival": 1881,
+    "duration": 1894,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-115",
+    "arrival": 1888,
+    "duration": 1959,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-116",
+    "arrival": 1911,
+    "duration": 1770,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-117",
+    "arrival": 1914,
+    "duration": 1764,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-118",
+    "arrival": 1930,
+    "duration": 1570,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-119",
+    "arrival": 1932,
+    "duration": 1531,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-120",
+    "arrival": 1950,
+    "duration": 1985,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-121",
+    "arrival": 1954,
+    "duration": 1741,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-122",
+    "arrival": 1963,
+    "duration": 1873,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-123",
+    "arrival": 1972,
+    "duration": 1805,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-124",
+    "arrival": 1976,
+    "duration": 1738,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-125",
+    "arrival": 1991,
+    "duration": 1733,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-126",
+    "arrival": 2005,
+    "duration": 1473,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-127",
+    "arrival": 2019,
+    "duration": 1653,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-128",
+    "arrival": 2034,
+    "duration": 1605,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-129",
+    "arrival": 2047,
+    "duration": 1542,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-130",
+    "arrival": 2096,
+    "duration": 1927,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-131",
+    "arrival": 2112,
+    "duration": 1934,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-132",
+    "arrival": 2117,
+    "duration": 1709,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-133",
+    "arrival": 2134,
+    "duration": 1899,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-134",
+    "arrival": 2137,
+    "duration": 2047,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-135",
+    "arrival": 2150,
+    "duration": 1883,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-136",
+    "arrival": 2150,
+    "duration": 1586,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-137",
+    "arrival": 2166,
+    "duration": 1777,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-138",
+    "arrival": 2170,
+    "duration": 1615,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-139",
+    "arrival": 2183,
+    "duration": 1789,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-140",
+    "arrival": 2186,
+    "duration": 1928,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-141",
+    "arrival": 2201,
+    "duration": 1681,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-142",
+    "arrival": 2204,
+    "duration": 1737,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-143",
+    "arrival": 2219,
+    "duration": 1900,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-144",
+    "arrival": 2221,
+    "duration": 1795,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-145",
+    "arrival": 2231,
+    "duration": 1842,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-146",
+    "arrival": 2240,
+    "duration": 2180,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-147",
+    "arrival": 2241,
+    "duration": 1926,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-148",
+    "arrival": 2262,
+    "duration": 1956,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-149",
+    "arrival": 2267,
+    "duration": 1761,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-150",
+    "arrival": 2281,
+    "duration": 1636,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-151",
+    "arrival": 2305,
+    "duration": 1851,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-152",
+    "arrival": 2309,
+    "duration": 1759,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-153",
+    "arrival": 2324,
+    "duration": 1883,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-154",
+    "arrival": 2326,
+    "duration": 1938,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-155",
+    "arrival": 2341,
+    "duration": 2075,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-156",
+    "arrival": 2341,
+    "duration": 1811,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-157",
+    "arrival": 2349,
+    "duration": 1975,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-158",
+    "arrival": 2363,
+    "duration": 1899,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-159",
+    "arrival": 2363,
+    "duration": 1897,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-160",
+    "arrival": 2369,
+    "duration": 1979,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-161",
+    "arrival": 2371,
+    "duration": 1627,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-162",
+    "arrival": 2380,
+    "duration": 2250,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-163",
+    "arrival": 2387,
+    "duration": 1740,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-164",
+    "arrival": 2390,
+    "duration": 952,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-165",
+    "arrival": 2399,
+    "duration": 71,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-166",
+    "arrival": 2400,
+    "duration": 1658,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-167",
+    "arrival": 2406,
+    "duration": 1866,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-168",
+    "arrival": 2409,
+    "duration": 58142,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-169",
+    "arrival": 2415,
+    "duration": 1756,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-170",
+    "arrival": 2426,
+    "duration": 1841,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-171",
+    "arrival": 2437,
+    "duration": 1826,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-172",
+    "arrival": 2444,
+    "duration": 1926,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-173",
+    "arrival": 2449,
+    "duration": 2000,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-174",
+    "arrival": 2457,
+    "duration": 1923,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-175",
+    "arrival": 2468,
+    "duration": 1944,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-176",
+    "arrival": 2470,
+    "duration": 1617,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-177",
+    "arrival": 2472,
+    "duration": 1918,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-178",
+    "arrival": 2489,
+    "duration": 1064,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-179",
+    "arrival": 2489,
+    "duration": 1784,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-180",
+    "arrival": 2495,
+    "duration": 1812,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-181",
+    "arrival": 2510,
+    "duration": 1704,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-182",
+    "arrival": 2510,
+    "duration": 1896,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-183",
+    "arrival": 2515,
+    "duration": 1892,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-184",
+    "arrival": 2533,
+    "duration": 1962,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-185",
+    "arrival": 2547,
+    "duration": 1742,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-186",
+    "arrival": 2548,
+    "duration": 1945,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-187",
+    "arrival": 2567,
+    "duration": 2076,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-188",
+    "arrival": 2569,
+    "duration": 1725,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-189",
+    "arrival": 2587,
+    "duration": 1664,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-190",
+    "arrival": 2595,
+    "duration": 1553,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-191",
+    "arrival": 2612,
+    "duration": 1917,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-192",
+    "arrival": 2613,
+    "duration": 1876,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-193",
+    "arrival": 2627,
+    "duration": 1813,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-194",
+    "arrival": 2630,
+    "duration": 1490,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-195",
+    "arrival": 2635,
+    "duration": 1819,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-196",
+    "arrival": 2646,
+    "duration": 1535,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-197",
+    "arrival": 2647,
+    "duration": 1912,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-198",
+    "arrival": 2650,
+    "duration": 1882,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-199",
+    "arrival": 2655,
+    "duration": 2000,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-200",
+    "arrival": 2677,
+    "duration": 1868,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-201",
+    "arrival": 2695,
+    "duration": 1484,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-202",
+    "arrival": 2712,
+    "duration": 1608,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-203",
+    "arrival": 2714,
+    "duration": 1835,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-204",
+    "arrival": 2738,
+    "duration": 1483,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-205",
+    "arrival": 2756,
+    "duration": 1556,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-206",
+    "arrival": 2779,
+    "duration": 1894,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-207",
+    "arrival": 2780,
+    "duration": 1563,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-208",
+    "arrival": 2999,
+    "duration": 69,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-209",
+    "arrival": 3586,
+    "duration": 16,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-210",
+    "arrival": 3599,
+    "duration": 71,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-211",
+    "arrival": 3903,
+    "duration": 5213,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-212",
+    "arrival": 4199,
+    "duration": 58,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-213",
+    "arrival": 4800,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-214",
+    "arrival": 4844,
+    "duration": 126834,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-215",
+    "arrival": 4934,
+    "duration": 78378,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-216",
+    "arrival": 4966,
+    "duration": 29428,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-217",
+    "arrival": 5400,
+    "duration": 67,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-218",
+    "arrival": 5998,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-219",
+    "arrival": 6599,
+    "duration": 67,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-220",
+    "arrival": 6602,
+    "duration": 6043,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-221",
+    "arrival": 6697,
+    "duration": 26056,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-222",
+    "arrival": 6699,
+    "duration": 26229,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-223",
+    "arrival": 6737,
+    "duration": 46945,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-224",
+    "arrival": 7199,
+    "duration": 67,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-225",
+    "arrival": 7799,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-226",
+    "arrival": 8399,
+    "duration": 62,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-227",
+    "arrival": 8999,
+    "duration": 58,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-228",
+    "arrival": 9599,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-229",
+    "arrival": 9683,
+    "duration": 5042,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-230",
+    "arrival": 10202,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-231",
+    "arrival": 10484,
+    "duration": 207533,
+    "gpus": 4
+  },
+  {
+    "id": "w58007-232",
+    "arrival": 10799,
+    "duration": 62,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-233",
+    "arrival": 11399,
+    "duration": 64,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-234",
+    "arrival": 11999,
+    "duration": 60,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-235",
+    "arrival": 12483,
+    "duration": 21,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-236",
+    "arrival": 12522,
+    "duration": 15462,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-237",
+    "arrival": 12599,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-238",
+    "arrival": 13200,
+    "duration": 67,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-239",
+    "arrival": 13359,
+    "duration": 3434,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-240",
+    "arrival": 13371,
+    "duration": 3161,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-241",
+    "arrival": 13375,
+    "duration": 2595,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-242",
+    "arrival": 13799,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-243",
+    "arrival": 14067,
+    "duration": 84,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-244",
+    "arrival": 14265,
+    "duration": 59,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-245",
+    "arrival": 14398,
+    "duration": 68,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-246",
+    "arrival": 14437,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-247",
+    "arrival": 14445,
+    "duration": 11922,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-248",
+    "arrival": 14546,
+    "duration": 5280,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-249",
+    "arrival": 14551,
+    "duration": 10709,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-250",
+    "arrival": 14553,
+    "duration": 12151,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-251",
+    "arrival": 14831,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-252",
+    "arrival": 14998,
+    "duration": 71,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-253",
+    "arrival": 15231,
+    "duration": 51,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-254",
+    "arrival": 15469,
+    "duration": 6137,
+    "gpus": 4
+  },
+  {
+    "id": "w58007-255",
+    "arrival": 15521,
+    "duration": 59,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-256",
+    "arrival": 15524,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-257",
+    "arrival": 15598,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-258",
+    "arrival": 16198,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-259",
+    "arrival": 16245,
+    "duration": 23,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-260",
+    "arrival": 16566,
+    "duration": 4276,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-261",
+    "arrival": 16781,
+    "duration": 4202,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-262",
+    "arrival": 16782,
+    "duration": 3942,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-263",
+    "arrival": 16799,
+    "duration": 68,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-264",
+    "arrival": 17268,
+    "duration": 4231,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-265",
+    "arrival": 17399,
+    "duration": 65,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-266",
+    "arrival": 17613,
+    "duration": 4331,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-267",
+    "arrival": 17729,
+    "duration": 4316,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-268",
+    "arrival": 17730,
+    "duration": 4286,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-269",
+    "arrival": 17865,
+    "duration": 78171,
+    "gpus": 4
+  },
+  {
+    "id": "w58007-270",
+    "arrival": 17933,
+    "duration": 3834,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-271",
+    "arrival": 17999,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-272",
+    "arrival": 18599,
+    "duration": 69,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-273",
+    "arrival": 19038,
+    "duration": 4620,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-274",
+    "arrival": 19199,
+    "duration": 68,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-275",
+    "arrival": 19459,
+    "duration": 28,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-276",
+    "arrival": 19799,
+    "duration": 69,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-277",
+    "arrival": 20399,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-278",
+    "arrival": 20999,
+    "duration": 70,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-279",
+    "arrival": 21329,
+    "duration": 30,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-280",
+    "arrival": 21336,
+    "duration": 10,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-281",
+    "arrival": 22181,
+    "duration": 52,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-282",
+    "arrival": 22209,
+    "duration": 9188,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-283",
+    "arrival": 22798,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-284",
+    "arrival": 23398,
+    "duration": 66,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-285",
+    "arrival": 24598,
+    "duration": 64,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-286",
+    "arrival": 25000,
+    "duration": 24,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-287",
+    "arrival": 25217,
+    "duration": 4429,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-288",
+    "arrival": 25799,
+    "duration": 61,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-289",
+    "arrival": 28199,
+    "duration": 64,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-290",
+    "arrival": 28326,
+    "duration": 173321,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-291",
+    "arrival": 28534,
+    "duration": 182703,
+    "gpus": 4
+  },
+  {
+    "id": "w58007-292",
+    "arrival": 28601,
+    "duration": 36,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-293",
+    "arrival": 28799,
+    "duration": 64,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-294",
+    "arrival": 29457,
+    "duration": 6933,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-295",
+    "arrival": 30598,
+    "duration": 64,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-296",
+    "arrival": 31910,
+    "duration": 29,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-297",
+    "arrival": 31937,
+    "duration": 30,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-298",
+    "arrival": 32064,
+    "duration": 70,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-299",
+    "arrival": 32998,
+    "duration": 58,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-300",
+    "arrival": 33250,
+    "duration": 34,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-301",
+    "arrival": 33801,
+    "duration": 40,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-302",
+    "arrival": 33831,
+    "duration": 36,
+    "gpus": 2
+  },
+  {
+    "id": "w58007-303",
+    "arrival": 33855,
+    "duration": 136,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-304",
+    "arrival": 34175,
+    "duration": 278,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-305",
+    "arrival": 34291,
+    "duration": 301,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-306",
+    "arrival": 34799,
+    "duration": 63,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-307",
+    "arrival": 35207,
+    "duration": 34,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-308",
+    "arrival": 35294,
+    "duration": 39,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-309",
+    "arrival": 35399,
+    "duration": 56,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-310",
+    "arrival": 36000,
+    "duration": 70,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-311",
+    "arrival": 36005,
+    "duration": 67,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-312",
+    "arrival": 36014,
+    "duration": 198,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-313",
+    "arrival": 36029,
+    "duration": 15,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-314",
+    "arrival": 36030,
+    "duration": 33,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-315",
+    "arrival": 36032,
+    "duration": 33,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-316",
+    "arrival": 36032,
+    "duration": 33,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-317",
+    "arrival": 36033,
+    "duration": 15,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-318",
+    "arrival": 36035,
+    "duration": 38,
+    "gpus": 1
+  },
+  {
+    "id": "w58007-319",
+    "arrival": 36035,
+    "duration": 36,
+    "gpus": 1
+  }
+]

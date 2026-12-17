@@ -18,3 +18,14 @@ data/arena/optimal_records.csv -text
 data/arena/arena_estimate_records.csv -text
 data/arena/job_cpu_cost_mapping.csv -text
 data/arena/task2_8/synergy_profiles.json -text
+
+# Keep paper ledgers byte-stable and source checks portable on Windows.
+paper/** -text
+benchmark/common/affinity.py text eol=lf
+benchmark/gpt/tokenizer.py text eol=lf
+benchmark/prepare_data.py text eol=lf
+tools/inspect_prof_database.py text eol=lf
+results/host_scenarios_confirm/** -text
+data/cpu_benchmark/gpt/manifest.json text eol=crlf
+data/cpu_benchmark/224x224/raw/jpeg_inventory.csv text eol=crlf
+data/cpu_benchmark/224x224/raw/dataset.json text eol=crlf

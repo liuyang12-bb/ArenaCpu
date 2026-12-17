@@ -1,0 +1,21 @@
+{
+  "input_map": "cards",
+  "percent": 50,
+  "ram": 62.5,
+  "supply": 1.1,
+  "overhead": "arena",
+  "max_drain_rounds": 250000,
+  "fast_quiet": true,
+  "min_rate_ratio": 0.8,
+  "task32_sha256": "2f0404b391b6de3640981cdd3124b95fef86475d4b05efa8062e2aeb790a79ed",
+  "allocator_sha256": "dd7ac43bbbbe4054f2b47e3ecdd4eec541b1236c0e4ca0d899ff3457482afb2f",
+  "diagnostic_sha256": "557e0056b62ce59679129803bc28dacc7354165848374721777157e3b44da451",
+  "retry_sha256": "2f9f1034995a4e01017df5a11a8e97b2de93d9dbcf69cc1477a2cff50149487b",
+  "executor_sha256": "799e9ecfc7fc488ea30de99eb3cf4370032d5b37a7d13002c1b5a806341f6244",
+  "launcher_sha256": "865f75586990f86070a6588e33e1c23afc3e6b4d4669fd94e5207bb06dbfd10d",
+  "policy_sha256": "a4551427f0c65ce6c506111e1080973bb973f63aabce977d2e9207a0d04af57d",
+  "guard_sha256": "e1301bb573a66c6a66c127aefc2bbe86f0299bea07918ca73370df6e6e728866",
+  "fast_sha256": "64f6e590ab684eac132061135ed2a8ebca075019dc4258e63296125e9493f741",
+  "fast_extra_sha256": "2238e66c9eb9a5f1f96a76d02d6190a3a4413d945d6a222b8f89b42a3994abec",
+  "catalog_sha256": "d080a902879770a4bb1f5bdb8f5a72326b32c266da2ae4c431859546894eab8b"
+}

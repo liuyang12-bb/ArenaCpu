@@ -1,0 +1,89 @@
+{
+  "seed": 58002,
+  "panel": "datamix",
+  "jobs": 320,
+  "mix": 30,
+  "load": 3,
+  "scenario": "m30_l3",
+  "clock": "x3",
+  "source_span_s": 6204,
+  "clock_degenerate": false,
+  "arrival_scale": 0.2901353965183752,
+  "arrival_scale_num": 1800,
+  "arrival_scale_den": 6204,
+  "arrival_roundups": 316,
+  "source_duration_s": 634394,
+  "duration_mae_s": 3.20501875,
+  "duration_max_abs_error_s": 9.075,
+  "duration_mape_pct": 1.6069520200146954,
+  "duration_signed_error_s": -113.746,
+  "minimum_step_clamps": 0,
+  "rounds": 6,
+  "cost_gpu_ms": 643430438,
+  "realized_load": 2.7926668315972223,
+  "raw_sha256": "2b45869a3c8a65dee2397ec780a3a668ccf75deb2ea6e797e6c4d3fd9f9032d7",
+  "reference_fallback": 0,
+  "duration_seed": null,
+  "assignment_seeds": [
+    580020,
+    580021,
+    580022
+  ],
+  "tick_first": 300,
+  "tick_last": 2100,
+  "arrival_counts": [
+    14,
+    12,
+    11,
+    2,
+    141,
+    140
+  ],
+  "cards": {
+    "1": 318,
+    "4": 1,
+    "2": 1
+  },
+  "models": {
+    "moe__690M": 80,
+    "bert__760M": 48,
+    "wide_resnet__500M": 192
+  },
+  "templates": {
+    "cpu_sensitive": 128,
+    "low_sensitivity": 128,
+    "cpu_cache_sensitive": 64
+  },
+  "requests": {
+    "moe_690M_256/1_v100_1_n_1_d": 20,
+    "bert_760M_128/1_v100_1_n_1_d": 16,
+    "wide_resnet_500M_256/1_a100_1_n_1_d": 64,
+    "bert_760M_128/1_a100_1_n_1_d": 16,
+    "wide_resnet_500M_256/1_v100_1_n_1_d": 64,
+    "wide_resnet_500M_256/1_a40_1_n_1_d": 63,
+    "bert_760M_128/1_a40_1_n_1_d": 15,
+    "moe_690M_256/1_a40_1_n_1_d": 20,
+    "moe_690M_256/1_a100_1_n_1_d": 20,
+    "moe_690M_256/1_a10_1_n_1_d": 20,
+    "wide_resnet_500M_256/2_a10_2_n_2_d": 1,
+    "bert_760M_128/1_a10_1_n_2_d": 1
+  },
+  "calibration_gpu_counts": {
+    "moe_690M_256/v100": 20,
+    "bert_760M_128/v100": 16,
+    "wide_resnet_500M_256/a100": 64,
+    "bert_760M_128/a100": 16,
+    "wide_resnet_500M_256/v100": 64,
+    "wide_resnet_500M_256/a40": 63,
+    "bert_760M_128/a40": 15,
+    "moe_690M_256/a40": 20,
+    "moe_690M_256/a100": 20,
+    "moe_690M_256/a10": 20,
+    "wide_resnet_500M_256/a10": 1,
+    "bert_760M_128/a10": 1
+  },
+  "cross_gpu_calibrations": 0,
+  "trace_sha256": "a3dfe04e3c4ec140b0e2d91a3a2830b1148e0f14807d9e34459547fcb0801842",
+  "topology_sha256": "c7ae9cb83afe274902230ede02c7aede28411a2c4a3b95166a4ed06077d4104c",
+  "labels_sha256": "32655ade56dbb50503515567ae76a2b0513a8e0df3953746fd1226581b3be5be"
+}

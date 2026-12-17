@@ -1,0 +1,84 @@
+{
+  "stage": "task4_24a",
+  "protocol_sha256": "f9e020e31892de33ff8baf90ca9ad6a16397e331263fdd86bf8843463b83afbf",
+  "verified": true,
+  "panels": [
+    "w90-quad-250",
+    "w90-quad-125",
+    "w60-normal-250",
+    "raw250",
+    "norm250"
+  ],
+  "arms": [
+    "S0",
+    "SRTF-Tune",
+    "Sia-MIP",
+    "Gavel-TP",
+    "AFS-L",
+    "AFS-Host",
+    "Joint"
+  ],
+  "runs": 280,
+  "reused": 248,
+  "new": 32,
+  "jobs": 89600,
+  "jobs_per_run": 320,
+  "windows_per_scene": 8,
+  "units": "seconds",
+  "endpoint": "pooled JCT mean and nearest-rank P95",
+  "reduction": "100*(control-Joint)/control, undefined for zero denominator",
+  "bootstrap": {
+    "unit": "paired trace",
+    "draws": 5000,
+    "seed": 3301,
+    "interval": "95% percentile"
+  },
+  "resource_rates": {
+    "gpu_occupancy": [
+      "gpu_rounds",
+      "available_gpu_rounds"
+    ],
+    "host_limited_jobs": [
+      "host_limited",
+      "job_rounds"
+    ],
+    "input_binding_jobs": [
+      "input_binding_actual",
+      "job_rounds"
+    ],
+    "host_limited_gpus": [
+      "host_limited_gpu_rounds",
+      "gpu_rounds"
+    ],
+    "input_binding_gpus": [
+      "input_binding_gpu_rounds",
+      "gpu_rounds"
+    ],
+    "fallback_gpus": [
+      "fallback_gpu_rounds",
+      "gpu_rounds"
+    ]
+  },
+  "clock": "300 s admission clock, exclude terminal empty record",
+  "code": {
+    "task4_24a": "ce1a5e3abb8dff91ea63077f0674d1f3e5cd1eb83d420f1bb9bb45a3611d43a4",
+    "task4_24a_run": "e8d2da44f1501ecde075866a88756816bfc4e55269d273f46aa9353c23a47742",
+    "task4_24a_ledger": "0bbd307232c1fe569e428ee5ead55004837a35314bbaa9575b487f34aae3d5c8",
+    "task4_22_stats": "9cca334ec4f27751a01e8bfe948fb5cc36b63ac4c36861fbbe5252e261048d5e",
+    "task4_22_stats_ledger": "cfa0a35da385c02ebe1a2400e5b3e9a52bc76569739f5ccab5116f9d6129ea3a",
+    "task4_21_stats": "4b2e4ef262a8bf8fe549c0b298e3f166b85b95fb3e8ba7af218a5d69c572962e",
+    "task4_14_stats": "9b325647f6bdcea0962945c3f146698eebd2520d059f057dc928db03ce15285d",
+    "task4_4_verify": "a43dbd4aac13775a26deeac0641d4165aca45dfd96789ddd2e5479d77329e58c",
+    "task4_5_verify": "b72aa77a8bab393e52a013278a49b1a553aadbbc7e173878abe485b8414ff09c"
+  },
+  "uncompressed_sha256": {
+    "arms.csv": "b132add0bc5c81e5b29f58bb7e34231c79126ba13088d9c1a461ffe0dcc039fa",
+    "comparisons.csv": "08d510efa305717689ad3f96a8f3f82ac72fd67dc94ce16b2e703737b99120f3",
+    "intervals.csv": "9eecdca849ec3653112d5e7efb105a0992084d3b8b823631fbec45413b5f23dd",
+    "jobs.csv.gz": "d4a9793a22e2d8a6ace2d564fe4897d1c51df508a602b7110f5675096fea1b76",
+    "pairs.csv": "0b58243034f966c6270890378694d93cc650763a01a951b1d29651ee41fd18c7",
+    "runs.csv": "12c9579bf4897bf105649f5086ed7ca6bbb7b117ff8bc8e969a03c8ebd5070b1",
+    "sources.csv": "89efb034f2abc7ddf832d9a30aa47ac18f88de09ab21245fba96a9fbde5feb5f",
+    "summary.csv": "9373637cadc772e5a432fe8de3be67f97ac250cb0574cd1a013f37cb59f038c2"
+  }
+}
